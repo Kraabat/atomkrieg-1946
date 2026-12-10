@@ -1,0 +1,830 @@
+{
+ "generated": "2026-12-09",
+ "maps": [
+  {
+   "id": "small_island",
+   "name": "Small Island",
+   "description": "Tight island brawl",
+   "players": 2,
+   "size": "Small · 192 m",
+   "meters": 192,
+   "climate": "temperate",
+   "features": [
+    "Island",
+    "Naval",
+    "Close quarters",
+    "Winter variant"
+   ],
+   "winter": true,
+   "img": "img/maps/small_island.webp",
+   "thumb": "img/maps/thumb/small_island.webp",
+   "imgWinter": "img/maps/small_island_winter.webp",
+   "tagline": "One island, no room to retreat.",
+   "story": "The island has no name on the Admiralty charts, only a depth figure and a question mark. It is small enough to cross on foot before the tea goes cold, and every isotope field on it lies in sight of both headquarters. The water round it is cut in two, so each side keeps its own yard and its own half of the sea. Rex Donnelly took one look and called it a quick sale: build first, build fast, close the deal by lunch. He has not said what happens if the other side reads the same brochure. There is no back line here. There is barely a front one.",
+   "commanders": [
+    "donnelly"
+   ]
+  },
+  {
+   "id": "twin_lakes",
+   "name": "Twin Lakes",
+   "description": "Two lakes joined by a stream",
+   "players": 2,
+   "size": "Small · 288 m",
+   "meters": 288,
+   "climate": "temperate",
+   "features": [
+    "Lakes",
+    "One bridge",
+    "Poor fields",
+    "Winter variant"
+   ],
+   "winter": true,
+   "img": "img/maps/twin_lakes.webp",
+   "thumb": "img/maps/thumb/twin_lakes.webp",
+   "imgWinter": "img/maps/twin_lakes_winter.webp",
+   "tagline": "Two lakes, one bridge, no patience.",
+   "story": "Alastair Reid looked over the two lakes and said they reminded him of home, which from a Highlander is either praise or a warning. A stream joins them, one bridge crosses it, and the four isotope fields round the water are poor enough to make a quartermaster weep. Nobody comes here for the ore. They come because it lies on the way to somewhere richer, and because the other side is coming too. The map is small and the armies meet early, usually at the bridge. Reid holds it the way he holds everything: patiently, without comment, and with the guns already ranged on it.",
+   "commanders": [
+    "reid"
+   ]
+  },
+  {
+   "id": "brandenburg_river",
+   "name": "Brandenburg River",
+   "description": "Winding river with three bridges",
+   "players": 2,
+   "size": "Small · 384 m",
+   "meters": 384,
+   "climate": "temperate",
+   "features": [
+    "River",
+    "Three bridges",
+    "Poor fields",
+    "Winter variant"
+   ],
+   "winter": true,
+   "img": "img/maps/brandenburg_river.webp",
+   "thumb": "img/maps/thumb/brandenburg_river.webp",
+   "imgWinter": "img/maps/brandenburg_river_winter.webp",
+   "tagline": "Three bridges and an old grudge.",
+   "story": "Viktor von Kladow had his riding lessons on these banks, an hour from Berlin, back when nobody shot at him. In 1946 the river matters for duller reasons. Three bridges cross it, and whoever drops one cuts the other side off from half the map. The isotope fields are poor. The grudge is not. Wade Hollis is here, flying low as usual: the man who strafed von Kladow's staff car on a French road in 1944, was shot down a week later and then hid from him for three weeks. Von Kladow insists neither time counts. He has insisted for two years, to anyone in earshot. Today he would like a result that does.",
+   "commanders": [
+    "kladow",
+    "hollis"
+   ]
+  },
+  {
+   "id": "frozen_pass",
+   "name": "Frozen Pass",
+   "description": "Snowbound valleys, three passes over the ridge",
+   "players": 2,
+   "size": "Small · 384 m",
+   "meters": 384,
+   "climate": "winter",
+   "features": [
+    "Snow",
+    "Mountain passes",
+    "Chokepoints"
+   ],
+   "winter": false,
+   "img": "img/maps/frozen_pass.webp",
+   "thumb": "img/maps/thumb/frozen_pass.webp",
+   "imgWinter": null,
+   "tagline": "Three passes. None of them cheap.",
+   "story": "Three passes cross the ridge, and an army that wants the other valley must take one of them. Bruno Granitz likes that. He has not ordered a retreat in forty years and sees no reason to start in the snow. Alastair Reid likes it too, for the opposite reason: a pass is where a patient man with guns makes an impatient one sorry. They have met before. In March 1918 Granitz's storm troop took the front trench of Reid's battalion, and young Reid called gas shells down on his own line. Eleven of forty crawled back. Granitz's voice has sounded like a shovel in gravel ever since. He remembers whose guns those were.",
+   "commanders": [
+    "granitz",
+    "reid"
+   ]
+  },
+  {
+   "id": "libyan_mesas",
+   "name": "Libyan Mesas",
+   "description": "Dunes, table hills and a dry wadi",
+   "players": 2,
+   "size": "Medium · 432 m",
+   "meters": 432,
+   "climate": "desert",
+   "features": [
+    "Desert",
+    "Mesas",
+    "Dry wadi"
+   ],
+   "winter": false,
+   "img": "img/maps/libyan_mesas.webp",
+   "thumb": "img/maps/thumb/libyan_mesas.webp",
+   "imgWinter": null,
+   "tagline": "Where the Blacksmith met the Hard Charger.",
+   "story": "Douglas Thorne first met Jakob Brenneisen out here, before the bomb, when the only thing worth fighting for in Libya was the next well. Neither man says much about it, which for Thorne is normal and for Brenneisen is a compliment. The ground has not changed: dunes, flat-topped mesas and one dry wadi that is the only sensible road through, which is why it is full of wrecks. What has changed is underneath. Six isotope fields lie in the sand now, found by an oil survey that hoped for something else. Brenneisen still drives his own tank, Amboss. Thorne still shouts over the engines. The sand is patient with both of them.",
+   "commanders": [
+    "brenneisen",
+    "thorne"
+   ]
+  },
+  {
+   "id": "ural_taiga",
+   "name": "Ural Taiga",
+   "description": "Deep snowbound forest, a frozen bog through the middle",
+   "players": 2,
+   "size": "Medium · 432 m",
+   "meters": 432,
+   "climate": "winter",
+   "features": [
+    "Snow",
+    "Deep forest",
+    "Frozen bog"
+   ],
+   "winter": false,
+   "img": "img/maps/ural_taiga.webp",
+   "thumb": "img/maps/thumb/ural_taiga.webp",
+   "imgWinter": null,
+   "tagline": "Where the Union hid its answer.",
+   "story": "For a year this forest hid the Soviet Union's answer to the bomb. The factories behind the Urals built it in secret, the long lanes through the taiga carried it west by night, and the snow covered the tracks by morning. Arkady Voronin did the arithmetic. When his odds of a second German bomb fell under one in ten, the trucks came out from under the trees. Now the forest is a battlefield like any other, only colder. A frozen bog runs through the middle, six isotope fields lie along the lanes, and the view ends at the next spruce. Voronin gives every attacker here a mark out of ten. Nobody has passed.",
+   "commanders": [
+    "voronin"
+   ]
+  },
+  {
+   "id": "jungle_lagoons",
+   "name": "Jungle Lagoons",
+   "description": "Dense jungle, still lagoons and muddy tracks",
+   "players": 2,
+   "size": "Medium · 432 m",
+   "meters": 432,
+   "climate": "tropical",
+   "features": [
+    "Jungle",
+    "Lagoons",
+    "Muddy tracks"
+   ],
+   "winter": false,
+   "img": "img/maps/jungle_lagoons.webp",
+   "thumb": "img/maps/thumb/jungle_lagoons.webp",
+   "imgWinter": null,
+   "tagline": "Mud, lagoons and ambushes waiting to happen.",
+   "story": "The survey team went in looking for rubber and came out with its Geiger counters ticking. Since then both sides have wanted this stretch of jungle, and neither has asked the jungle. Six isotope fields lie along muddy tracks between still brown lagoons. There is no sea, no port and no way in but the tracks, so every convoy is an ambush that has not happened yet. Tanks bog down. Infantry rot. The trees close over a burnt-out truck within a season. Both armies send their worst-behaved regiments here as a punishment, and both staffs call it a strategic priority.",
+   "commanders": []
+  },
+  {
+   "id": "oder_delta",
+   "name": "Oder Delta",
+   "description": "Coast, river mouth and four bridges",
+   "players": 2,
+   "size": "Medium · 480 m",
+   "meters": 480,
+   "climate": "temperate",
+   "features": [
+    "Coast",
+    "River mouth",
+    "Four bridges",
+    "Winter variant"
+   ],
+   "winter": true,
+   "img": "img/maps/oder_delta.webp",
+   "thumb": "img/maps/thumb/oder_delta.webp",
+   "imgWinter": "img/maps/oder_delta_winter.webp",
+   "tagline": "Downstream of the only bomb ever fired.",
+   "story": "Upriver, in December 1944, a truck with Soviet markings drove into the Red Army's camp, and at 5:07 the sun came up two hours early. The delta's fishermen still do not talk about that winter. Three commanders who saw that light now fight over the river's mouth. Valeska Strahl watched from a bunker on the German bank and still calls it the test. Nadia Volkova's brigade was in the camp's sector; she went west when her country chose to wait. Sir Edmund Ashcombe's son Tom was in the camp. Four bridges cross the delta, and the isotope fields are poor. Nobody on this map is here for the ore.",
+   "commanders": [
+    "strahl",
+    "volkova",
+    "ashcombe"
+   ]
+  },
+  {
+   "id": "ardennes_forest",
+   "name": "Ardennes Forest",
+   "description": "Autumn woods, a winding river, three stone bridges and a village in the middle",
+   "players": 2,
+   "size": "Medium · 480 m",
+   "meters": 480,
+   "climate": "temperate",
+   "features": [
+    "Autumn woods",
+    "River",
+    "Three bridges",
+    "Uranium-235",
+    "Winter variant"
+   ],
+   "winter": true,
+   "img": "img/maps/ardennes_forest.webp",
+   "thumb": "img/maps/thumb/ardennes_forest.webp",
+   "imgWinter": "img/maps/ardennes_forest_winter.webp",
+   "tagline": "Autumn woods, old enemies, three bridges.",
+   "story": "Every German general since 1870 has had a plan for the Ardennes, and every one of them looked good on paper. Walther Kronberg has a new one. It involves the village in the middle, its stone bridge, and the richest isotope fields on the map, which lie by the village and over the far bridges, as rich things do. Across the river waits Alastair Reid, who first faced Kronberg over the wire in 1917 and has spent the years since growing more patient. Kronberg is polite on the radio. He corrects Reid's dispositions as if marking a pupil's exercise. Reid answers with artillery. The leaves come down either way.",
+   "commanders": [
+    "kronberg",
+    "reid"
+   ]
+  },
+  {
+   "id": "chichen_itza",
+   "name": "Chichen Itza",
+   "description": "Deep jungle and rich fields: a lost temple in the forest, an oasis in the middle",
+   "players": 2,
+   "size": "Medium · 480 m",
+   "meters": 480,
+   "climate": "tropical",
+   "features": [
+    "Jungle",
+    "Lost temple",
+    "Rich fields",
+    "Uranium-235"
+   ],
+   "winter": false,
+   "img": "img/maps/chichen_itza.webp",
+   "thumb": "img/maps/thumb/chichen_itza.webp",
+   "imgWinter": null,
+   "tagline": "A lost temple and twelve rich fields.",
+   "story": "The temple was old when the Spanish arrived, and it has outlasted every empire that camped in its shadow since. This war may test it. Twelve rich isotope fields lie down narrow lanes in the jungle, and the temple stands on the line between the two sides, beside the oasis and the green water of the cenote. Gunners on both sides have orders not to hit it. Gunners on both sides have been given a great many orders. The forest is thick enough to hide a tank column until it is close enough to smell, and both armies have learned to use it. The old gods have kept quiet so far.",
+   "commanders": []
+  },
+  {
+   "id": "konigsberg",
+   "name": "Königsberg",
+   "description": "Ruined city on the Pregel: quays, a river island, six stone bridges, parks and factory yards",
+   "players": 2,
+   "size": "Medium · 528 m",
+   "meters": 528,
+   "climate": "temperate",
+   "features": [
+    "City",
+    "River island",
+    "Six bridges",
+    "Uranium-235",
+    "Winter variant"
+   ],
+   "winter": true,
+   "img": "img/maps/konigsberg.webp",
+   "thumb": "img/maps/thumb/konigsberg.webp",
+   "imgWinter": "img/maps/konigsberg_winter.webp",
+   "tagline": "Six bridges, one island, no good answer.",
+   "story": "In 1736 a mathematician proved that nobody can walk Königsberg's seven bridges crossing each exactly once. The war has simplified the problem: there are six now. Arkady Voronin, who taught probability in Leningrad, knows the proof by heart and finds this funny. He is the only one. The Union's road west runs through this city: stone quays, ruined blocks, factory yards and a river island with a rich isotope field at either end. Walther Kronberg holds it with the cold courtesy of a man who has dined in half the houses on the island. He has told Voronin the city is not available. Voronin has replied with odds.",
+   "commanders": [
+    "voronin",
+    "kronberg"
+   ]
+  },
+  {
+   "id": "rift_valley",
+   "name": "Rift Valley",
+   "description": "Savanna rift: ragged scarps with ramps, a soda lake, four bridges, kopjes",
+   "players": 2,
+   "size": "Medium · 528 m",
+   "meters": 528,
+   "climate": "desert",
+   "features": [
+    "Savanna",
+    "Scarps and ramps",
+    "Soda lake",
+    "Uranium-235"
+   ],
+   "winter": false,
+   "img": "img/maps/rift_valley.webp",
+   "thumb": "img/maps/thumb/rift_valley.webp",
+   "imgWinter": null,
+   "tagline": "The oldest ground on earth, contested again.",
+   "story": "The geologists say Africa is splitting along this valley, a few millimetres a year. The armies are in more of a hurry. Two rift walls run its length, and the richest isotope fields sit up on the shoulders behind the scarps, reached only by a gully or a fault ramp, which makes every climb a queue and every queue a target. On the valley floor a river runs through a shallow soda lake, crossed by four bridges, and the flamingos have mostly left. Under the kopjes lie bones older than any nation that has ever fought here. Neither staff has mentioned this in its orders. It would not change the orders.",
+   "commanders": []
+  },
+  {
+   "id": "ortler_glacier",
+   "name": "Ortler Glacier",
+   "description": "Alpine massif: an S-bent glacier, two cols, meltwater lakes, winding valleys",
+   "players": 2,
+   "size": "Medium · 528 m",
+   "meters": 528,
+   "climate": "winter",
+   "features": [
+    "Glacier",
+    "Mountain cols",
+    "Meltwater lakes",
+    "Uranium-235"
+   ],
+   "winter": false,
+   "img": "img/maps/ortler_glacier.webp",
+   "thumb": "img/maps/thumb/ortler_glacier.webp",
+   "imgWinter": null,
+   "tagline": "The ice gives back what it takes.",
+   "story": "The glacier keeps whatever it is given and hands it back slowly. Men fought up here in 1917, in tunnels cut through the ice at three thousand metres, and each summer the ice still returns a boot, a rifle or a letter. In 1946 it offers something more useful: the richest isotope field on the map lies on the ice field in the middle, among saw-tooth ridges. An army reaches it up one ice tongue and down the other, over the two cols, or the long way round past the meltwater lakes and their bridges. Walther Kronberg commands here, which suits the place. Cold, slow, polite. When he loses, the ice cracks.",
+   "commanders": [
+    "kronberg"
+   ]
+  },
+  {
+   "id": "red_sea_straits",
+   "name": "Red Sea Straits",
+   "description": "Desert coasts, two bridged ways over, an oasis isle for the navies",
+   "players": 2,
+   "size": "Large · 576 m",
+   "meters": 576,
+   "climate": "desert",
+   "features": [
+    "Strait",
+    "Naval",
+    "Six bridges"
+   ],
+   "winter": false,
+   "img": "img/maps/red_sea_straits.webp",
+   "thumb": "img/maps/thumb/red_sea_straits.webp",
+   "imgWinter": null,
+   "tagline": "A bottleneck on a balance sheet.",
+   "story": "Henning Kassner's father ran ships through these straits to Bombay and back, and the boy could read a cargo manifest before he could read a newspaper. The son sees the place the same way: a bottleneck on a balance sheet. Two desert coasts face each other across the water, joined by two bridged ways over, with an oasis isle between them for whoever holds the sea. Six isotope fields lie on the land, four small ones on the islands. The bridges fall sooner or later; then the land fields become island fields and the navies earn their pay. Kassner has costed this already. He does not like the number.",
+   "commanders": [
+    "kassner"
+   ]
+  },
+  {
+   "id": "pripyat_marshes",
+   "name": "Pripyat Marshes",
+   "description": "Summer bog: a winding river, three bridges, reed pools, wooded sand ridges and a railway causeway",
+   "players": 2,
+   "size": "Large · 576 m",
+   "meters": 576,
+   "climate": "temperate",
+   "features": [
+    "Marsh",
+    "River",
+    "Railway causeway",
+    "Uranium-235",
+    "Winter variant"
+   ],
+   "winter": true,
+   "img": "img/maps/pripyat_marshes.webp",
+   "thumb": "img/maps/thumb/pripyat_marshes.webp",
+   "imgWinter": "img/maps/pripyat_marshes_winter.webp",
+   "tagline": "The Union's road west, through the mud.",
+   "story": "Armies have gone round the Pripyat marshes for centuries, and for good reason. Reed beds that look like meadows take a tank to the turret. The only firm ground is a few wooded sand ridges, the roads, and the railway causeway that crosses the winding river on the middle of three bridges. The Union's road west runs straight through. Nadia Volkova is waiting at the other end of it. She once called Arkady Voronin's numbers cowardice to his face and went west. He has since worked out her chances on this ground to two decimal places. He has not told her. She has not asked.",
+   "commanders": [
+    "voronin",
+    "volkova"
+   ]
+  },
+  {
+   "id": "baltic_skerries",
+   "name": "Baltic Skerries",
+   "description": "Wooded islands, bridged sounds, clear shallows",
+   "players": 2,
+   "size": "Large · 576 m",
+   "meters": 576,
+   "climate": "temperate",
+   "features": [
+    "Islands",
+    "Seven bridges",
+    "Naval",
+    "Winter variant"
+   ],
+   "winter": true,
+   "img": "img/maps/baltic_skerries.webp",
+   "thumb": "img/maps/thumb/baltic_skerries.webp",
+   "imgWinter": "img/maps/baltic_skerries_winter.webp",
+   "tagline": "Seven bridges, clear water, a patient listener.",
+   "story": "Seven bridges tie the skerries together, so a tank can drive to every isotope field on the map, while a ship must think twice before every sound it enters: a long hull may not get past the next bridge. The water is clear enough to count the stones on the bottom, which is bad news for anything trying to hide in it. Anton Lindner does not mind. He commanded a U-boat from the first day of the war to the last, and he fights on land the same way: he waits, listens and lets the enemy make the noise. In the skerries there is always noise. Engines echo off the granite. Lindner hears every one.",
+   "commanders": [
+    "lindner"
+   ]
+  },
+  {
+   "id": "great_erg",
+   "name": "Great Erg",
+   "description": "Huge sand sea for four, mesas and a palm oasis",
+   "players": 4,
+   "size": "Large · 576 m",
+   "meters": 576,
+   "climate": "desert",
+   "features": [
+    "Sand sea",
+    "Mesas",
+    "Oasis"
+   ],
+   "winter": false,
+   "img": "img/maps/great_erg.webp",
+   "thumb": "img/maps/thumb/great_erg.webp",
+   "imgWinter": null,
+   "tagline": "Forty rubber tanks lie under the sand.",
+   "story": "Somewhere under these dunes lie forty rubber tanks, or what is left of them. In the desert campaign Felix Marlowe put a whole division of dummies in front of the Reich's attack while the real one went round behind, and it worked, except that Jakob Brenneisen shot up forty of them anyway. Brenneisen still counts them as kills. Marlowe still counts them as a success. The Great Erg is a sea of sand for four armies, with mesas, a palm oasis and twelve small isotope fields that run dry fast, so nobody sits still for long. Out here a tank on the horizon may be real. Ask Brenneisen.",
+   "commanders": [
+    "marlowe",
+    "brenneisen"
+   ]
+  },
+  {
+   "id": "hammer_and_scythe",
+   "name": "Hammer And Scythe",
+   "description": "Islands and cliff plateaus, two high bridges and a low one",
+   "players": 4,
+   "size": "Large · 576 m",
+   "meters": 576,
+   "climate": "temperate",
+   "features": [
+    "Cliff plateaus",
+    "Islands",
+    "Richest ore",
+    "Winter variant"
+   ],
+   "winter": true,
+   "img": "img/maps/hammer_and_scythe.webp",
+   "thumb": "img/maps/thumb/hammer_and_scythe.webp",
+   "imgWinter": "img/maps/hammer_and_scythe_winter.webp",
+   "tagline": "The richest ground in the war.",
+   "story": "Nobody remembers who named this place, and the surveyors were told to stop asking and count the ore instead. They are still counting. There is more isotope ore on these cliff plateaus and islands than anywhere else in the war, and the only ways between the heights are two high bridges and a low one. Jakob Brenneisen, a blacksmith's son, likes the name. Bruno Granitz, a quarryman's son, likes the cliffs. Both believe ground is taken with iron and soldiers, and both have noticed that the enemy reads survey reports too. Whoever holds the bridges eats. The others look up at the plateaus and do sums.",
+   "commanders": [
+    "brenneisen",
+    "granitz"
+   ]
+  },
+  {
+   "id": "coral_atoll",
+   "name": "Coral Atoll",
+   "description": "Ring of palm islands round a clear lagoon",
+   "players": 2,
+   "size": "Large · 576 m",
+   "meters": 576,
+   "climate": "tropical",
+   "features": [
+    "Atoll",
+    "Lagoon island",
+    "Naval",
+    "Four bridges"
+   ],
+   "winter": false,
+   "img": "img/maps/coral_atoll.webp",
+   "thumb": "img/maps/thumb/coral_atoll.webp",
+   "imgWinter": null,
+   "tagline": "A ring of palms round one prize.",
+   "story": "From the air the atoll is a green ring on blue glass, and Wade Hollis prefers to see it from the air. A chain of palm islands runs round a lagoon so clear that his planes' shadows reach the bottom, and four bridges join the ring. In the middle of the lagoon sits one small island with one isotope field on it, close enough to both sides that each can watch the other's builders set out. It always goes early. Hollis fights here as he flew over Europe: low, fast and from wherever nobody is looking. The lagoon was quiet for ten thousand years. It is not quiet now.",
+   "commanders": [
+    "hollis"
+   ]
+  },
+  {
+   "id": "krakatau",
+   "name": "Krakatau",
+   "description": "Black sand coasts round a volcano island; lava flows through the jungle",
+   "players": 2,
+   "size": "Large · 576 m",
+   "meters": 576,
+   "climate": "tropical",
+   "features": [
+    "Volcano",
+    "Strait",
+    "Six bridges",
+    "Uranium-235"
+   ],
+   "winter": false,
+   "img": "img/maps/krakatau.webp",
+   "thumb": "img/maps/thumb/krakatau.webp",
+   "imgWinter": null,
+   "tagline": "An active volcano. Fight anyway.",
+   "story": "This volcano blew itself apart in 1883 with the loudest noise in recorded history. It still holds the record; the bomb on the Oder is remembered for its light. In 1927 a new cone, the Child of Krakatau, rose out of the sea, and on its jungle apron lie the four richest isotope fields in the strait, reachable only by transport. Both coasts are black sand and jungle, bridged at either end of the strait, and lava still runs down through the trees. Officers on both sides have asked whether it is wise to fight on an active volcano. The staffs answered that it is not wise to fight anywhere, and to carry on.",
+   "commanders": []
+  },
+  {
+   "id": "suburban_hell",
+   "name": "Suburban Hell",
+   "description": "Garden suburb for four, 2v2: villa streets, hedges and fruit trees round an old village green, allotments north and south, a park between allies",
+   "players": 4,
+   "size": "Large · 624 m",
+   "meters": 624,
+   "climate": "temperate",
+   "features": [
+    "Suburb",
+    "2v2",
+    "Gardens and hedges",
+    "Uranium-235",
+    "Winter variant"
+   ],
+   "winter": true,
+   "img": "img/maps/suburban_hell.webp",
+   "thumb": "img/maps/thumb/suburban_hell.webp",
+   "imgWinter": "img/maps/suburban_hell_winter.webp",
+   "tagline": "Mind the roses. Then drive through them.",
+   "story": "Before the war the worst thing that happened here was a neighbour's hedge. Now every hedge may hide an anti-tank gun, the allotments grow shell holes and cabbages in equal numbers, and the two rich isotope fields on the old village green have turned the summer fete into a tank battle. Rex Donnelly sold cars to people like these. He calls the place a showroom and has said so on the radio, at length. Viktor von Kladow finds the whole map beneath him, which has not stopped him wanting to win it. Neither man has ever lost. One of them is about to, and he will say it does not count.",
+   "commanders": [
+    "donnelly",
+    "kladow"
+   ]
+  },
+  {
+   "id": "the_dam",
+   "name": "The Dam",
+   "description": "A valley under a great arch dam: bring it down and the flood takes everything",
+   "players": 4,
+   "size": "Large · 624 m",
+   "meters": 624,
+   "climate": "temperate",
+   "features": [
+    "Dam",
+    "Flood",
+    "Valley",
+    "Uranium-235",
+    "Winter variant"
+   ],
+   "winter": true,
+   "img": "img/maps/the_dam.webp",
+   "thumb": "img/maps/thumb/the_dam.webp",
+   "imgWinter": "img/maps/the_dam_winter.webp",
+   "tagline": "Thirty metres of water, waiting for a reason.",
+   "story": "Thirty metres of water stand behind a concrete arch at the head of the valley, and four armies have built their bases underneath it. Everyone has noticed. The richest isotope field lies at the foot of the dam, in the mouth of the gorge, and it will be the first thing to drown. Lucien Morvan has blown up bridges, tunnels and trains, but never a dam, and he has been seen studying this one with professional interest. Bruno Granitz has ordered his men to hold the valley floor regardless. If the dam goes, the water takes everything: tanks, trees, villages, orders. The last one standing wins. Morvan's charges are already wired.",
+   "commanders": [
+    "morvan",
+    "granitz"
+   ]
+  },
+  {
+   "id": "painted_canyon",
+   "name": "Painted Canyon",
+   "description": "Red desert for four: a river canyon, five high bridges, flat-topped mesas",
+   "players": 4,
+   "size": "Large · 624 m",
+   "meters": 624,
+   "climate": "desert",
+   "features": [
+    "Canyon",
+    "Five high bridges",
+    "Mesas"
+   ],
+   "winter": false,
+   "img": "img/maps/painted_canyon.webp",
+   "thumb": "img/maps/thumb/painted_canyon.webp",
+   "imgWinter": null,
+   "tagline": "Five high bridges over a red canyon.",
+   "story": "Felix Marlowe painted scenery for London's theatres before the war, and he says nobody ever painted anything as well as this canyon painted itself. Red walls drop in terraced bands to a river at the bottom. Five high stone bridges cross it rim to rim, and they are the only way over: a fallen one cuts a road off for good. Four armies share the plain, the mesas and the dry washes between them, and the richer isotope fields lie in the canyon's bends. Marlowe has asked for a sixth bridge, made of canvas, with a convincing shadow. His opponents have learned to count the bridges twice.",
+   "commanders": [
+    "marlowe"
+   ]
+  },
+  {
+   "id": "joachimsthal",
+   "name": "Joachimsthal",
+   "description": "Uranium mine for four: spruce woods, granite tors, mining villages and a terraced pit in the middle",
+   "players": 4,
+   "size": "Large · 624 m",
+   "meters": 624,
+   "climate": "temperate",
+   "features": [
+    "Uranium mine",
+    "Open pit",
+    "Mining villages",
+    "Uranium-235",
+    "Winter variant"
+   ],
+   "winter": true,
+   "img": "img/maps/joachimsthal.webp",
+   "thumb": "img/maps/thumb/joachimsthal.webp",
+   "imgWinter": "img/maps/joachimsthal_winter.webp",
+   "tagline": "Uranium at the bottom of the pit.",
+   "story": "Miners have dug silver and then pitchblende out of these hills for four hundred years; the dollar takes its name from the coins struck here. In 1946 the Reich digs uranium, and the open pit in the middle, cut down in quarry benches, holds the richest field on the map. Four straight ramps lead down, one toward each base, so every attack ends in a queue. Valeska Strahl's laboratories run on ore like this. Lucien Morvan spent three years blowing up the trains that carried it and missed the one that mattered. Now he would like to see where it comes from. Strahl has invited him down the ramp.",
+   "commanders": [
+    "strahl",
+    "morvan"
+   ]
+  },
+  {
+   "id": "ice_lake",
+   "name": "Ice Lake",
+   "description": "A frozen lake for four: the battle is on the ice, and the ice breaks",
+   "players": 4,
+   "size": "Large · 624 m",
+   "meters": 624,
+   "climate": "winter",
+   "features": [
+    "Frozen lake",
+    "Breaking ice",
+    "Islands"
+   ],
+   "winter": false,
+   "img": "img/maps/ice_lake.webp",
+   "thumb": "img/maps/thumb/ice_lake.webp",
+   "imgWinter": null,
+   "tagline": "The ice holds. Until it doesn't.",
+   "story": "The lake froze in November and will not thaw before the war ends, one way or the other. Most of the map is ice, half a metre thick or a little more, and the richest isotope fields lie out on the middle island and the islets off each shore, where every army must walk to reach them. The ice carries a tank. It does not carry ten standing together, and it does not carry shellfire. Anton Lindner commands here and says he can hear it: the creak under a column, the strain before the crack. His men believe him. They walk where he tells them to, and they spread out.",
+   "commanders": [
+    "lindner"
+   ]
+  },
+  {
+   "id": "lapland_lakes",
+   "name": "Lapland Lakes",
+   "description": "Arctic lake maze for four: winding eskers, bridged narrows, a great middle field",
+   "players": 4,
+   "size": "Large · 624 m",
+   "meters": 624,
+   "climate": "winter",
+   "features": [
+    "Lake maze",
+    "Eskers",
+    "Eight bridges"
+   ],
+   "winter": false,
+   "img": "img/maps/lapland_lakes.webp",
+   "thumb": "img/maps/thumb/lapland_lakes.webp",
+   "imgWinter": null,
+   "tagline": "A thousand lakes and a sniper's ridge.",
+   "story": "An ice sheet sat on Lapland for a hundred thousand years, and when it left it dropped its gravel in long winding ridges between a thousand lakes. Each army's esker runs from its base to the middle island, where the great isotope field lies; the tundra roads to the neighbours cross two bridged narrows each. Nadia Volkova likes eskers. She began the war as a sniper on the Volga and still thinks in sight lines, and a gravel ridge over open water is the longest sight line in the north. Her enemies here learn to keep their heads down. Most of them learn it once.",
+   "commanders": [
+    "volkova"
+   ]
+  },
+  {
+   "id": "sicilian_coast",
+   "name": "Sicilian Coast",
+   "description": "Ragged limestone bays, winding straits and isles round one inner sea, for four",
+   "players": 4,
+   "size": "Huge · 672 m",
+   "meters": 672,
+   "climate": "temperate",
+   "features": [
+    "Inner sea",
+    "Naval",
+    "Straits",
+    "Winter variant"
+   ],
+   "winter": true,
+   "img": "img/maps/sicilian_coast.webp",
+   "thumb": "img/maps/thumb/sicilian_coast.webp",
+   "imgWinter": "img/maps/sicilian_coast_winter.webp",
+   "tagline": "Four coasts round one inner sea.",
+   "story": "Olive groves are bad tank country: you cannot see past the next row. Douglas Thorne learned that in Sicily in 1943 and has disliked olives ever since. He is back. Four rocky coasts ring one inner sea, each joined to its neighbours by a single bridge over a strait, and each has a sandy cove under its headland, made for landing craft. The home fields come by road. The isles at the straits' mouths and the great isle in the middle come only by ship, and they go to whoever ships first. Thorne has no patience for boats. He has even less for losing the middle to someone who had some.",
+   "commanders": [
+    "thorne"
+   ]
+  },
+  {
+   "id": "isotope_basin",
+   "name": "Isotope Basin",
+   "description": "Huge rock-rimmed basin, 14 isotope fields",
+   "players": 8,
+   "size": "Huge · 672 m",
+   "meters": 672,
+   "climate": "temperate",
+   "features": [
+    "Rock-rimmed basin",
+    "Many fields",
+    "Four bridges",
+    "Uranium-235",
+    "Winter variant"
+   ],
+   "winter": true,
+   "img": "img/maps/isotope_basin.webp",
+   "thumb": "img/maps/thumb/isotope_basin.webp",
+   "imgWinter": "img/maps/isotope_basin_winter.webp",
+   "tagline": "Eight armies, one basin, ore everywhere.",
+   "story": "Valeska Strahl calls the basin a sample. A ring of rock walls holds enough isotope fields for eight armies, as if someone had built a crucible for the war and forgotten to light it. Her geologists cannot agree why there is so much ore in one place. Her colleagues in Berlin asked to study it before anyone drove a tank across it, and nobody listened to them. Eight bases sit round the rim, four bridges cross the water, the fields lie scattered over the floor, and the far ones are worth the walk. Strahl watches and takes notes. She is curious which of you fails first.",
+   "commanders": [
+    "strahl"
+   ]
+  },
+  {
+   "id": "lake_brienz",
+   "name": "Lake Brienz",
+   "description": "Alpine lake, 2v2: north shore against south shore, by sea and air",
+   "players": 4,
+   "size": "Huge · 672 m",
+   "meters": 672,
+   "climate": "temperate",
+   "features": [
+    "Alpine lake",
+    "2v2",
+    "Naval",
+    "No bridges",
+    "Winter variant"
+   ],
+   "winter": true,
+   "img": "img/maps/lake_brienz.webp",
+   "thumb": "img/maps/thumb/lake_brienz.webp",
+   "imgWinter": "img/maps/lake_brienz_winter.webp",
+   "tagline": "Two shores, one lake, no bridge.",
+   "story": "Switzerland kept out of the war for seven years and would have liked to keep out of this one. Then isotope ore turned up along both shores of the Brienzersee. The lake runs corner to corner between alpine meadows on the north shore and steep dark forest on the south, and there is no bridge: whoever wants the other shore comes by boat or by air. The Duke of Harrowmere commands from a hotel terrace and finds the view charming. Across the water Viktor von Kladow has his guns trained on the terrace. In 1937 the Duke seated him at the children's table. Von Kladow would like to discuss it.",
+   "commanders": [
+    "harrowmere",
+    "kladow"
+   ]
+  },
+  {
+   "id": "wendelstadt",
+   "name": "Wendelstadt",
+   "description": "Dense ruined town centre for six, 3v3: a cathedral square in the old town's alleys, a ring boulevard, market squares north and south",
+   "players": 6,
+   "size": "Huge · 720 m",
+   "meters": 720,
+   "climate": "temperate",
+   "features": [
+    "City",
+    "3v3",
+    "Street fighting",
+    "Uranium-235",
+    "Winter variant"
+   ],
+   "winter": true,
+   "img": "img/maps/wendelstadt.webp",
+   "thumb": "img/maps/thumb/wendelstadt.webp",
+   "imgWinter": "img/maps/wendelstadt_winter.webp",
+   "tagline": "Street by street, papers checked at every corner.",
+   "story": "Wendelstadt took six hundred years to build and one winter to knock down. What is left is alleys. Three armies a side fight through the old town toward the cathedral square, where the two richest isotope fields lie, while the market squares north and south change hands by the hour. Henning Kassner's quartermasters run the depots here, and his paperwork is immaculate. That is the trouble. Sir Edmund Ashcombe once traced the papers of a certain truck to Kassner's office, and he has not trusted a document since. In Wendelstadt he checks every man who comes through the gate square, his own staff first. It slows things down. He does not care.",
+   "commanders": [
+    "kassner",
+    "ashcombe"
+   ]
+  },
+  {
+   "id": "dodecanese",
+   "name": "Dodecanese",
+   "description": "Two island chains of two bases each, bridged within, the sea between them",
+   "players": 4,
+   "size": "Huge · 720 m",
+   "meters": 720,
+   "climate": "temperate",
+   "features": [
+    "Island chains",
+    "Naval",
+    "Bridges",
+    "Winter variant"
+   ],
+   "winter": true,
+   "img": "img/maps/dodecanese.webp",
+   "thumb": "img/maps/thumb/dodecanese.webp",
+   "imgWinter": "img/maps/dodecanese_winter.webp",
+   "tagline": "Past saving since 1943. Send the Duke.",
+   "story": "The War Office lost the Dodecanese in 1943 and has been trying to get them back in small boats ever since, which is how it lost them the first time. Now High Command has sent for the Duke of Harrowmere, as it does when a front is past saving. Two chains of islands face each other across the Aegean, two bases on each, the islands of a chain joined by bridges. The middle field and the enemy's chain can be reached only by ship. The Duke studied the map for a week and declared the matter simple. He has not yet said for whom. His staff have learned not to ask.",
+   "commanders": [
+    "harrowmere"
+   ]
+  },
+  {
+   "id": "narvik_fjords",
+   "name": "Narvik Fjords",
+   "description": "Snowbound fjords, the rich islands and the enemy only by ship",
+   "players": 2,
+   "size": "Huge · 720 m",
+   "meters": 720,
+   "climate": "winter",
+   "features": [
+    "Fjords",
+    "Naval",
+    "Rich islands"
+   ],
+   "winter": false,
+   "img": "img/maps/narvik_fjords.webp",
+   "thumb": "img/maps/thumb/narvik_fjords.webp",
+   "imgWinter": null,
+   "tagline": "Deep water, rich islands, an old trick.",
+   "story": "Off the coast of Scotland, in 1942, Anton Lindner put his last four torpedoes into a battleship. It was made of timber and canvas: one of Felix Marlowe's. The real destroyer that came for him afterwards killed seven of his men. Four years later the two face each other across the fjords of Narvik, where the water is deep enough to hide a U-boat and the mountains steep enough to hide almost anything else. A few fields lie on the coasts; the rich ones lie on the islands, and the enemy can be reached only by ship. Lindner listens to every hull that moves. He no longer trusts what he hears.",
+   "commanders": [
+    "lindner",
+    "marlowe"
+   ]
+  },
+  {
+   "id": "bismarck_sea",
+   "name": "Bismarck Sea",
+   "description": "Four volcano islands; the great field in the middle and every enemy only by ship",
+   "players": 4,
+   "size": "Huge · 768 m",
+   "meters": 768,
+   "climate": "tropical",
+   "features": [
+    "Islands",
+    "Naval",
+    "Volcanoes"
+   ],
+   "winter": false,
+   "img": "img/maps/bismarck_sea.webp",
+   "thumb": "img/maps/thumb/bismarck_sea.webp",
+   "imgWinter": null,
+   "tagline": "Four islands. Everything else by ship.",
+   "story": "The Bismarck Sea is named for a chancellor who never saw it, and in 1946 it is fought over by men who would rather not see it either. Four volcanic islands, one army on each, and nothing joins anything by land. Every enemy is a voyage away. In the middle lies the great field, the richest in the sea, and whoever settles it first feeds the war while the others watch through binoculars. Rex Donnelly treats it like a kickoff: build fast, ship early, get builders onto the middle before the others finish breakfast. It works often enough that nobody has told him what happens to transports that sail without escorts.",
+   "commanders": [
+    "donnelly"
+   ]
+  },
+  {
+   "id": "kreuzfurt",
+   "name": "Kreuzfurt",
+   "description": "Big ruined city for eight, 4v4: two rivers cross round a cathedral island, twelve stone bridges, a ring boulevard and factory yards",
+   "players": 8,
+   "size": "Huge · 768 m",
+   "meters": 768,
+   "climate": "temperate",
+   "features": [
+    "City",
+    "4v4",
+    "Twelve bridges",
+    "Uranium-235",
+    "Winter variant"
+   ],
+   "winter": true,
+   "img": "img/maps/kreuzfurt.webp",
+   "thumb": "img/maps/thumb/kreuzfurt.webp",
+   "imgWinter": "img/maps/kreuzfurt_winter.webp",
+   "tagline": "Two rivers, twelve bridges, eight armies.",
+   "story": "Kreuzfurt grew up where two rivers cross, and for a century every railway in the region ran through it. That made it Henning Kassner's favourite station and Wade Hollis's favourite target: thirty-one locomotives are painted under Hollis's cockpit, and every one pulled Kassner's freight. Lucien Morvan, a railway engineer before he was a partisan, knows the city's twelve stone bridges by their load limits. Eight armies fight here, four against four, round the cathedral island where the rivers meet and the four richest isotope fields lie. Kassner has a balance sheet for every bridge. Morvan has a charge for every bridge. Hollis prefers whatever is crossing them.",
+   "commanders": [
+    "kassner",
+    "morvan",
+    "hollis"
+   ]
+  }
+ ]
+}

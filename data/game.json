@@ -1,0 +1,7001 @@
+{
+ "generated": "2026-12-09",
+ "factions": [
+  {
+   "id": "reich",
+   "name": "Atomic Reich",
+   "color": "#c0452f",
+   "emblem": "img/emblems/reich.webp"
+  },
+  {
+   "id": "coalition",
+   "name": "Coalition",
+   "color": "#4a86c8",
+   "emblem": "img/emblems/coalition.webp"
+  },
+  {
+   "id": "soviet",
+   "name": "Soviet Union",
+   "color": "#8a6ae0",
+   "emblem": "img/emblems/soviet.webp"
+  },
+  {
+   "id": "shared",
+   "name": "All sides",
+   "color": "#c9a227",
+   "emblem": null
+  }
+ ],
+ "sections": [
+  {
+   "id": "how",
+   "faction": "shared",
+   "title": "All sides · How it works",
+   "tab": "HOW IT WORKS"
+  },
+  {
+   "id": "reich_infantry",
+   "faction": "reich",
+   "title": "Atomic Reich · Infantry",
+   "tab": "INFANTRY"
+  },
+  {
+   "id": "reich_armour",
+   "faction": "reich",
+   "title": "Atomic Reich · Armour",
+   "tab": "ARMOUR"
+  },
+  {
+   "id": "reich_air",
+   "faction": "reich",
+   "title": "Atomic Reich · Air",
+   "tab": "AIR"
+  },
+  {
+   "id": "reich_navy",
+   "faction": "reich",
+   "title": "Atomic Reich · Navy",
+   "tab": "NAVY"
+  },
+  {
+   "id": "reich_support",
+   "faction": "reich",
+   "title": "Atomic Reich · Support",
+   "tab": "SUPPORT"
+  },
+  {
+   "id": "reich_buildings",
+   "faction": "reich",
+   "title": "Atomic Reich · Buildings",
+   "tab": "BUILDINGS"
+  },
+  {
+   "id": "coalition_infantry",
+   "faction": "coalition",
+   "title": "Coalition · Infantry",
+   "tab": "INFANTRY"
+  },
+  {
+   "id": "coalition_armour",
+   "faction": "coalition",
+   "title": "Coalition · Armour",
+   "tab": "ARMOUR"
+  },
+  {
+   "id": "coalition_air",
+   "faction": "coalition",
+   "title": "Coalition · Air",
+   "tab": "AIR"
+  },
+  {
+   "id": "coalition_navy",
+   "faction": "coalition",
+   "title": "Coalition · Navy",
+   "tab": "NAVY"
+  },
+  {
+   "id": "coalition_support",
+   "faction": "coalition",
+   "title": "Coalition · Support",
+   "tab": "SUPPORT"
+  },
+  {
+   "id": "coalition_buildings",
+   "faction": "coalition",
+   "title": "Coalition · Buildings",
+   "tab": "BUILDINGS"
+  },
+  {
+   "id": "soviet_infantry",
+   "faction": "soviet",
+   "title": "Soviet Union · Infantry",
+   "tab": "INFANTRY"
+  },
+  {
+   "id": "soviet_armour",
+   "faction": "soviet",
+   "title": "Soviet Union · Armour",
+   "tab": "ARMOUR"
+  },
+  {
+   "id": "soviet_air",
+   "faction": "soviet",
+   "title": "Soviet Union · Air",
+   "tab": "AIR"
+  },
+  {
+   "id": "soviet_navy",
+   "faction": "soviet",
+   "title": "Soviet Union · Navy",
+   "tab": "NAVY"
+  },
+  {
+   "id": "soviet_support",
+   "faction": "soviet",
+   "title": "Soviet Union · Support",
+   "tab": "SUPPORT"
+  },
+  {
+   "id": "soviet_buildings",
+   "faction": "soviet",
+   "title": "Soviet Union · Buildings",
+   "tab": "BUILDINGS"
+  },
+  {
+   "id": "field",
+   "faction": "shared",
+   "title": "All sides · In the field",
+   "tab": "FIELD"
+  }
+ ],
+ "entries": [
+  {
+   "id": "grenadier",
+   "section": "reich_infantry",
+   "faction": "reich",
+   "kind": "unit",
+   "name": "Assault Infantry",
+   "role": "Sturmgrenadier",
+   "lore": "The Reich trains them in six days and sends them out in twenties. A burst from the machine pistol clears a treeline or a trench, and a squad of them will take a bunker and hold it for a week. Against armour they are noise. Officers are told not to count them.",
+   "img": "img/units/grenadier.webp",
+   "stats": [
+    [
+     "Cost",
+     "$150"
+    ],
+    [
+     "Hull",
+     "120"
+    ],
+    [
+     "Armour",
+     "Infantry"
+    ],
+    [
+     "Speed",
+     "3.5 m/s"
+    ],
+    [
+     "Range",
+     "14 m"
+    ],
+    [
+     "Damage",
+     "6"
+    ]
+   ],
+   "code": "AR-01",
+   "does": "Reich assault infantry with a submachine gun, fired in bursts. Cheap and quick to train; deadly to infantry, harmless to armour. Garrisons bunkers."
+  },
+  {
+   "id": "klaus",
+   "section": "reich_infantry",
+   "faction": "reich",
+   "kind": "unit",
+   "name": "Panzer Klaus",
+   "role": "Panzerjäger",
+   "lore": "The Reich issues the heavy tube to one man in a company, and he carries his own rounds. He opens fire from further out than any tank can answer, then kneels in the open to load the next one by hand. The crews call him Panzer Klaus: of every man in the company, he is the one who goes looking for tanks. Caught on one knee with the tube empty, he is a man in a leather coat.",
+   "img": "img/units/klaus.webp",
+   "stats": [
+    [
+     "Cost",
+     "$1,300"
+    ],
+    [
+     "Hull",
+     "220"
+    ],
+    [
+     "Armour",
+     "Infantry"
+    ],
+    [
+     "Speed",
+     "3 m/s"
+    ],
+    [
+     "Range",
+     "26 m"
+    ],
+    [
+     "Damage",
+     "380"
+    ]
+   ],
+   "code": "AR-02",
+   "does": "Reich tank and helicopter hunter with a heavy rocket tube. Outranges tanks and fires standing: each rocket bursts into a fireball the size of a tank and brings a Hornet down. He kneels to load every round by hand, so he fires seldom. Dear, and easy prey for machine guns."
+  },
+  {
+   "id": "offizier",
+   "section": "reich_infantry",
+   "faction": "reich",
+   "kind": "unit",
+   "name": "Field Officer",
+   "role": "Beobachter",
+   "lore": "A peaked cap, a greatcoat and a pair of field glasses worth more than his pistol. He walks to the highest ground he can find, lifts the glasses and the guns behind him start getting map squares. From a lone hill he sees twice as far as from a field, but never over the next ridge: what is behind a hill is behind it for him too. With the glasses up he stands still and his hands are full.",
+   "img": "img/units/offizier.webp",
+   "stats": [
+    [
+     "Cost",
+     "$500"
+    ],
+    [
+     "Hull",
+     "100"
+    ],
+    [
+     "Armour",
+     "Infantry"
+    ],
+    [
+     "Speed",
+     "3.5 m/s"
+    ],
+    [
+     "Range",
+     "—"
+    ],
+    [
+     "Damage",
+     "—"
+    ]
+   ],
+   "code": "AR-03",
+   "does": "Reich reconnaissance officer. Ordered to, he stands and raises his binoculars: he sees 50 m, and up to 85 m from a hill or ridge, though never through the ground. Spots for the artillery. Unarmed: keep him away from the fighting."
+  },
+  {
+   "id": "strahlwerfer",
+   "section": "reich_infantry",
+   "faction": "reich",
+   "kind": "unit",
+   "name": "Strahlwerfer",
+   "role": "Strahlwerfer",
+   "lore": "Riveted plate, a closed helmet and a Strahlrohr fed by the isotope drum on his back. The beam comes out bent and he has to lean into it to hold it on anything, but whatever soldier it touches does not get up again. Pointed at the ground it leaves a pool that burns men and engines for a minute as hot as a bomb's fallout; brick and concrete do not mind it. When the drum goes, so does he, in every direction at once. Left alone he sits down.",
+   "img": "img/units/strahlwerfer.webp",
+   "stats": [
+    [
+     "Cost",
+     "$1,500"
+    ],
+    [
+     "Hull",
+     "300"
+    ],
+    [
+     "Armour",
+     "Infantry"
+    ],
+    [
+     "Speed",
+     "2.6 m/s"
+    ],
+    [
+     "Range",
+     "22 m"
+    ],
+    [
+     "Damage",
+     "120"
+    ]
+   ],
+   "code": "AR-04",
+   "does": "Reich radiation trooper in riveted plate under a closed helmet, an isotope pack on his back feeding his Strahlrohr. Its bent green beam kills any soldier it touches and burns vehicles and buildings like a tank gun. Force-fired at the ground it leaves a pool of isotope slime that burns men and machines for a minute as hot as a nuke's fallout; buildings shrug it off. Slow and dear; fallout can't touch him, rockets and tanks can, and when he falls his pack bursts. Left standing he sits down."
+  },
+  {
+   "id": "kettenkrad",
+   "section": "reich_armour",
+   "faction": "reich",
+   "kind": "unit",
+   "name": "Annihilator",
+   "role": "Isotopen-Laserpanzer",
+   "lore": "The first vehicle built around a reactor instead of a boiler. The emitter glows for a full second before it fires, which gunners on the other side call the worst second of the war. Cheap enough to lose and quick enough to flank.",
+   "img": "img/units/kettenkrad.webp",
+   "stats": [
+    [
+     "Cost",
+     "$600"
+    ],
+    [
+     "Hull",
+     "320"
+    ],
+    [
+     "Armour",
+     "Light"
+    ],
+    [
+     "Speed",
+     "7.5 m/s"
+    ],
+    [
+     "Range",
+     "18 m"
+    ],
+    [
+     "Damage",
+     "40"
+    ]
+   ],
+   "code": "AR-05",
+   "does": "Isotope-laser tank. Its glowing emitter fires short laser bursts."
+  },
+  {
+   "id": "bleiwolf",
+   "section": "reich_armour",
+   "faction": "reich",
+   "kind": "unit",
+   "name": "Bleiwolf",
+   "role": "Mittlerer Bleipanzer",
+   "lore": "A turret cast in lead and skirts of lead plate: the one tank the Reich sends into its own fallout. The isotope drum behind the turret feeds the gun, and every round leaves it dark; the crew count the seconds by its green light coming back and the rotor winding up to a whine. Enemy gunners learned to fire when the drum goes dark.",
+   "img": "img/units/bleiwolf.webp",
+   "stats": [
+    [
+     "Cost",
+     "$1,100"
+    ],
+    [
+     "Hull",
+     "650"
+    ],
+    [
+     "Armour",
+     "Heavy"
+    ],
+    [
+     "Speed",
+     "5 m/s"
+    ],
+    [
+     "Range",
+     "22 m"
+    ],
+    [
+     "Damage",
+     "55"
+    ]
+   ],
+   "code": "AR-06",
+   "does": "The Reich's main battle tank: a cast lead turret and lead skirts over a camouflaged hull, its gun fed by the isotope drum that glows and spins up behind the turret as it reloads. Money for money it beats the Sherman, the Aegis-Tank and the Medved; massed rocket infantry beat it. The lead keeps fallout out: it fights on where other tanks melt, and can follow your own nuke in."
+  },
+  {
+   "id": "kugelpanzer",
+   "section": "reich_armour",
+   "faction": "reich",
+   "kind": "unit",
+   "name": "Kugelpanzer",
+   "role": "Einmann-Spähkugel",
+   "lore": "A steel ball with one man folded inside it, two tread drums and a tail wheel to keep him the right way up. Nothing on the ground is faster, and nothing with a gun is cheaper: the gun is whatever the man brought with him, poked through the slit. He has to stop to use it, because at speed he can see the sky, the mud and the sky again. Scouts are told to look, count and leave. Infantry in the open learn that it does not go round.",
+   "img": "img/units/kugelpanzer.webp",
+   "stats": [
+    [
+     "Cost",
+     "$250"
+    ],
+    [
+     "Hull",
+     "180"
+    ],
+    [
+     "Armour",
+     "Light"
+    ],
+    [
+     "Speed",
+     "11.5 m/s"
+    ],
+    [
+     "Range",
+     "14 m"
+    ],
+    [
+     "Damage",
+     "6"
+    ]
+   ],
+   "code": "AR-07",
+   "does": "One-man rolling scout: an armoured ball on two tread drums, the fastest thing on the ground, and it sees far. It comes with an Assault Infantry man inside and fires his weapon through the slit, at his range, but only from a full stop. Any soldier can take the seat (send him in; G lets the crew out), and it then fires his weapon, unless that is a rocket tube: too big to use inside, so he must get out to fire. Runs over infantry and hounds. Thin plate: speed is its armour."
+  },
+  {
+   "id": "strahlkammer",
+   "section": "reich_armour",
+   "faction": "reich",
+   "kind": "unit",
+   "name": "Eisen-Sturm Railgun",
+   "role": "Schwerer Railgun-Panzer",
+   "lore": "A tonne of isotope coils hurling a steel slug flat across the field. The Eisen-Sturm walks at the pace of a tired man and arrives wherever it was pointed an hour ago. Crews paint their kill marks on the coil housing, where the heat burns them off again.",
+   "img": "img/units/strahlkammer.webp",
+   "stats": [
+    [
+     "Cost",
+     "$1,600"
+    ],
+    [
+     "Hull",
+     "1,000"
+    ],
+    [
+     "Armour",
+     "Heavy"
+    ],
+    [
+     "Speed",
+     "4.5 m/s"
+    ],
+    [
+     "Range",
+     "24 m"
+    ],
+    [
+     "Damage",
+     "95"
+    ]
+   ],
+   "code": "AR-08",
+   "does": "Super-heavy railgun tank. Slow, thick armour; its isotope coils hurl a slug across the field."
+  },
+  {
+   "id": "iron_flak",
+   "section": "reich_armour",
+   "faction": "reich",
+   "kind": "unit",
+   "name": "Iron Flak",
+   "role": "Flakpanzer",
+   "lore": "A turret box that ripples eight flak rockets and then sits reloading while the sky decides what to do about it. Iron Flak is the reason Coalition gunships now come in low and leave early. It will not depress its rails: a man at ten metres is beneath its notice and beneath its guns.",
+   "img": "img/units/iron_flak.webp",
+   "stats": [
+    [
+     "Cost",
+     "$1,100"
+    ],
+    [
+     "Hull",
+     "560"
+    ],
+    [
+     "Armour",
+     "Heavy"
+    ],
+    [
+     "Speed",
+     "5 m/s"
+    ],
+    [
+     "Range",
+     "33 m"
+    ],
+    [
+     "Damage",
+     "45"
+    ]
+   ],
+   "code": "AR-09",
+   "does": "Anti-air rocket tank. Its turret box ripples eight flak rockets at aircraft, then reloads."
+  },
+  {
+   "id": "gustav",
+   "section": "reich_armour",
+   "faction": "reich",
+   "kind": "unit",
+   "name": "Schwerer Gustav II",
+   "role": "Belagerungsgeschütz",
+   "lore": "A siege gun that braces on its legs and throws isotope shells further than anything else on the field. Gustav cannot see what it kills and cannot defend itself at all. Everything else in your army exists so that Gustav gets another twenty minutes.",
+   "img": "img/units/gustav.webp",
+   "stats": [
+    [
+     "Cost",
+     "$2,200"
+    ],
+    [
+     "Hull",
+     "900"
+    ],
+    [
+     "Armour",
+     "Heavy"
+    ],
+    [
+     "Speed",
+     "3.5 m/s"
+    ],
+    [
+     "Range",
+     "84 m"
+    ],
+    [
+     "Damage",
+     "160"
+    ]
+   ],
+   "code": "AR-10",
+   "does": "Super-heavy isotope artillery. Slow and blind up close, it braces on its legs and lobs shells across the map."
+  },
+  {
+   "id": "aetzwerfer",
+   "section": "reich_armour",
+   "faction": "reich",
+   "kind": "unit",
+   "name": "Rot Spitter",
+   "role": "Isotopen-Mörserwagen",
+   "lore": "The silo's chemists had a byproduct and the army had a mortar. Each shell bursts into a green pool that eats steel the way rain eats sugar, and it keeps eating for fifteen seconds. It does not add up if you fire twice in one place; it only lasts longer. The crew ride in an open box with the rounds racked behind them, and they do not talk about the gloves.",
+   "img": "img/units/aetzwerfer.webp",
+   "stats": [
+    [
+     "Cost",
+     "$2,000"
+    ],
+    [
+     "Hull",
+     "650"
+    ],
+    [
+     "Armour",
+     "Heavy"
+    ],
+    [
+     "Speed",
+     "6.5 m/s"
+    ],
+    [
+     "Range",
+     "70 m"
+    ],
+    [
+     "Damage",
+     "60"
+    ]
+   ],
+   "code": "AR-11",
+   "does": "Isotope slime mortar on an eight-wheeled armoured car, built once a V-4 silo stands. It stops, drops its rear legs and lobs slow shells of radioactive slime over walls and houses. Each leaves a green pool for 15 seconds that eats 3 % of an enemy's full strength a second: men melt, armour corrodes, concrete barely minds. Pools don't add up, they close ground. Blind up close."
+  },
+  {
+   "id": "goliath",
+   "section": "reich_armour",
+   "faction": "reich",
+   "kind": "unit",
+   "name": "Goliath",
+   "role": "Ferngelenkte Sprengladung",
+   "lore": "A tracked box of explosive with no crew and no second use, built in the Atom-Labor by men who are paid not to ask. Point it at a building, let it go, and the world around it stops existing. Nothing shoots at it on its own, which is either a mercy or an oversight in every anti-tank manual printed since.",
+   "img": "img/units/goliath.webp",
+   "stats": [
+    [
+     "Cost",
+     "—"
+    ],
+    [
+     "Hull",
+     "1"
+    ],
+    [
+     "Armour",
+     "Light"
+    ],
+    [
+     "Speed",
+     "12 m/s"
+    ],
+    [
+     "Blast",
+     "12 m"
+    ],
+    [
+     "Damage",
+     "2,500"
+    ]
+   ],
+   "code": "AR-12",
+   "does": "Tracked demolition charge from the Atom-Labor. Right-click an enemy or a building: it drives into it and blows, destroying every vehicle and soldier within 12 m and wrecking buildings. Nothing fires at it by itself, but one bullet sets it off where it stands. Its scout lamps beep loud but let it see further than anything."
+  },
+  {
+   "id": "hanz_z46",
+   "section": "reich_air",
+   "faction": "reich",
+   "kind": "unit",
+   "name": "Hanz Z-46",
+   "role": "Panzerluftschiff",
+   "lore": "An armoured airship at the end of an age that had no further use for airships. It drifts over the fighting with a gatling under the nose and two heavy bombs in the belly, and whatever it hovers above has about nine seconds left. Flak finds it easily. It is slow enough to watch die.",
+   "img": "img/units/hanz_z46.webp",
+   "stats": [
+    [
+     "Cost",
+     "$2,400"
+    ],
+    [
+     "Hull",
+     "1,400"
+    ],
+    [
+     "Armour",
+     "Heavy"
+    ],
+    [
+     "Speed",
+     "3.2 m/s"
+    ],
+    [
+     "Range",
+     "16 m"
+    ],
+    [
+     "Damage",
+     "7"
+    ]
+   ],
+   "code": "AR-13",
+   "does": "Armoured airship. Slow and high above the field: a gatling under the nose for ground and air, two heavy bombs for whatever it hovers over. A Field Officer can climb aboard by rope ladder and scan a far circle with his binoculars."
+  },
+  {
+   "id": "ox",
+   "section": "reich_air",
+   "faction": "reich",
+   "kind": "unit",
+   "name": "Ox Transport",
+   "role": "Transporthubschrauber",
+   "lore": "The Reich answered the airship's slowness with a helicopter built like a goods wagon: armour plate on the cabin, room for five, and a Panzer counts as one, so it lifts a tank troop as readily as a squad. Nothing on it shoots, and no hall holds it: ordered at the Zeppelin-Werft, it is flown in from behind your own lines. The Ox flies over rivers, cliffs and minefields alike, but only to ground somebody has already looked at: it is no scout, and it sees nothing new on the way. It is slower than the Coalition's machine and it takes more to bring down, so it gets there late, but what it brings is armour. Scout first, then send it, and don't leave it set down with its ramp open longer than you must.",
+   "img": "img/units/ox.webp",
+   "stats": [
+    [
+     "Cost",
+     "$1,200"
+    ],
+    [
+     "Hull",
+     "850"
+    ],
+    [
+     "Armour",
+     "Light"
+    ],
+    [
+     "Speed",
+     "6.5 m/s"
+    ],
+    [
+     "Range",
+     "—"
+    ],
+    [
+     "Damage",
+     "—"
+    ]
+   ],
+   "code": "AR-14",
+   "does": "Reich heavy transport helicopter, ordered at the Zeppelin-Werft and flown in from the map corner nearest your HQ: it is too big for the hall. Unarmed and armoured: it flies five units, tanks as well as soldiers, over anything and lets them out down its tail ramp, but it only sets down on ground that has been explored."
+  },
+  {
+   "id": "seewolf",
+   "section": "reich_navy",
+   "faction": "reich",
+   "kind": "unit",
+   "name": "U-Boot Seewolf",
+   "role": "U-Boot",
+   "lore": "Unseen, off radar, and out of reach of every gun afloat. Only a Coalition destroyer's sonar can say where a Seewolf is, and by the time it does the torpedoes are already in the water. A boat that is found is a boat that is finished: she has nothing to answer with.",
+   "img": "img/units/seewolf.webp",
+   "stats": [
+    [
+     "Cost",
+     "$1,800"
+    ],
+    [
+     "Hull",
+     "900"
+    ],
+    [
+     "Armour",
+     "Heavy"
+    ],
+    [
+     "Speed",
+     "5.5 m/s"
+    ],
+    [
+     "Range",
+     "45 m"
+    ],
+    [
+     "Damage",
+     "300"
+    ]
+   ],
+   "code": "AR-15",
+   "does": "Reich submarine, costly and deadly. Runs submerged: unseen, off radar and out of reach of every gun; only an enemy destroyer's sonar finds it, or the Coalition's sonar sweep, which forces it to the surface where every gun can hit it. Under water only torpedoes, depth charges, mines and an atomic blast harm it; at the surface every blast does. Its torpedoes reach 45 m and hit hard, ships and buildings at sea only, and each one shows it for just 1.5 s. Blind against land and aircraft."
+  },
+  {
+   "id": "tirpitz",
+   "section": "reich_navy",
+   "faction": "reich",
+   "kind": "unit",
+   "name": "Tirpitz",
+   "role": "Schlachtschiff",
+   "lore": "Eight 38 cm guns in four turrets, each firing to its own clock, so the ship never quite stops thundering. Nothing on a coast outranges her and very little that reaches her matters. She costs as much as a small base, and she is worth it exactly as long as the sky stays empty.",
+   "img": "img/units/tirpitz.webp",
+   "stats": [
+    [
+     "Cost",
+     "$5,000"
+    ],
+    [
+     "Hull",
+     "4,500"
+    ],
+    [
+     "Armour",
+     "Battleship"
+    ],
+    [
+     "Speed",
+     "5 m/s"
+    ],
+    [
+     "Range",
+     "80 m"
+    ],
+    [
+     "Damage",
+     "140"
+    ]
+   ],
+   "code": "AR-16",
+   "does": "The Reich's battleship, the biggest ship afloat: eight 38 cm guns in four turrets outrange every gun and coastal defence, each turret firing in its own time, and its armour shrugs off shells and bullets. One at a time and takes long to build; first researched once at the U-Boot-Werft (Tirpitz Research, 5 oil), then built for money alone. Weak under the waterline and from above: torpedoes, mines, bombs and rockets hurt it badly; its main guns can't hit aircraft or anything close under them (its secondary turrets fire on ships that come near, but lightly, and hit aircraft hard), and it turns slowly in narrow water."
+  },
+  {
+   "id": "landungsfaehre",
+   "section": "reich_navy",
+   "faction": "reich",
+   "kind": "unit",
+   "name": "Landungsfähre",
+   "role": "Panzerlandungsboot",
+   "lore": "A steel box with an engine, putting seven tanks or seven squads onto a beach that had no road to it. Eight light machine guns, which is to say almost none, but she is hard to sink and her ramp has decided more battles than her guns ever will.",
+   "img": "img/units/landungsfaehre.webp",
+   "stats": [
+    [
+     "Cost",
+     "$900"
+    ],
+    [
+     "Hull",
+     "1,300"
+    ],
+    [
+     "Armour",
+     "Heavy"
+    ],
+    [
+     "Speed",
+     "6 m/s"
+    ],
+    [
+     "Range",
+     "26 m"
+    ],
+    [
+     "Damage",
+     "8"
+    ]
+   ],
+   "code": "AR-17",
+   "does": "Reich armoured landing ferry. Carries seven units, soldiers or tanks: send them at it on the shore, then land them anywhere on a coast. Slow but hard to sink; eight light machine guns for its own defence, enough to drive off a helicopter."
+  },
+  {
+   "id": "bau_pionier",
+   "section": "reich_support",
+   "faction": "reich",
+   "kind": "unit",
+   "name": "Bau-Pionier",
+   "role": "Baufahrzeug",
+   "lore": "Everything the Reich owns begins with this vehicle and a flat piece of ground. The Bau-Pionier drives out, unfolds, and welds a structure into place while under fire, because the regulations say structures are built where they are needed, not where it is safe.",
+   "img": "img/units/bau_pionier.webp",
+   "stats": [
+    [
+     "Cost",
+     "$1,000"
+    ],
+    [
+     "Hull",
+     "400"
+    ],
+    [
+     "Armour",
+     "Light"
+    ],
+    [
+     "Speed",
+     "6 m/s"
+    ],
+    [
+     "Range",
+     "—"
+    ],
+    [
+     "Damage",
+     "—"
+    ]
+   ],
+   "code": "AR-18",
+   "does": "Armoured construction vehicle. Builds every Reich structure on site."
+  },
+  {
+   "id": "erz_laster",
+   "section": "reich_support",
+   "faction": "reich",
+   "kind": "unit",
+   "name": "Isotope Miner",
+   "role": "Isotopen-Förderer",
+   "lore": "A drum of tungsten teeth that grinds isotope crystal into gravel and hauls it home. Unarmed, slow, armoured like a tank, and the single most valuable thing in your base. Lose two of these and the war is decided before anyone fires a shot.",
+   "img": "img/units/erz_laster.webp",
+   "stats": [
+    [
+     "Cost",
+     "$1,400"
+    ],
+    [
+     "Hull",
+     "900"
+    ],
+    [
+     "Armour",
+     "Heavy"
+    ],
+    [
+     "Speed",
+     "5 m/s"
+    ],
+    [
+     "Range",
+     "—"
+    ],
+    [
+     "Damage",
+     "—"
+    ]
+   ],
+   "code": "AR-19",
+   "does": "Tracked isotope miner. Grinds up isotope crystals with its drum and hauls them to the Isotope Refinery."
+  },
+  {
+   "id": "reich_repair_halftrack",
+   "section": "reich_support",
+   "faction": "reich",
+   "kind": "unit",
+   "name": "Repair Half-track",
+   "role": "Werkstatt-Halbkette",
+   "lore": "A half-track with a welding rig and a crew that has stopped flinching. It patrols out from the Maintenance Bay, welds whatever is leaking nearby, reaches ships from the shore, and parks on the deck when the fighting is somewhere else.",
+   "img": "img/units/reich_repair_halftrack.webp",
+   "stats": [
+    [
+     "Cost",
+     "$500"
+    ],
+    [
+     "Hull",
+     "450"
+    ],
+    [
+     "Armour",
+     "Light"
+    ],
+    [
+     "Speed",
+     "7 m/s"
+    ],
+    [
+     "Range",
+     "—"
+    ],
+    [
+     "Damage",
+     "—"
+    ]
+   ],
+   "code": "AR-20",
+   "does": "The Maintenance Bay's welding half-track. Welds damaged vehicles and ships near its bay by itself (a ship from the shore) and parks on the deck when there is nothing to do. Right-click a damaged vehicle or ship to weld it anywhere, or a fallen bridge to stand it up again (30 s). One per Maintenance Bay: built there when the last one is lost."
+  },
+  {
+   "id": "stomper",
+   "section": "reich_support",
+   "faction": "reich",
+   "kind": "unit",
+   "name": "Ore STOMPER",
+   "role": "Seismischer Erzstampfer",
+   "lore": "Built because a mine geologist noticed the isotope came back faster wherever the ore trains shook the ground. Sent to a field's crater, the STOMPER parks beside it, plants four legs and drops its steam stamp on the earth again and again, all day, and the crystal around it grows back faster for as long as it pounds. It cannot fight and it cannot hide, it is the dearest machine on any side's books, and the enemy knows exactly what it is worth.",
+   "img": "img/units/stomper.webp",
+   "stats": [
+    [
+     "Cost",
+     "$7,000"
+    ],
+    [
+     "Hull",
+     "1,800"
+    ],
+    [
+     "Armour",
+     "Heavy"
+    ],
+    [
+     "Speed",
+     "3.2 m/s"
+    ],
+    [
+     "Range",
+     "—"
+    ],
+    [
+     "Damage",
+     "—"
+    ]
+   ],
+   "code": "AR-21",
+   "does": "Seismic Terrain Organising Mobile Pressurized Extractor Rig. Send it to an isotope crater (right-click the crater): it parks beside it, sets its four legs down and pounds the ground with its steam stamp. While it works, the isotope within 20 m grows back a quarter faster and nothing moves it: everyone drives round. Unarmed, slow and the dearest machine in the war: guard it. The last machine its factory unlocks: it needs your side's research lab."
+  },
+  {
+   "id": "bauzentrum",
+   "section": "reich_buildings",
+   "faction": "reich",
+   "kind": "building",
+   "name": "Reich Command",
+   "role": "Kommandozentrale",
+   "lore": "Every Reich base starts as this block of poured concrete and a radio mast. It trains the Bau-Pioniere who raise everything else, and it is the first thing on any enemy map marked in red. Lose it, and every Pionier left alive is the last one.",
+   "img": "img/units/bauzentrum.webp",
+   "stats": [
+    [
+     "Cost",
+     "—"
+    ],
+    [
+     "Structure",
+     "3,000"
+    ],
+    [
+     "Armour",
+     "Structure"
+    ],
+    [
+     "Power",
+     "+10"
+    ],
+    [
+     "Build time",
+     "—"
+    ],
+    [
+     "Size",
+     "5 × 5"
+    ]
+   ],
+   "code": "AR-22",
+   "does": "Command centre. Trains Bau-Pioniere.",
+   "needs": [],
+   "builds": [
+    {
+     "id": "bau_pionier",
+     "name": "Bau-Pionier"
+    }
+   ]
+  },
+  {
+   "id": "reaktor",
+   "section": "reich_buildings",
+   "faction": "reich",
+   "kind": "building",
+   "name": "Atomic Reactor",
+   "role": "Isotopen-Reaktor",
+   "lore": "A pressure vessel under a concrete dome, run by men who do not discuss their blood counts. Everything in the base draws on it. Enemy commanders know this, so the first shell of a raid is usually meant for the dome.",
+   "img": "img/units/reaktor.webp",
+   "stats": [
+    [
+     "Cost",
+     "$800"
+    ],
+    [
+     "Structure",
+     "900"
+    ],
+    [
+     "Armour",
+     "Structure"
+    ],
+    [
+     "Power",
+     "+40"
+    ],
+    [
+     "Build time",
+     "10 s"
+    ],
+    [
+     "Size",
+     "3 × 3"
+    ]
+   ],
+   "code": "AR-23",
+   "does": "Powers the base. Lose it and production slows, powered defences go quiet.",
+   "needs": [],
+   "builds": []
+  },
+  {
+   "id": "kaserne",
+   "section": "reich_buildings",
+   "faction": "reich",
+   "kind": "building",
+   "name": "Barracks",
+   "role": "Grenadier-Kaserne",
+   "lore": "Bunks, a parade yard and a searchlight tower that never sleeps. Grenadiers march out of its gate trained, armed and convinced. It burns well, which the Coalition's artillery spotters were quick to learn.",
+   "img": "img/units/kaserne.webp",
+   "stats": [
+    [
+     "Cost",
+     "$500"
+    ],
+    [
+     "Structure",
+     "1,000"
+    ],
+    [
+     "Armour",
+     "Structure"
+    ],
+    [
+     "Power",
+     "−5"
+    ],
+    [
+     "Build time",
+     "8 s"
+    ],
+    [
+     "Size",
+     "4 × 4"
+    ]
+   ],
+   "code": "AR-24",
+   "does": "Fortified infantry barracks with a searchlight tower. Trains Grenadiers, Panzer Klaus and, with a V-4 silo, the Strahlwerfer.",
+   "needs": [
+    {
+     "id": "reaktor",
+     "name": "Atomic Reactor"
+    }
+   ],
+   "builds": [
+    {
+     "id": "grenadier",
+     "name": "Assault Infantry"
+    },
+    {
+     "id": "klaus",
+     "name": "Panzer Klaus"
+    },
+    {
+     "id": "strahlwerfer",
+     "name": "Strahlwerfer"
+    },
+    {
+     "id": "kugelpanzer",
+     "name": "Kugelpanzer"
+    },
+    {
+     "id": "offizier",
+     "name": "Field Officer"
+    }
+   ]
+  },
+  {
+   "id": "k9_estate",
+   "section": "reich_buildings",
+   "faction": "reich",
+   "kind": "building",
+   "name": "K9 Estate",
+   "role": "Hundezwinger",
+   "lore": "Kennels, a vet and a training run. Hounds from here find agents and Commandos that walk past a whole company of sentries. The handlers swear a dog can smell a Coalition cigarette across a river.",
+   "img": "img/units/k9_estate.webp",
+   "stats": [
+    [
+     "Cost",
+     "$400"
+    ],
+    [
+     "Structure",
+     "500"
+    ],
+    [
+     "Armour",
+     "Structure"
+    ],
+    [
+     "Power",
+     "−5"
+    ],
+    [
+     "Build time",
+     "6 s"
+    ],
+    [
+     "Size",
+     "1 × 1"
+    ]
+   ],
+   "code": "AR-25",
+   "does": "Kennel for war dogs. Trains Hounds; they trot out of its doorway. Hounds sniff out enemy agents and Commandos.",
+   "needs": [
+    {
+     "id": "reaktor",
+     "name": "Atomic Reactor"
+    }
+   ],
+   "builds": [
+    {
+     "id": "hound",
+     "name": "Hound"
+    }
+   ]
+  },
+  {
+   "id": "loading_dock",
+   "section": "reich_buildings",
+   "faction": "reich",
+   "kind": "building",
+   "name": "Loading Dock",
+   "role": "Verladerampe",
+   "lore": "A concrete pad, a crane hook and a painted number. Build them in rows, away from the front: what stands on them burns.",
+   "img": "img/units/loading_dock.webp",
+   "stats": [
+    [
+     "Cost",
+     "$500"
+    ],
+    [
+     "Structure",
+     "600"
+    ],
+    [
+     "Armour",
+     "Structure"
+    ],
+    [
+     "Power",
+     "—"
+    ],
+    [
+     "Build time",
+     "15 s"
+    ],
+    [
+     "Size",
+     "1 × 1"
+    ]
+   ],
+   "code": "AR-26",
+   "does": "Concrete pad that stores one container: a Uranium-235 canister or an oil barrel. The Isotope Refinery and the Oil Rig set theirs on a free dock, so they stop while every dock is full. Any ground unit but a Hound that drives onto a container on the map sends it here too. If the dock falls, a canister drops to the ground for anyone to take; an oil barrel blows up, and loaded oil docks within 10 m go up with it.",
+   "needs": [
+    {
+     "id": "reaktor",
+     "name": "Atomic Reactor"
+    }
+   ],
+   "builds": []
+  },
+  {
+   "id": "erz_kombinat",
+   "section": "reich_buildings",
+   "faction": "reich",
+   "kind": "building",
+   "name": "Isotope Refinery",
+   "role": "Erz-Kombinat",
+   "lore": "Conveyors, crushers and a roof full of stacks, fed by the miners that queue at its doors. Every credit the base spends began as a crystal dropped here. It comes with its first miner; the second is worth buying before the first is lost.",
+   "img": "img/units/erz_kombinat.webp",
+   "stats": [
+    [
+     "Cost",
+     "$2,000"
+    ],
+    [
+     "Structure",
+     "1,400"
+    ],
+    [
+     "Armour",
+     "Structure"
+    ],
+    [
+     "Power",
+     "−10"
+    ],
+    [
+     "Build time",
+     "14 s"
+    ],
+    [
+     "Size",
+     "4 × 4"
+    ]
+   ],
+   "code": "AR-27",
+   "does": "Isotope refinery. Comes with a free Isotope Miner; miners unload isotope crystals here.",
+   "needs": [
+    {
+     "id": "reaktor",
+     "name": "Atomic Reactor"
+    }
+   ],
+   "builds": [
+    {
+     "id": "uranium_235",
+     "name": "Uranium-235"
+    }
+   ]
+  },
+  {
+   "id": "panzer_dokk",
+   "section": "reich_buildings",
+   "faction": "reich",
+   "kind": "building",
+   "name": "Panzer Dokk",
+   "role": "Panzerwerk",
+   "lore": "The hall where reactors are bolted into hulls. Every Reich tank rolls out of its doors, which makes it the most guarded building in the base. The Reich without armour is only a rumour.",
+   "img": "img/units/panzer_dokk.webp",
+   "stats": [
+    [
+     "Cost",
+     "$2,000"
+    ],
+    [
+     "Structure",
+     "1,800"
+    ],
+    [
+     "Armour",
+     "Structure"
+    ],
+    [
+     "Power",
+     "−10"
+    ],
+    [
+     "Build time",
+     "16 s"
+    ],
+    [
+     "Size",
+     "4 × 5"
+    ]
+   ],
+   "code": "AR-28",
+   "does": "Vehicle factory.",
+   "needs": [
+    {
+     "id": "erz_kombinat",
+     "name": "Isotope Refinery"
+    },
+    {
+     "id": "kaserne",
+     "name": "Barracks"
+    }
+   ],
+   "builds": [
+    {
+     "id": "kettenkrad",
+     "name": "Annihilator"
+    },
+    {
+     "id": "bleiwolf",
+     "name": "Bleiwolf"
+    },
+    {
+     "id": "strahlkammer",
+     "name": "Eisen-Sturm Railgun"
+    },
+    {
+     "id": "erz_laster",
+     "name": "Isotope Miner"
+    },
+    {
+     "id": "iron_flak",
+     "name": "Iron Flak"
+    },
+    {
+     "id": "gustav",
+     "name": "Schwerer Gustav II"
+    },
+    {
+     "id": "aetzwerfer",
+     "name": "Rot Spitter"
+    },
+    {
+     "id": "stomper",
+     "name": "Ore STOMPER"
+    }
+   ]
+  },
+  {
+   "id": "u_boot_werft",
+   "section": "reich_buildings",
+   "faction": "reich",
+   "kind": "building",
+   "name": "U-Boot-Werft",
+   "role": "Marinewerft",
+   "lore": "A covered dock on open water, built out from the shore by Pioniere who cannot swim. The Seewolf, the landing ferries and, after its own research, the Tirpitz slip out of it. It cannot move and it cannot hide, so keep guns on the beach behind it.",
+   "img": "img/units/u_boot_werft.webp",
+   "stats": [
+    [
+     "Cost",
+     "$1,500"
+    ],
+    [
+     "Structure",
+     "2,000"
+    ],
+    [
+     "Armour",
+     "Structure"
+    ],
+    [
+     "Power",
+     "−8"
+    ],
+    [
+     "Build time",
+     "16 s"
+    ],
+    [
+     "Size",
+     "6 × 4"
+    ]
+   ],
+   "code": "AR-29",
+   "does": "The Reich's naval yard: a covered dock on open water, built from the shore. Launches the Seewolf, the Landungsfähre and, once researched here, the Tirpitz.",
+   "needs": [
+    {
+     "id": "panzer_dokk",
+     "name": "Panzer Dokk"
+    }
+   ],
+   "builds": [
+    {
+     "id": "seewolf",
+     "name": "U-Boot Seewolf"
+    },
+    {
+     "id": "tirpitz",
+     "name": "Tirpitz"
+    },
+    {
+     "id": "landungsfaehre",
+     "name": "Landungsfähre"
+    }
+   ]
+  },
+  {
+   "id": "horizont_scanner",
+   "section": "reich_buildings",
+   "faction": "reich",
+   "kind": "building",
+   "name": "Horizon Scanner",
+   "role": "Funkmessstation",
+   "lore": "A lattice mast and a hut full of valves that turn the battlefield into a map on the wall. Fed a Uranium-235 container, it sweeps the field and shows every enemy at once. The operators complain of headaches; the general staff does not.",
+   "img": "img/units/horizont_scanner.webp",
+   "stats": [
+    [
+     "Cost",
+     "$1,000"
+    ],
+    [
+     "Structure",
+     "1,000"
+    ],
+    [
+     "Armour",
+     "Structure"
+    ],
+    [
+     "Power",
+     "−30"
+    ],
+    [
+     "Build time",
+     "10 s"
+    ],
+    [
+     "Size",
+     "3 × 3"
+    ]
+   ],
+   "code": "AR-30",
+   "does": "Radar station. Switches the minimap on while it stands. Fed a Uranium-235 container it sweeps the map for a minute: every enemy unit and building shows on the minimap.",
+   "needs": [
+    {
+     "id": "panzer_dokk",
+     "name": "Panzer Dokk"
+    }
+   ],
+   "builds": []
+  },
+  {
+   "id": "zeppelin_werft",
+   "section": "reich_buildings",
+   "faction": "reich",
+   "kind": "building",
+   "name": "Zeppelin-Werft",
+   "role": "Luftschiffhalle",
+   "lore": "A girder hall tall enough to build an airship standing up. The Hanz Z-46 is assembled inside and leaves through the roof. It is the largest target in the base, and every anti-aircraft crew on the other side knows it.",
+   "img": "img/units/zeppelin_werft.webp",
+   "stats": [
+    [
+     "Cost",
+     "$2,500"
+    ],
+    [
+     "Structure",
+     "2,200"
+    ],
+    [
+     "Armour",
+     "Structure"
+    ],
+    [
+     "Power",
+     "−20"
+    ],
+    [
+     "Build time",
+     "20 s"
+    ],
+    [
+     "Size",
+     "7 × 6"
+    ]
+   ],
+   "code": "AR-31",
+   "does": "Airship yard: builds the Hanz Z-46 inside its girder hall and launches it through the roof. The Ox transport helicopter is ordered here too, but no hall holds it: it flies in from the map corner nearest your HQ.",
+   "needs": [
+    {
+     "id": "horizont_scanner",
+     "name": "Horizon Scanner"
+    }
+   ],
+   "builds": [
+    {
+     "id": "hanz_z46",
+     "name": "Hanz Z-46"
+    },
+    {
+     "id": "ox",
+     "name": "Ox Transport"
+    }
+   ]
+  },
+  {
+   "id": "maintenance_bay",
+   "section": "reich_buildings",
+   "faction": "reich",
+   "kind": "building",
+   "name": "Maintenance Bay",
+   "role": "Instandsetzungsstelle",
+   "lore": "An armoured platform, a derrick and a half-track full of welders. The half-track drives out on its own, mends tanks and ships one at a time, and stands fallen bridges up again. It is the reason Reich columns come home from attacks they should not have survived.",
+   "img": "img/units/maintenance_bay.webp",
+   "stats": [
+    [
+     "Cost",
+     "$1,200"
+    ],
+    [
+     "Structure",
+     "1,300"
+    ],
+    [
+     "Armour",
+     "Structure"
+    ],
+    [
+     "Power",
+     "−10"
+    ],
+    [
+     "Build time",
+     "12 s"
+    ],
+    [
+     "Size",
+     "5 × 5"
+    ]
+   ],
+   "code": "AR-32",
+   "does": "Armoured repair platform with a derrick. Comes with a Repair Half-track that drives out by itself and welds damaged vehicles and ships within 39 m whole, one at a time. Send it to a fallen bridge and it stands it up again in 30 seconds. One half-track per bay: a lost one is rebuilt at the bay.",
+   "needs": [
+    {
+     "id": "horizont_scanner",
+     "name": "Horizon Scanner"
+    }
+   ],
+   "builds": [
+    {
+     "id": "reich_repair_halftrack",
+     "name": "Repair Half-track"
+    }
+   ]
+  },
+  {
+   "id": "oil_rig",
+   "section": "reich_buildings",
+   "faction": "reich",
+   "kind": "building",
+   "name": "Oil Rig",
+   "role": "Bohrturm",
+   "lore": "A derrick on an oil spot or towed out to sea, pumping a barrel at a time onto the Loading Docks. Oil buys the refits the reactor cannot. Full barrels burn, and burning barrels light their neighbours.",
+   "img": "img/units/oil_rig.webp",
+   "stats": [
+    [
+     "Cost",
+     "$1,500"
+    ],
+    [
+     "Structure",
+     "1,200"
+    ],
+    [
+     "Armour",
+     "Structure"
+    ],
+    [
+     "Power",
+     "−10"
+    ],
+    [
+     "Build time",
+     "20 s"
+    ],
+    [
+     "Size",
+     "4 × 4"
+    ]
+   ],
+   "code": "AR-33",
+   "does": "Oil derrick. Pumps oil onto your Loading Docks, one barrel per dock, one every 2 minutes: at sea anywhere deep enough, on land only on an oil spot. A rig at sea is towed out and builds itself. One rig at a time; it stops while every dock is full. Oil buys vehicle upgrades at the Maintenance Bay and faster building at the HQ and the tank factories.",
+   "needs": [
+    {
+     "id": "maintenance_bay",
+     "name": "Maintenance Bay"
+    }
+   ],
+   "builds": []
+  },
+  {
+   "id": "atom_labor",
+   "section": "reich_buildings",
+   "faction": "reich",
+   "kind": "building",
+   "name": "Research Lab",
+   "role": "Atomforschungsanstalt",
+   "lore": "Glass domes, a glazed tower and four radar dishes listening to things nobody will explain. The heaviest weapons of the Reich wait for its approval. Fed Uranium-235, it charges night vision, and no agent or Commando stays hidden under it. The glass does not stop shells.",
+   "img": "img/units/atom_labor.webp",
+   "stats": [
+    [
+     "Cost",
+     "$2,500"
+    ],
+    [
+     "Structure",
+     "1,500"
+    ],
+    [
+     "Armour",
+     "Structure"
+    ],
+    [
+     "Power",
+     "−20"
+    ],
+    [
+     "Build time",
+     "20 s"
+    ],
+    [
+     "Size",
+     "4 × 4"
+    ]
+   ],
+   "code": "AR-34",
+   "does": "Atomic research lab under glass domes, with a glazed tower and four radar dishes. Unlocks the heaviest weapons. Fed a Uranium-235 container it charges night vision for a minute; switched on (V), for 20 s every enemy agent and Commando is exposed and moving enemies show white under the fog of war.",
+   "needs": [
+    {
+     "id": "panzer_dokk",
+     "name": "Panzer Dokk"
+    }
+   ],
+   "builds": []
+  },
+  {
+   "id": "v4_silo",
+   "section": "reich_buildings",
+   "faction": "reich",
+   "kind": "building",
+   "name": "V-4 Missile Silo",
+   "role": "Raketensilo",
+   "lore": "Nothing standing where the V-4 comes down survives. Every enemy commander will throw everything they have at the silo, which is sometimes the point.",
+   "img": "img/units/v4_silo.webp",
+   "stats": [
+    [
+     "Cost",
+     "$5,000"
+    ],
+    [
+     "Structure",
+     "2,500"
+    ],
+    [
+     "Armour",
+     "Structure"
+    ],
+    [
+     "Power",
+     "−30"
+    ],
+    [
+     "Build time",
+     "40 s"
+    ],
+    [
+     "Size",
+     "6 × 6"
+    ]
+   ],
+   "code": "AR-35",
+   "does": "Götterdämmerung: nuclear missile silo. Its ten-minute countdown runs only on Uranium-235, one minute per canister fed, while cranes weld the V-4; then it can strike anywhere on the map. Its dirty isotope warhead has the smallest blast of the three but the widest, hottest fallout: nothing stays alive in it for long, except the lead-skinned Bleiwolf.",
+   "needs": [
+    {
+     "id": "atom_labor",
+     "name": "Research Lab"
+    }
+   ],
+   "builds": []
+  },
+  {
+   "id": "v1_launch_pad",
+   "section": "reich_buildings",
+   "faction": "reich",
+   "kind": "building",
+   "name": "V1 Launch Pad",
+   "role": "Abschussrampe",
+   "lore": "A steel ramp pointed at somebody else's country, and a shed where the next flying bomb is bolted together the moment the last one leaves, at no charge to anyone but the target. The V1 flies itself to the circle it was given and comes down somewhere inside it, which is as exact as vengeance needs to be; anti-air may end the flight early. Fed a Uranium-235 container, the bomb poisons the ground it wrecks. A bomb waiting on the ramp is still a bomb: lose the pad with one ready and it goes off where it stands.",
+   "img": "img/units/v1_launch_pad.webp",
+   "stats": [
+    [
+     "Cost",
+     "$2,500"
+    ],
+    [
+     "Structure",
+     "1,800"
+    ],
+    [
+     "Armour",
+     "Structure"
+    ],
+    [
+     "Power",
+     "−15"
+    ],
+    [
+     "Build time",
+     "30 s"
+    ],
+    [
+     "Size",
+     "4 × 8"
+    ]
+   ],
+   "code": "AR-36",
+   "does": "A catapult ramp for the V1 flying bomb. Each pad builds its own bomb for nothing, a new one three minutes after the last was fired; aimed at an area anywhere on the map it flies there by itself and comes down somewhere in it. Load a Uranium-235 canister into a ready bomb and its blast leaves radiation. Anti-air can shoot it down on the way, and a bomb standing on the ramp blows up with its pad.",
+   "needs": [
+    {
+     "id": "horizont_scanner",
+     "name": "Horizon Scanner"
+    }
+   ],
+   "builds": []
+  },
+  {
+   "id": "bunker",
+   "section": "reich_buildings",
+   "faction": "reich",
+   "kind": "building",
+   "name": "Bunker",
+   "role": "MG-Bunker",
+   "lore": "Poured concrete, firing slits and a steel door. It needs no power and shrugs off small arms. Even empty, its machine gun keeps the slits busy; filled with grenadiers, it holds a crossing alone.",
+   "img": "img/units/bunker.webp",
+   "stats": [
+    [
+     "Cost",
+     "$600"
+    ],
+    [
+     "Structure",
+     "1,600"
+    ],
+    [
+     "Armour",
+     "Structure"
+    ],
+    [
+     "Power",
+     "—"
+    ],
+    [
+     "Range",
+     "25 m"
+    ],
+    [
+     "Damage",
+     "9"
+    ]
+   ],
+   "code": "AR-37",
+   "does": "Concrete MG bunker. Shrugs off fire and works without power; up to 10 soldiers can man its slits.",
+   "needs": [
+    {
+     "id": "kaserne",
+     "name": "Barracks"
+    }
+   ],
+   "builds": []
+  },
+  {
+   "id": "reich_flak",
+   "section": "reich_buildings",
+   "faction": "reich",
+   "kind": "building",
+   "name": "Flakstellung 40",
+   "role": "Flakstellung",
+   "lore": "A 12.8 cm gun on a ring of poured concrete, its barrel painted with a white ring for every aircraft it has brought down. It turns slowly and fires rarely, two rounds and then a long reload, but its shells burst high enough to reach any aircraft in the war and hard enough that a light plane seldom lives through the second. It cannot lower its barrel at the ground: tanks drive past it untouched.",
+   "img": "img/units/reich_flak.webp",
+   "stats": [
+    [
+     "Cost",
+     "$1,400"
+    ],
+    [
+     "Structure",
+     "1,500"
+    ],
+    [
+     "Armour",
+     "Concrete"
+    ],
+    [
+     "Power",
+     "−8"
+    ],
+    [
+     "Range",
+     "66 m"
+    ],
+    [
+     "Damage",
+     "190"
+    ]
+   ],
+   "code": "AR-38",
+   "does": "A 12.8 cm flak gun on a concrete emplacement. Slow and heavy: two shells a volley, then a long reload, but one volley brings down a light jet and two a helicopter, and its shells reach 66 m up, past the Soviet ZPU-2. Cannot fire at the ground.",
+   "needs": [
+    {
+     "id": "horizont_scanner",
+     "name": "Horizon Scanner"
+    }
+   ],
+   "builds": []
+  },
+  {
+   "id": "wall",
+   "section": "reich_buildings",
+   "faction": "reich",
+   "kind": "building",
+   "name": "Beton-Mauer",
+   "role": "Betonsperre",
+   "lore": "Precast slabs and barbed wire, dragged out a segment at a time. Rifles cannot touch it and tanks cannot pass it, which buys the minutes a base needs. Cannon and explosives bring it down, so a wall is a delay, not an answer.",
+   "img": "img/units/wall.webp",
+   "stats": [
+    [
+     "Cost",
+     "$40"
+    ],
+    [
+     "Structure",
+     "600"
+    ],
+    [
+     "Armour",
+     "Concrete"
+    ],
+    [
+     "Power",
+     "—"
+    ],
+    [
+     "Build time",
+     "1.5 s"
+    ],
+    [
+     "Size",
+     "1 × 1"
+    ]
+   ],
+   "code": "AR-39",
+   "does": "Precast concrete wall with barbed wire, dragged out in a line. Price per segment. Blocks all ground units and stops bullets, cannon rounds and beams until it falls; rockets and shells fly over it, and so does a Guard Tower's fire from behind it. Shrugs off guns, falls to cannon and explosives.",
+   "needs": [],
+   "builds": []
+  },
+  {
+   "id": "bar_man",
+   "section": "coalition_infantry",
+   "faction": "coalition",
+   "kind": "unit",
+   "name": "BAR-man",
+   "role": "Automatic rifleman",
+   "lore": "Every Coalition rifle squad is built round one man and his Browning. Twenty rounds in the box, fired from the hip in short bursts while the others move; he reaches a few strides further than a Reich machine pistol and keeps its owner's head down while he does. Against a tank he can do nothing at all, and he knows it.",
+   "img": "img/units/bar_man.webp",
+   "stats": [
+    [
+     "Cost",
+     "$200"
+    ],
+    [
+     "Hull",
+     "120"
+    ],
+    [
+     "Armour",
+     "Infantry"
+    ],
+    [
+     "Speed",
+     "3.4 m/s"
+    ],
+    [
+     "Range",
+     "18 m"
+    ],
+    [
+     "Damage",
+     "9"
+    ]
+   ],
+   "code": "CO-01",
+   "does": "Coalition automatic rifleman with a Browning Automatic Rifle, fired in short bursts from the hip. Reaches farther than a submachine gun; deadly to infantry, harmless to armour. Garrisons bunkers."
+  },
+  {
+   "id": "bazooka_joe",
+   "section": "coalition_infantry",
+   "faction": "coalition",
+   "kind": "unit",
+   "name": "Bazooka Joe",
+   "role": "Anti-tank infantry",
+   "lore": "The Coalition answer to armour is a man kneeling in a ditch with a tube on his shoulder. He will open a Reich tank at twenty-two metres and he will do the same to a helicopter. Anything with a machine gun ends him at once: keep him behind the Shermans, always.",
+   "img": "img/units/bazooka_joe.webp",
+   "stats": [
+    [
+     "Cost",
+     "$400"
+    ],
+    [
+     "Hull",
+     "140"
+    ],
+    [
+     "Armour",
+     "Infantry"
+    ],
+    [
+     "Speed",
+     "3.2 m/s"
+    ],
+    [
+     "Range",
+     "22 m"
+    ],
+    [
+     "Damage",
+     "75"
+    ]
+   ],
+   "code": "CO-02",
+   "does": "Allied anti-tank soldier with an M1 bazooka. Kneels to fire a rocket at tanks or helicopters, then reloads. Costly, slow and easy prey for infantry and machine guns: keep him behind the armour."
+  },
+  {
+   "id": "commando",
+   "section": "coalition_infantry",
+   "faction": "coalition",
+   "kind": "unit",
+   "name": "Commando",
+   "role": "Sniper commando",
+   "lore": "One rifle, one bullet, one man, every time. The scope reaches as far as a guard tower's searchlight, which means he can empty a tower before it knows it is being emptied. He swims rivers with the rifle held over his head, and he can do nothing whatsoever about a tank.",
+   "img": "img/units/commando.webp",
+   "stats": [
+    [
+     "Cost",
+     "$900"
+    ],
+    [
+     "Hull",
+     "160"
+    ],
+    [
+     "Armour",
+     "Infantry"
+    ],
+    [
+     "Speed",
+     "4.5 m/s"
+    ],
+    [
+     "Range",
+     "70 m"
+    ],
+    [
+     "Damage",
+     "150"
+    ]
+   ],
+   "code": "CO-03",
+   "does": "Elite sniper with a silenced, scoped rifle: single shots that reach 70 m, as far as a guard tower's searchlight, and kill a man with one bullet (infantry only). Swims (slowly, rifle held up out of the water: no shots while swimming). Plants demolition charges on enemy buildings, vehicles, ships and bridges (1.5 s kneeling, blows 10 s later; an HQ loses half its strength; a bridge he mines at its near end). At night, out of the light, nothing fires at him by itself and he is on no enemy radar; a searchlight, headlights or a hound give him away. Shoots out enemy lights without an alarm. Takes a free car on the map and drives it; gets out again with G. Never shoots a dog. One at a time."
+  },
+  {
+   "id": "spy",
+   "section": "coalition_infantry",
+   "faction": "coalition",
+   "kind": "unit",
+   "name": "Agent 69",
+   "role": "Field agent",
+   "lore": "A suit, a hat, and papers good enough to walk into a Reich command post and read the orders off the desk. Nothing fires at him on its own and no radar carries him. Only the dogs know. The dogs always know, so send him where the dogs are not.",
+   "img": "img/units/spy.webp",
+   "stats": [
+    [
+     "Cost",
+     "$900"
+    ],
+    [
+     "Hull",
+     "80"
+    ],
+    [
+     "Armour",
+     "Infantry"
+    ],
+    [
+     "Speed",
+     "5 m/s"
+    ],
+    [
+     "Range",
+     "—"
+    ],
+    [
+     "Damage",
+     "—"
+    ]
+   ],
+   "code": "CO-04",
+   "does": "Allied secret agent in a civilian suit. Unarmed, and sets off no alarm: nothing fires at him by itself and he is on no enemy radar; only hounds sniff him out (15 m). Right-click an enemy building to slip in: a power plant blacks out, a refinery is robbed, a radar is jammed, a factory stops, a missile silo loses its charge, the HQ halts all building and repairs, a lab gives away their plans. Right-click an enemy Loading Dock holding Uranium-235 and he stands by it 10 s, then the container goes to your nearest empty dock. He comes out exposed for 20 s (after a theft too), and no agent gets into the same building twice. One at a time."
+  },
+  {
+   "id": "m8_ghost",
+   "section": "coalition_armour",
+   "faction": "coalition",
+   "kind": "unit",
+   "name": "M8 Ghost",
+   "role": "Light tank",
+   "lore": "Fast, thin and loud, with six barrels that strip infantry off a hill in a heartbeat. The headlights burn from dusk to dawn and will give away a whole flanking column, so switch them off before the ridge, not after it.",
+   "img": "img/units/m8_ghost.webp",
+   "stats": [
+    [
+     "Cost",
+     "$500"
+    ],
+    [
+     "Hull",
+     "150"
+    ],
+    [
+     "Armour",
+     "Light"
+    ],
+    [
+     "Speed",
+     "9 m/s"
+    ],
+    [
+     "Range",
+     "22 m"
+    ],
+    [
+     "Damage",
+     "12"
+    ]
+   ],
+   "code": "CO-05",
+   "does": "Fast Allied light tank with a six-barrel minigun that cuts soldiers down fast. Its headlights burn from dusk to dawn; switch them off to hide in the dark."
+  },
+  {
+   "id": "sherman",
+   "section": "coalition_armour",
+   "faction": "coalition",
+   "kind": "unit",
+   "name": "Sherman Firefly II",
+   "role": "Main battle tank",
+   "lore": "The tank the Coalition can afford to lose. It will not beat Reich armour one to one, and no crew has ever been told otherwise. It beats it three to one, from the flanks, while the other turret is still coming around.",
+   "img": "img/units/sherman.webp",
+   "stats": [
+    [
+     "Cost",
+     "$900"
+    ],
+    [
+     "Hull",
+     "480"
+    ],
+    [
+     "Armour",
+     "Heavy"
+    ],
+    [
+     "Speed",
+     "6.5 m/s"
+    ],
+    [
+     "Range",
+     "22 m"
+    ],
+    [
+     "Damage",
+     "45"
+    ]
+   ],
+   "code": "CO-06",
+   "does": "Allied main battle tank. Cheaper and quicker than Reich armour."
+  },
+  {
+   "id": "paladin",
+   "section": "coalition_armour",
+   "faction": "coalition",
+   "kind": "unit",
+   "name": "Paladin",
+   "role": "Wheeled response vehicle",
+   "lore": "Eight wheels, a gatling and a mast radar, built to be somewhere before the enemy has finished arriving. It shreds light vehicles, it reaches aircraft, and it sees further than anything else the Coalition puts on wheels. Against real armour it is a scout with opinions.",
+   "img": "img/units/paladin.webp",
+   "stats": [
+    [
+     "Cost",
+     "$700"
+    ],
+    [
+     "Hull",
+     "350"
+    ],
+    [
+     "Armour",
+     "Light"
+    ],
+    [
+     "Speed",
+     "10 m/s"
+    ],
+    [
+     "Range",
+     "18 m"
+    ],
+    [
+     "Damage",
+     "7"
+    ]
+   ],
+   "code": "CO-07",
+   "does": "Fast 8x8 response vehicle. Its gatling shreds light vehicles and infantry and can fire at aircraft; the mast radar sees far."
+  },
+  {
+   "id": "sky_sweeper",
+   "section": "coalition_armour",
+   "faction": "coalition",
+   "kind": "unit",
+   "name": "Sky Sweeper",
+   "role": "Anti-air rocket tank",
+   "lore": "Two pods, twelve rockets, and then a long quiet while it reloads and hopes. The Sky Sweeper is the price of keeping a column alive underneath a Reich airship. Park it in the middle of the formation, never at the edge.",
+   "img": "img/units/sky_sweeper.webp",
+   "stats": [
+    [
+     "Cost",
+     "$800"
+    ],
+    [
+     "Hull",
+     "380"
+    ],
+    [
+     "Armour",
+     "Light"
+    ],
+    [
+     "Speed",
+     "7.5 m/s"
+    ],
+    [
+     "Range",
+     "27 m"
+    ],
+    [
+     "Damage",
+     "26"
+    ]
+   ],
+   "code": "CO-08",
+   "does": "Anti-air rocket tank. Two pods ripple twelve rockets at aircraft, then reload."
+  },
+  {
+   "id": "aegis_tank",
+   "section": "coalition_armour",
+   "faction": "coalition",
+   "kind": "unit",
+   "name": "Aegis-Tank",
+   "role": "Railgun battle tank",
+   "lore": "The Coalition took a captured set of Reich rail coils apart and built something lighter around them. Aegis throws a slug further than any other Coalition gun, and the roof radar usually sees the reply coming. It is the one Coalition tank a Reich crew respects.",
+   "img": "img/units/aegis_tank.webp",
+   "stats": [
+    [
+     "Cost",
+     "$1,500"
+    ],
+    [
+     "Hull",
+     "820"
+    ],
+    [
+     "Armour",
+     "Heavy"
+    ],
+    [
+     "Speed",
+     "6 m/s"
+    ],
+    [
+     "Range",
+     "23 m"
+    ],
+    [
+     "Damage",
+     "80"
+    ]
+   ],
+   "code": "CO-09",
+   "does": "Allied railgun battle tank. Its rails hurl a slug further than any Allied gun; the roof radar keeps watch."
+  },
+  {
+   "id": "t_bolt",
+   "section": "coalition_armour",
+   "faction": "coalition",
+   "kind": "unit",
+   "name": "M-72 T-Bolt",
+   "role": "Rocket artillery",
+   "lore": "The truck stops, plants four screw jacks, raises the rack and puts twelve rockets onto a square of map as far off as Gustav reaches. Then it has to pack up again, and packing up is when it dies. Blind, deaf and lethal: give it eyes and give it guards.",
+   "img": "img/units/t_bolt.webp",
+   "stats": [
+    [
+     "Cost",
+     "$2,000"
+    ],
+    [
+     "Hull",
+     "700"
+    ],
+    [
+     "Armour",
+     "Light"
+    ],
+    [
+     "Speed",
+     "6 m/s"
+    ],
+    [
+     "Range",
+     "84 m"
+    ],
+    [
+     "Damage",
+     "24"
+    ]
+   ],
+   "code": "CO-10",
+   "does": "Allied rocket artillery on an 8x8 truck. It stops, plants its four screw jacks, raises its rack and ripples twelve rockets onto a patch of ground as far away as the Schwerer Gustav reaches. Blind up close, thin-skinned and slow to reload."
+  },
+  {
+   "id": "emp_truck",
+   "section": "coalition_armour",
+   "faction": "coalition",
+   "kind": "unit",
+   "name": "EMP MV",
+   "role": "EMP Mobile Vehicle",
+   "lore": "A flash with no thunder. Engines die and turrets freeze where they point; men on foot never feel it, and they are the ones who come for it.",
+   "img": "img/units/emp_truck.webp",
+   "stats": [
+    [
+     "Cost",
+     "$1,600"
+    ],
+    [
+     "Hull",
+     "650"
+    ],
+    [
+     "Armour",
+     "Light"
+    ],
+    [
+     "Speed",
+     "6 m/s"
+    ],
+    [
+     "Range",
+     "—"
+    ],
+    [
+     "Damage",
+     "—"
+    ]
+   ],
+   "code": "CO-11",
+   "does": "EMP radar truck. Parked, it raises its radar mast and sees 100 m round it. Charged, its pulse halts every enemy vehicle and ship within 90 m for 10 seconds: no driving, no firing, no turning. Soldiers and aircraft are not touched. A roof machine gun keeps soldiers off it. One at a time."
+  },
+  {
+   "id": "hornet",
+   "section": "coalition_air",
+   "faction": "coalition",
+   "kind": "unit",
+   "name": "Hornet",
+   "role": "Gunship helicopter",
+   "lore": "A gunship that does not care what the ground underneath it looks like. The stub-wing pods ripple into tanks, buildings and other aircraft, and it is gone before the flak has traversed. Plan the way out before you plan the attack.",
+   "img": "img/units/hornet.webp",
+   "stats": [
+    [
+     "Cost",
+     "$1,300"
+    ],
+    [
+     "Hull",
+     "520"
+    ],
+    [
+     "Armour",
+     "Light"
+    ],
+    [
+     "Speed",
+     "9 m/s"
+    ],
+    [
+     "Range",
+     "20 m"
+    ],
+    [
+     "Damage",
+     "36"
+    ]
+   ],
+   "code": "CO-12",
+   "does": "Allied gunship helicopter. Fast over any ground, its stub-wing pods ripple rockets into tanks, buildings and aircraft."
+  },
+  {
+   "id": "workhorse",
+   "section": "coalition_air",
+   "faction": "coalition",
+   "kind": "unit",
+   "name": "Workhorse",
+   "role": "Transport helicopter",
+   "lore": "Two rotors, one ramp, five soldiers and not a single gun. The Workhorse flies over rivers, cliffs and minefields alike, but only to ground somebody has already looked at: it is no scout, and it sees nothing new on the way. Scout first, then send it. Set down, it waits with its ramp open until you tell it where to go, so don't leave it there longer than you must.",
+   "img": "img/units/workhorse.webp",
+   "stats": [
+    [
+     "Cost",
+     "$1,000"
+    ],
+    [
+     "Hull",
+     "650"
+    ],
+    [
+     "Armour",
+     "Light"
+    ],
+    [
+     "Speed",
+     "8 m/s"
+    ],
+    [
+     "Range",
+     "—"
+    ],
+    [
+     "Damage",
+     "—"
+    ]
+   ],
+   "code": "CO-13",
+   "does": "Allied tandem-rotor transport helicopter. Unarmed: it flies five soldiers over anything and lets them out down its tail ramp, but it only sets down on ground that has been explored."
+  },
+  {
+   "id": "pt_boat",
+   "section": "coalition_navy",
+   "faction": "coalition",
+   "kind": "unit",
+   "name": "Barracuda",
+   "role": "Torpedo boat",
+   "lore": "Cheap, fast and very nearly all engine. Four machine-gun mounts for boats, light vehicles and anything low in the sky, and every ten seconds two torpedoes rolled off the racks into the nearest ship on the surface. Submarines are beyond it. Everything else is fair.",
+   "img": "img/units/pt_boat.webp",
+   "stats": [
+    [
+     "Cost",
+     "$600"
+    ],
+    [
+     "Hull",
+     "300"
+    ],
+    [
+     "Armour",
+     "Light"
+    ],
+    [
+     "Speed",
+     "11 m/s"
+    ],
+    [
+     "Range",
+     "20 m"
+    ],
+    [
+     "Damage",
+     "14"
+    ]
+   ],
+   "code": "CO-14",
+   "does": "Fast, cheap Coalition torpedo boat. Four machine-gun mounts against boats, light vehicles and aircraft, and every 10 s two torpedoes rolled off its racks into the nearest ship on the surface. At night its searchlight sweeps the water ahead. Fragile: raid and run."
+  },
+  {
+   "id": "destroyer",
+   "section": "coalition_navy",
+   "faction": "coalition",
+   "kind": "unit",
+   "name": "Guardian",
+   "role": "Destroyer",
+   "lore": "The only hull afloat with sonar, and therefore the only thing that can argue with a Seewolf. Alone it loses that argument. In threes it wins. It carries sea mines as well, and lays another every half minute, which the enemy finds out the expensive way.",
+   "img": "img/units/destroyer.webp",
+   "stats": [
+    [
+     "Cost",
+     "$900"
+    ],
+    [
+     "Hull",
+     "700"
+    ],
+    [
+     "Armour",
+     "Light"
+    ],
+    [
+     "Speed",
+     "10 m/s"
+    ],
+    [
+     "Range",
+     "34 m"
+    ],
+    [
+     "Damage",
+     "45"
+    ]
+   ],
+   "code": "CO-15",
+   "does": "Coalition destroyer, the fast and cheap submarine hunter: one alone loses to a submarine, so hunt in packs. Lays sea mines (3 aboard, one more every 30 s) that the enemy sees only with night vision or a radar scan: one sinks a submarine outright, and its shock wave hurts other ships close by. Its sonar finds submerged submarines within 45 m, as far as their torpedoes reach, and its depth charges hit them close by; when a ship near it is torpedoed it goes after the submarine at once; its dual-purpose gun fires at ships, the shore and aircraft. At night one of its three searchlights (on the bridge wings and atop the mainmast) burns, a different one each time, sweeping its side out to 70 m; a Commando its beam falls on is given away. Switch its lights off to hide in the dark."
+  },
+  {
+   "id": "sea_mule",
+   "section": "coalition_navy",
+   "faction": "coalition",
+   "kind": "unit",
+   "name": "LCT Sea Mule",
+   "role": "Landing craft",
+   "lore": "Seven units, one beach, no guns at all. The Sea Mule is quick, thin, and entirely dependent on somebody else owning the water. Load it, run it in, empty it, and have it out again before anything notices it was there.",
+   "img": "img/units/sea_mule.webp",
+   "stats": [
+    [
+     "Cost",
+     "$700"
+    ],
+    [
+     "Hull",
+     "700"
+    ],
+    [
+     "Armour",
+     "Light"
+    ],
+    [
+     "Speed",
+     "8 m/s"
+    ],
+    [
+     "Range",
+     "—"
+    ],
+    [
+     "Damage",
+     "—"
+    ]
+   ],
+   "code": "CO-16",
+   "does": "Coalition landing craft. Carries seven units, soldiers or tanks: send them at it on the shore, then land them anywhere on a coast. Fast but thin-skinned; unarmed."
+  },
+  {
+   "id": "hailstorm",
+   "section": "coalition_navy",
+   "faction": "coalition",
+   "kind": "unit",
+   "name": "Hailstorm",
+   "role": "Rocket battlecruiser",
+   "lore": "Six turning batteries ripple twenty-four rockets at a coast, a fort or a ship seventy metres off, and the shore goes quiet. Twin turrets keep ships and aircraft honest while the racks reload. The Coalition cannot build a Tirpitz, so it built something that never has to come close to one.",
+   "img": "img/units/hailstorm.webp",
+   "stats": [
+    [
+     "Cost",
+     "$3,000"
+    ],
+    [
+     "Hull",
+     "2,200"
+    ],
+    [
+     "Armour",
+     "Heavy"
+    ],
+    [
+     "Speed",
+     "6.5 m/s"
+    ],
+    [
+     "Range",
+     "72 m"
+    ],
+    [
+     "Damage",
+     "30"
+    ]
+   ],
+   "code": "CO-17",
+   "does": "The Coalition's rocket battlecruiser. Its six turning batteries ripple twenty-four rockets onto a coast, a fort or a ship 70 m off, far inland from the sea, and its twin turrets fire on ships and aircraft that come near. Rockets hurt the Reich's battleship badly, but gun to gun it is no match for it, and a submarine's torpedoes find it easily: escort it. First researched once at the Naval Yard (Hailstorm Research, 5 oil), then built for money alone."
+  },
+  {
+   "id": "allied_dozer",
+   "section": "coalition_support",
+   "faction": "coalition",
+   "kind": "unit",
+   "name": "Dozer",
+   "role": "Construction dozer",
+   "lore": "The Coalition builds the way it fights: quickly, and not beautifully. The Dozer works the blade and the ripper while the structure goes up, which is why Coalition bases always look as though they grew there overnight. It lays the walls too.",
+   "img": "img/units/allied_dozer.webp",
+   "stats": [
+    [
+     "Cost",
+     "$1,000"
+    ],
+    [
+     "Hull",
+     "400"
+    ],
+    [
+     "Armour",
+     "Light"
+    ],
+    [
+     "Speed",
+     "6.5 m/s"
+    ],
+    [
+     "Range",
+     "—"
+    ],
+    [
+     "Damage",
+     "—"
+    ]
+   ],
+   "code": "CO-18",
+   "does": "Armoured Coalition bulldozer. Builds every Coalition structure and lays walls; works the blade and ripper while it builds."
+  },
+  {
+   "id": "allied_harvester",
+   "section": "coalition_support",
+   "faction": "coalition",
+   "kind": "unit",
+   "name": "Ore Miner",
+   "role": "Ore miner",
+   "lore": "Spiked cutter drums chew the ore, a bucket chain lifts it, the bed tips it out at the refinery, and the whole cycle begins again without anyone saying a word. Armoured, unarmed, irreplaceable. Guard the field, not the vehicle.",
+   "img": "img/units/allied_harvester.webp",
+   "stats": [
+    [
+     "Cost",
+     "$1,400"
+    ],
+    [
+     "Hull",
+     "800"
+    ],
+    [
+     "Armour",
+     "Heavy"
+    ],
+    [
+     "Speed",
+     "5.5 m/s"
+    ],
+    [
+     "Range",
+     "—"
+    ],
+    [
+     "Damage",
+     "—"
+    ]
+   ],
+   "code": "CO-19",
+   "does": "Tracked ore miner. Spiked cutter drums chew up isotope ore, a bucket chain lifts it into the dump bed, which it tips out at the refinery."
+  },
+  {
+   "id": "allied_repair_jeep",
+   "section": "coalition_support",
+   "faction": "coalition",
+   "kind": "unit",
+   "name": "Repair Jeep",
+   "role": "Repair jeep",
+   "lore": "A jeep with a welding rig and a driver who has read the casualty figures and come anyway. It leaves the Maintenance Bay on its own, welds what is damaged near it, reaches ships from the shore, and parks on the deck when the shooting stops.",
+   "img": "img/units/allied_repair_jeep.webp",
+   "stats": [
+    [
+     "Cost",
+     "$500"
+    ],
+    [
+     "Hull",
+     "300"
+    ],
+    [
+     "Armour",
+     "Light"
+    ],
+    [
+     "Speed",
+     "9 m/s"
+    ],
+    [
+     "Range",
+     "—"
+    ],
+    [
+     "Damage",
+     "—"
+    ]
+   ],
+   "code": "CO-20",
+   "does": "The Maintenance Bay's welding jeep. Welds damaged vehicles and ships near its bay by itself (a ship from the shore) and parks on the deck when there is nothing to do. Right-click a damaged vehicle or ship to weld it anywhere, or a fallen bridge to stand it up again (30 s). One per Maintenance Bay: built there when the last one is lost."
+  },
+  {
+   "id": "allied_stomper",
+   "section": "coalition_support",
+   "faction": "coalition",
+   "kind": "unit",
+   "name": "Ore STOMPER",
+   "role": "Ore Tamper",
+   "lore": "The Coalition got the drawings out of a captured Reich plant and built it without changing a rivet, only the star on the cab. Sent to a field's crater, it parks beside it, plants its four legs and drops the stamp, and the ore round it grows back faster for as long as it pounds. Unarmed, slow and dear: keep a tank or two beside it.",
+   "img": "img/units/allied_stomper.webp",
+   "stats": [
+    [
+     "Cost",
+     "$7,000"
+    ],
+    [
+     "Hull",
+     "1,800"
+    ],
+    [
+     "Armour",
+     "Heavy"
+    ],
+    [
+     "Speed",
+     "3.2 m/s"
+    ],
+    [
+     "Range",
+     "—"
+    ],
+    [
+     "Damage",
+     "—"
+    ]
+   ],
+   "code": "CO-21",
+   "does": "Seismic Terrain Organising Mobile Pressurized Extractor Rig. Send it to an isotope crater (right-click the crater): it parks beside it, sets its four legs down and pounds the ground with its steam stamp. While it works, the isotope within 20 m grows back a quarter faster and nothing moves it: everyone drives round. Unarmed, slow and the dearest machine in the war: guard it. The last machine its factory unlocks: it needs your side's research lab."
+  },
+  {
+   "id": "allied_hq",
+   "section": "coalition_buildings",
+   "faction": "coalition",
+   "kind": "building",
+   "name": "Allied Command Center",
+   "role": "Field headquarters",
+   "lore": "Map tables, radio sets and more telephones than officers. The dozers that build every other Coalition building start here. It is where the Coalition's war is run, and so it is where the Reich's railguns point.",
+   "img": "img/units/allied_hq.webp",
+   "stats": [
+    [
+     "Cost",
+     "—"
+    ],
+    [
+     "Structure",
+     "3,000"
+    ],
+    [
+     "Armour",
+     "Structure"
+    ],
+    [
+     "Power",
+     "+10"
+    ],
+    [
+     "Build time",
+     "—"
+    ],
+    [
+     "Size",
+     "5 × 5"
+    ]
+   ],
+   "code": "CO-22",
+   "does": "Allied field headquarters.",
+   "needs": [],
+   "builds": [
+    {
+     "id": "allied_dozer",
+     "name": "Dozer"
+    }
+   ]
+  },
+  {
+   "id": "allied_power",
+   "section": "coalition_buildings",
+   "faction": "coalition",
+   "kind": "building",
+   "name": "Power Station",
+   "role": "Field power plant",
+   "lore": "Turbines, transformers and a fence the engineers keep meaning to finish. It is cheaper than the Reich's reactor and does not glow in the dark. Lose it and the radar, the factories and the turrets all go quiet together.",
+   "img": "img/units/allied_power.webp",
+   "stats": [
+    [
+     "Cost",
+     "$800"
+    ],
+    [
+     "Structure",
+     "800"
+    ],
+    [
+     "Armour",
+     "Structure"
+    ],
+    [
+     "Power",
+     "+40"
+    ],
+    [
+     "Build time",
+     "10 s"
+    ],
+    [
+     "Size",
+     "4 × 4"
+    ]
+   ],
+   "code": "CO-23",
+   "does": "Allied power plant.",
+   "needs": [],
+   "builds": []
+  },
+  {
+   "id": "allied_barracks",
+   "section": "coalition_buildings",
+   "faction": "coalition",
+   "kind": "building",
+   "name": "Barracks",
+   "role": "Infantry barracks",
+   "lore": "A concrete ground floor, corrugated quarters above and a sandbagged balcony over the steel door. Infantry walk out of it trained in a hurry and paid on time. The sergeants inside are the only part of it that is bulletproof.",
+   "img": "img/units/allied_barracks.webp",
+   "stats": [
+    [
+     "Cost",
+     "$500"
+    ],
+    [
+     "Structure",
+     "1,000"
+    ],
+    [
+     "Armour",
+     "Structure"
+    ],
+    [
+     "Power",
+     "−5"
+    ],
+    [
+     "Build time",
+     "8 s"
+    ],
+    [
+     "Size",
+     "5 × 4"
+    ]
+   ],
+   "code": "CO-24",
+   "does": "Two-storey Allied barracks: a concrete ground floor, corrugated quarters above and a sandbagged machine-gun balcony over the steel door. Trains infantry.",
+   "needs": [
+    {
+     "id": "allied_power",
+     "name": "Power Station"
+    }
+   ],
+   "builds": [
+    {
+     "id": "bar_man",
+     "name": "BAR-man"
+    },
+    {
+     "id": "bazooka_joe",
+     "name": "Bazooka Joe"
+    },
+    {
+     "id": "commando",
+     "name": "Commando"
+    },
+    {
+     "id": "spy",
+     "name": "Agent 69"
+    }
+   ]
+  },
+  {
+   "id": "allied_k9_estate",
+   "section": "coalition_buildings",
+   "faction": "coalition",
+   "kind": "building",
+   "name": "K9 Estate",
+   "role": "War-dog kennel",
+   "lore": "Kennels and a training run. The Coalition's hounds are fed better than its privates, and they earn it: no agent or Commando gets far once they have the scent.",
+   "img": "img/units/allied_k9_estate.webp",
+   "stats": [
+    [
+     "Cost",
+     "$400"
+    ],
+    [
+     "Structure",
+     "500"
+    ],
+    [
+     "Armour",
+     "Structure"
+    ],
+    [
+     "Power",
+     "−5"
+    ],
+    [
+     "Build time",
+     "6 s"
+    ],
+    [
+     "Size",
+     "1 × 1"
+    ]
+   ],
+   "code": "CO-25",
+   "does": "Kennel for war dogs. Trains Hounds; they trot out of its doorway. Hounds sniff out enemy agents and Commandos.",
+   "needs": [
+    {
+     "id": "allied_power",
+     "name": "Power Station"
+    }
+   ],
+   "builds": [
+    {
+     "id": "hound",
+     "name": "Hound"
+    }
+   ]
+  },
+  {
+   "id": "allied_loading_dock",
+   "section": "coalition_buildings",
+   "faction": "coalition",
+   "kind": "building",
+   "name": "Loading Dock",
+   "role": "Cargo pad",
+   "lore": "A concrete pad with a number painted on it. Quartermasters lay them in rows, and a full row is the finest target in the base.",
+   "img": "img/units/allied_loading_dock.webp",
+   "stats": [
+    [
+     "Cost",
+     "$400"
+    ],
+    [
+     "Structure",
+     "600"
+    ],
+    [
+     "Armour",
+     "Structure"
+    ],
+    [
+     "Power",
+     "—"
+    ],
+    [
+     "Build time",
+     "15 s"
+    ],
+    [
+     "Size",
+     "1 × 1"
+    ]
+   ],
+   "code": "CO-26",
+   "does": "Concrete pad that stores one container: a Uranium-235 canister or an oil barrel. The Isotope Refinery and the Oil Rig set theirs on a free dock, so they stop while every dock is full. Any ground unit but a Hound that drives onto a container on the map sends it here too. If the dock falls, a canister drops to the ground for anyone to take; an oil barrel blows up, and loaded oil docks within 10 m go up with it.",
+   "needs": [
+    {
+     "id": "allied_power",
+     "name": "Power Station"
+    }
+   ],
+   "builds": []
+  },
+  {
+   "id": "allied_refinery",
+   "section": "coalition_buildings",
+   "faction": "coalition",
+   "kind": "building",
+   "name": "Isotope Refinery",
+   "role": "Ore refinery",
+   "lore": "A conveyor lifts the ore into the crusher house, two open tanks leach it, and a crane stacks what is left of it in steel boxes. It comes with its first miner, and every credit the Coalition spends passed through it first.",
+   "img": "img/units/allied_refinery.webp",
+   "stats": [
+    [
+     "Cost",
+     "$2,000"
+    ],
+    [
+     "Structure",
+     "1,300"
+    ],
+    [
+     "Armour",
+     "Structure"
+    ],
+    [
+     "Power",
+     "−10"
+    ],
+    [
+     "Build time",
+     "14 s"
+    ],
+    [
+     "Size",
+     "4 × 4"
+    ]
+   ],
+   "code": "CO-27",
+   "does": "Allied isotope refinery: a brick ore mill that crushes the ore, leaches it in open tanks on its roof and boxes the product. Comes with a free ore miner.",
+   "needs": [
+    {
+     "id": "allied_power",
+     "name": "Power Station"
+    }
+   ],
+   "builds": [
+    {
+     "id": "uranium_235",
+     "name": "Uranium-235"
+    }
+   ]
+  },
+  {
+   "id": "allied_factory",
+   "section": "coalition_buildings",
+   "faction": "coalition",
+   "kind": "building",
+   "name": "War Factory",
+   "role": "Vehicle hangar",
+   "lore": "A steel hangar with sliding doors, a roof crane and a search radar that never stops turning. Coalition tanks are lighter than the Reich's and there are more of them; this is where the more comes from. Without it the Coalition is an army on foot.",
+   "img": "img/units/allied_factory.webp",
+   "stats": [
+    [
+     "Cost",
+     "$2,000"
+    ],
+    [
+     "Structure",
+     "1,700"
+    ],
+    [
+     "Armour",
+     "Structure"
+    ],
+    [
+     "Power",
+     "−10"
+    ],
+    [
+     "Build time",
+     "16 s"
+    ],
+    [
+     "Size",
+     "5 × 5"
+    ]
+   ],
+   "code": "CO-28",
+   "does": "Allied vehicle hangar: tanks roll out through its sliding steel doors under a turning search radar and a roof crane.",
+   "needs": [
+    {
+     "id": "allied_refinery",
+     "name": "Isotope Refinery"
+    },
+    {
+     "id": "allied_barracks",
+     "name": "Barracks"
+    }
+   ],
+   "builds": [
+    {
+     "id": "m8_ghost",
+     "name": "M8 Ghost"
+    },
+    {
+     "id": "sherman",
+     "name": "Sherman Firefly II"
+    },
+    {
+     "id": "allied_harvester",
+     "name": "Ore Miner"
+    },
+    {
+     "id": "paladin",
+     "name": "Paladin"
+    },
+    {
+     "id": "sky_sweeper",
+     "name": "Sky Sweeper"
+    },
+    {
+     "id": "aegis_tank",
+     "name": "Aegis-Tank"
+    },
+    {
+     "id": "t_bolt",
+     "name": "M-72 T-Bolt"
+    },
+    {
+     "id": "emp_truck",
+     "name": "EMP MV"
+    },
+    {
+     "id": "allied_stomper",
+     "name": "Ore STOMPER"
+    }
+   ]
+  },
+  {
+   "id": "allied_naval_yard",
+   "section": "coalition_buildings",
+   "faction": "coalition",
+   "kind": "building",
+   "name": "Naval Yard",
+   "role": "Naval dockyard",
+   "lore": "Piers and a crane on open water, built out from the shore. The Barracuda, the Guardian, the Sea Mule and, after its own research, the Hailstorm are launched here. Its piers cannot move, so the beach behind it needs guns.",
+   "img": "img/units/allied_naval_yard.webp",
+   "stats": [
+    [
+     "Cost",
+     "$1,300"
+    ],
+    [
+     "Structure",
+     "2,000"
+    ],
+    [
+     "Armour",
+     "Structure"
+    ],
+    [
+     "Power",
+     "−8"
+    ],
+    [
+     "Build time",
+     "16 s"
+    ],
+    [
+     "Size",
+     "6 × 4"
+    ]
+   ],
+   "code": "CO-29",
+   "does": "Coalition naval yard: piers and a crane on open water, built from the shore. Launches the Barracuda, the Guardian, the Sea Mule and, once researched here, the Hailstorm. Fed one Uranium-235 it charges a sonar sweep: switched on, every enemy ship on the map shows to your side and your allies for 30 s, and every enemy submarine is forced to the surface, where your guns, aircraft and torpedoes can hit it like any ship.",
+   "needs": [
+    {
+     "id": "allied_factory",
+     "name": "War Factory"
+    }
+   ],
+   "builds": [
+    {
+     "id": "pt_boat",
+     "name": "Barracuda"
+    },
+    {
+     "id": "destroyer",
+     "name": "Guardian"
+    },
+    {
+     "id": "sea_mule",
+     "name": "LCT Sea Mule"
+    },
+    {
+     "id": "hailstorm",
+     "name": "Hailstorm"
+    }
+   ]
+  },
+  {
+   "id": "allied_radar",
+   "section": "coalition_buildings",
+   "faction": "coalition",
+   "kind": "building",
+   "name": "Radar Post",
+   "role": "Early-warning radar",
+   "lore": "A tower, a dish and a hut full of operators drinking cold tea. While it stands the commander has a map; fed Uranium-235, it charges and then scans the whole field. A Reich raid usually starts by putting out its eyes.",
+   "img": "img/units/allied_radar.webp",
+   "stats": [
+    [
+     "Cost",
+     "$1,000"
+    ],
+    [
+     "Structure",
+     "900"
+    ],
+    [
+     "Armour",
+     "Structure"
+    ],
+    [
+     "Power",
+     "−30"
+    ],
+    [
+     "Build time",
+     "10 s"
+    ],
+    [
+     "Size",
+     "3 × 3"
+    ]
+   ],
+   "code": "CO-30",
+   "does": "Allied radar station. Switches the minimap on while it stands. Fed a Uranium-235 container it charges for two minutes, then scans the whole map.",
+   "needs": [
+    {
+     "id": "allied_factory",
+     "name": "War Factory"
+    }
+   ],
+   "builds": []
+  },
+  {
+   "id": "allied_heliport",
+   "section": "coalition_buildings",
+   "faction": "coalition",
+   "kind": "building",
+   "name": "Heliport",
+   "role": "Helicopter works",
+   "lore": "A brick works where mechanics weld gunships together day and night in a lit hall, and each one lifts off from the pad on its roof. The lights make it the easiest building in the base to find after dark.",
+   "img": "img/units/allied_heliport.webp",
+   "stats": [
+    [
+     "Cost",
+     "$2,000"
+    ],
+    [
+     "Structure",
+     "1,500"
+    ],
+    [
+     "Armour",
+     "Structure"
+    ],
+    [
+     "Power",
+     "−15"
+    ],
+    [
+     "Build time",
+     "18 s"
+    ],
+    [
+     "Size",
+     "5 × 5"
+    ]
+   ],
+   "code": "CO-31",
+   "does": "Brick helicopter works: mechanics weld new gunships in the lit hall day and night, and each one lifts off from the landing pad on its roof.",
+   "needs": [
+    {
+     "id": "allied_radar",
+     "name": "Radar Post"
+    }
+   ],
+   "builds": [
+    {
+     "id": "hornet",
+     "name": "Hornet"
+    },
+    {
+     "id": "workhorse",
+     "name": "Workhorse"
+    }
+   ]
+  },
+  {
+   "id": "allied_maintenance_bay",
+   "section": "coalition_buildings",
+   "faction": "coalition",
+   "kind": "building",
+   "name": "Maintenance Bay",
+   "role": "Field repair depot",
+   "lore": "A raised platform with a jib crane, and a Repair Jeep that drives out by itself. The jeep welds vehicles and ships whole one at a time and stands fallen bridges back up. Tank crews say it has saved more of them than their armour has.",
+   "img": "img/units/allied_maintenance_bay.webp",
+   "stats": [
+    [
+     "Cost",
+     "$1,200"
+    ],
+    [
+     "Structure",
+     "1,100"
+    ],
+    [
+     "Armour",
+     "Structure"
+    ],
+    [
+     "Power",
+     "−10"
+    ],
+    [
+     "Build time",
+     "12 s"
+    ],
+    [
+     "Size",
+     "5 × 5"
+    ]
+   ],
+   "code": "CO-32",
+   "does": "Raised repair platform with a jib crane. Comes with a Repair Jeep that drives out by itself and welds damaged vehicles and ships within 39 m whole, one at a time. Send the jeep to a fallen bridge and it stands it up again in 30 seconds. One jeep per bay: a lost one is rebuilt at the bay.",
+   "needs": [
+    {
+     "id": "allied_radar",
+     "name": "Radar Post"
+    }
+   ],
+   "builds": [
+    {
+     "id": "allied_repair_jeep",
+     "name": "Repair Jeep"
+    }
+   ]
+  },
+  {
+   "id": "allied_oil_rig",
+   "section": "coalition_buildings",
+   "faction": "coalition",
+   "kind": "building",
+   "name": "Oil Rig",
+   "role": "Oil derrick",
+   "lore": "A derrick on an oil spot or towed out to sea, pumping a barrel at a time onto the Loading Docks. Oil pays for the refits credits cannot. Barrels burn, and they burn their neighbours, which Reich gunners have learned to enjoy.",
+   "img": "img/units/allied_oil_rig.webp",
+   "stats": [
+    [
+     "Cost",
+     "$1,500"
+    ],
+    [
+     "Structure",
+     "1,200"
+    ],
+    [
+     "Armour",
+     "Structure"
+    ],
+    [
+     "Power",
+     "−10"
+    ],
+    [
+     "Build time",
+     "20 s"
+    ],
+    [
+     "Size",
+     "4 × 4"
+    ]
+   ],
+   "code": "CO-33",
+   "does": "Oil derrick. Pumps oil onto your Loading Docks, one barrel per dock, one every 2 minutes: at sea anywhere deep enough, on land only on an oil spot. A rig at sea is towed out and builds itself. One rig at a time; it stops while every dock is full. Oil buys vehicle upgrades at the Maintenance Bay and faster building at the HQ and the tank factories.",
+   "needs": [
+    {
+     "id": "allied_maintenance_bay",
+     "name": "Maintenance Bay"
+    }
+   ],
+   "builds": []
+  },
+  {
+   "id": "allied_lab",
+   "section": "coalition_buildings",
+   "faction": "coalition",
+   "kind": "building",
+   "name": "Research Lab",
+   "role": "Research centre",
+   "lore": "A glass atrium of hanging gardens between two glass-roofed wings: the most beautiful building on any battlefield, and the most fragile. Fed Uranium-235, its scientists charge the Rat Attack. Nobody has asked them where they keep the rats.",
+   "img": "img/units/allied_lab.webp",
+   "stats": [
+    [
+     "Cost",
+     "$2,200"
+    ],
+    [
+     "Structure",
+     "1,200"
+    ],
+    [
+     "Armour",
+     "Structure"
+    ],
+    [
+     "Power",
+     "−15"
+    ],
+    [
+     "Build time",
+     "18 s"
+    ],
+    [
+     "Size",
+     "4 × 4"
+    ]
+   ],
+   "code": "CO-34",
+   "does": "Allied research centre: a glass atrium of hanging gardens between two glass-roofed wings. Fragile, but it lights up the night. Fed one Uranium-235 container, it charges the Rat Attack.",
+   "needs": [
+    {
+     "id": "allied_factory",
+     "name": "War Factory"
+    }
+   ],
+   "builds": []
+  },
+  {
+   "id": "allied_silo",
+   "section": "coalition_buildings",
+   "faction": "coalition",
+   "kind": "building",
+   "name": "Allied Missile Silo",
+   "role": "Strategic missile silo",
+   "lore": "The men in the fire-control block check each other's keys twice a shift. When it is ready nothing on the map is out of reach, and the Reich will spend whole armies to stop the countdown.",
+   "img": "img/units/allied_silo.webp",
+   "stats": [
+    [
+     "Cost",
+     "$5,000"
+    ],
+    [
+     "Structure",
+     "2,500"
+    ],
+    [
+     "Armour",
+     "Structure"
+    ],
+    [
+     "Power",
+     "−30"
+    ],
+    [
+     "Build time",
+     "40 s"
+    ],
+    [
+     "Size",
+     "6 × 6"
+    ]
+   ],
+   "code": "CO-35",
+   "does": "Allied nuclear missile silo behind razor wire: the warhead waits in an open shaft beside the fire-control block. Its ten-minute charge runs only on Uranium-235, one minute per canister fed; then it can strike anywhere on the map. Its warhead has the biggest blast of the three and the shortest flight, so the enemy has the least warning, and leaves little fallout behind: your army can move in at once.",
+   "needs": [
+    {
+     "id": "allied_lab",
+     "name": "Research Lab"
+    }
+   ],
+   "builds": []
+  },
+  {
+   "id": "iron_reaper",
+   "section": "coalition_buildings",
+   "faction": "coalition",
+   "kind": "building",
+   "name": "Iron Reaper",
+   "role": "Machine-gun turret",
+   "lore": "An armoured turret with a rotary machine gun on either side, on a toothed ring in a concrete post. Nobody sits in it: motors turn it and a small dish finds its targets, so a dark base is a quiet one. Infantry do not get near it. A lone tank may, and is seldom a tank for long.",
+   "img": "img/units/iron_reaper.webp",
+   "stats": [
+    [
+     "Cost",
+     "$1,000"
+    ],
+    [
+     "Structure",
+     "900"
+    ],
+    [
+     "Armour",
+     "Structure"
+    ],
+    [
+     "Power",
+     "−10"
+    ],
+    [
+     "Range",
+     "27 m"
+    ],
+    [
+     "Damage",
+     "14"
+    ]
+   ],
+   "code": "CO-36",
+   "does": "Two rotary machine guns on an armoured turret. Cuts down infantry at once and wears tanks down; needs power.",
+   "needs": [
+    {
+     "id": "allied_factory",
+     "name": "War Factory"
+    }
+   ],
+   "builds": []
+  },
+  {
+   "id": "allied_flak",
+   "section": "coalition_buildings",
+   "faction": "coalition",
+   "kind": "building",
+   "name": "Ack-Ack 3.7",
+   "role": "Anti-aircraft gun",
+   "lore": "A 3.7 inch gun on a round plinth of red brick, laid from two seats and fed round after round onto its loading tray. One shell does little harm, but they come faster than from any other heavy gun and burst in black clouds that hang round whatever is flying, and they reach higher than any other anti-aircraft gun in the war. Pilots who have flown through its smoke remember the dark more than the noise. It cannot fire at the ground.",
+   "img": "img/units/allied_flak.webp",
+   "stats": [
+    [
+     "Cost",
+     "$900"
+    ],
+    [
+     "Structure",
+     "800"
+    ],
+    [
+     "Armour",
+     "Structure"
+    ],
+    [
+     "Power",
+     "−6"
+    ],
+    [
+     "Range",
+     "74 m"
+    ],
+    [
+     "Damage",
+     "22"
+    ]
+   ],
+   "code": "CO-37",
+   "does": "A 3.7 inch anti-aircraft gun on a brick plinth. The fastest-firing flak gun and the longest reach, 74 m up, but each shell does little harm: its bursts hang round the aircraft as black clouds that drift and fade. Cannot fire at the ground.",
+   "needs": [
+    {
+     "id": "allied_radar",
+     "name": "Radar Post"
+    }
+   ],
+   "builds": []
+  },
+  {
+   "id": "allied_wall",
+   "section": "coalition_buildings",
+   "faction": "coalition",
+   "kind": "building",
+   "name": "Concrete Wall",
+   "role": "Concrete barrier",
+   "lore": "Precast slabs and barbed wire, laid out a segment at a time. Small arms bounce off it and nothing on tracks gets past it. Cannon and explosives open it soon enough, so the engineers call it a stopwatch, not a fortress.",
+   "img": "img/units/allied_wall.webp",
+   "stats": [
+    [
+     "Cost",
+     "$40"
+    ],
+    [
+     "Structure",
+     "600"
+    ],
+    [
+     "Armour",
+     "Concrete"
+    ],
+    [
+     "Power",
+     "—"
+    ],
+    [
+     "Build time",
+     "1.5 s"
+    ],
+    [
+     "Size",
+     "1 × 1"
+    ]
+   ],
+   "code": "CO-38",
+   "does": "Precast concrete wall with barbed wire, dragged out in a line. Price per segment. Blocks all ground units and stops bullets, cannon rounds and beams until it falls; rockets and shells fly over it, and so does a Guard Tower's fire from behind it. Shrugs off guns, falls to cannon and explosives.",
+   "needs": [],
+   "builds": []
+  },
+  {
+   "id": "avtomatchik",
+   "section": "soviet_infantry",
+   "faction": "soviet",
+   "kind": "unit",
+   "name": "Avtomatchik",
+   "role": "Strelok-avtomatchik",
+   "lore": "The Army hands out the PPSh by the hundred thousand, and the man who carries it is the avtomatchik. Its drum holds seventy-one rounds and empties in five seconds; he fires it in long bursts from the chest, and the gun shakes in his hands with every one. A street, a trench or a treeline he clears in a breath. A tank he leaves to someone else. Rolled across his chest is the greatcoat he sleeps in.",
+   "img": "img/units/avtomatchik.webp",
+   "stats": [
+    [
+     "Cost",
+     "$150"
+    ],
+    [
+     "Hull",
+     "120"
+    ],
+    [
+     "Armour",
+     "Infantry"
+    ],
+    [
+     "Speed",
+     "3.5 m/s"
+    ],
+    [
+     "Range",
+     "14 m"
+    ],
+    [
+     "Damage",
+     "4.4"
+    ]
+   ],
+   "code": "SU-01",
+   "does": "Soviet assault infantry with a PPSh submachine gun and its 71-round drum, fired in long bursts. Cheap and quick to train; deadly to infantry, harmless to armour."
+  },
+  {
+   "id": "iskra",
+   "section": "soviet_armour",
+   "faction": "soviet",
+   "kind": "unit",
+   "name": "Iskra",
+   "role": "Lyogky tank",
+   "lore": "Iskra means spark. It carries no gun and no shells: a glass coil on a turntable, and at its nose an iron fork that turns all the time and spins up hard at the moment it throws its bolt. One bolt drops a man where he stands; against armour it bites about as hard as a light tank's gun, and its own thin plates take only a few hits. Every Soviet base starts the battle with three of them, and they are the first to find the enemy.",
+   "img": "img/units/iskra.webp",
+   "stats": [
+    [
+     "Cost",
+     "$600"
+    ],
+    [
+     "Hull",
+     "200"
+    ],
+    [
+     "Armour",
+     "Light"
+    ],
+    [
+     "Speed",
+     "8.5 m/s"
+    ],
+    [
+     "Range",
+     "20 m"
+    ],
+    [
+     "Damage",
+     "250"
+    ]
+   ],
+   "code": "SU-02",
+   "does": "Soviet light arc tank: no gun and no shells, a glass coil on a turntable and a spinning U-iron that throws lightning. Fast and cheap but thin-skinned; one bolt kills a man, against tanks it bites about as hard as a light tank's gun."
+  },
+  {
+   "id": "taran",
+   "section": "soviet_armour",
+   "faction": "soviet",
+   "kind": "unit",
+   "name": "Taran",
+   "role": "Sredny tank",
+   "lore": "Sloped plates, a long gun with a slotted brake and five big wheels a side, built in more halls than any other tank the Soviets have. One for one it loses to the heavies; ten of them for the price of six do not. The crew opens every hatch the moment the shooting stops, and slams them shut the moment it starts.",
+   "img": "img/units/taran.webp",
+   "stats": [
+    [
+     "Cost",
+     "$1,000"
+    ],
+    [
+     "Hull",
+     "560"
+    ],
+    [
+     "Armour",
+     "Heavy"
+    ],
+    [
+     "Speed",
+     "6 m/s"
+    ],
+    [
+     "Range",
+     "22 m"
+    ],
+    [
+     "Damage",
+     "55"
+    ]
+   ],
+   "code": "SU-03",
+   "does": "The Soviets' main battle tank: sloped armour, a long gun with a muzzle brake, quick and cheap enough to build in numbers. A little more tank for its price than the Sherman; the Medved stays the heavy."
+  },
+  {
+   "id": "medved",
+   "section": "soviet_armour",
+   "faction": "soviet",
+   "kind": "unit",
+   "name": "Medved",
+   "role": "Sverkhtyazhely tank",
+   "lore": "Four tracks, two long guns, a machine gun on the roof and rocket boxes for the sky, all on one hull. The Tank Factory had to widen its gate to let the first one out. Nothing on the field wins a straight fight with it, so nobody offers one: they come at its sides while it is still turning.",
+   "img": "img/units/medved.webp",
+   "stats": [
+    [
+     "Cost",
+     "$2,400"
+    ],
+    [
+     "Hull",
+     "1,500"
+    ],
+    [
+     "Armour",
+     "Heavy"
+    ],
+    [
+     "Speed",
+     "4.2 m/s"
+    ],
+    [
+     "Range",
+     "24 m"
+    ],
+    [
+     "Damage",
+     "70"
+    ]
+   ],
+   "code": "SU-04",
+   "does": "Super-heavy tank on four tracks, the Soviets' strongest. Its two long guns fire in turn at armour, a roof machine gun drops a soldier with one burst and two rocket boxes on the turret fire at aircraft, all at once. Slow and dear."
+  },
+  {
+   "id": "krot",
+   "section": "soviet_armour",
+   "faction": "soviet",
+   "kind": "unit",
+   "name": "Krot Battle Mole",
+   "role": "Podzemnaya lodka",
+   "lore": "A drill on tracks that dives into the ground and is not built to come back. The only warning is a line of turned earth, and a crew that spots it can shoot into the ground.",
+   "img": "img/units/krot.webp",
+   "stats": [
+    [
+     "Cost",
+     "$1,500"
+    ],
+    [
+     "Hull",
+     "1,100"
+    ],
+    [
+     "Armour",
+     "Heavy"
+    ],
+    [
+     "Speed",
+     "5 m/s"
+    ],
+    [
+     "Range",
+     "—"
+    ],
+    [
+     "Damage",
+     "—"
+    ]
+   ],
+   "code": "SU-05",
+   "does": "Battle mole. It drills itself into the ground and drives up to 220 m under it, unseen: under houses, walls and rocks, not under water. Sent at a target it tunnels beneath it and blows, destroying every unit and building within 10 m, its own too. Under ground only fire on the ground over it can reach it: the enemy sees a trail of earth where it goes. Thick armour, no gun."
+  },
+  {
+   "id": "bobr",
+   "section": "soviet_armour",
+   "faction": "soviet",
+   "kind": "unit",
+   "name": "Bobr Transport",
+   "role": "Plavayushchy transporter",
+   "lore": "Bobr means beaver. A long tracked hull with a ramp in its tail and a big machine gun over the cab: five tanks and men drive up the ramp wherever it stops, and it takes them across fields and rivers alike. Only the Medved stays on the bank: its four tracks will not go through the door. At the water's edge it does not slow down. It raises the board on its nose, its two screws start to turn, and it swims over, low in the water and slow, then climbs out on the far bank and drops its ramp. A river line the enemy thought was safe is only a matter of time.",
+   "img": "img/units/bobr.webp",
+   "stats": [
+    [
+     "Cost",
+     "$1,000"
+    ],
+    [
+     "Hull",
+     "900"
+    ],
+    [
+     "Armour",
+     "Light"
+    ],
+    [
+     "Speed",
+     "5 m/s"
+    ],
+    [
+     "Range",
+     "20 m"
+    ],
+    [
+     "Damage",
+     "6"
+    ]
+   ],
+   "code": "SU-06",
+   "does": "Soviet tracked amphibious transporter. It carries five units, tanks as well as soldiers, but not the Medved, too big for its hold. It drives straight into the sea, swims across and climbs out on any shore, and lets them out down its tail ramp wherever it stops. A DShK behind a shield on its roof keeps soldiers off it."
+  },
+  {
+   "id": "soviet_missile",
+   "section": "soviet_armour",
+   "faction": "soviet",
+   "kind": "unit",
+   "name": "Grom",
+   "role": "Raketny kompleks",
+   "lore": "It stops, sinks its jacks into the ground and stands one missile on end; for a moment the whole battle can see it. Then the motor lights, the missile climbs out of its own smoke and comes down a long way off in a blast that empties a street. Reloading takes six seconds and the flight longer still, so it hits what stays put: bases, depots, armies that stopped to dig in.",
+   "img": "img/units/soviet_missile.webp",
+   "stats": [
+    [
+     "Cost",
+     "$2,400"
+    ],
+    [
+     "Hull",
+     "800"
+    ],
+    [
+     "Armour",
+     "Heavy"
+    ],
+    [
+     "Speed",
+     "3.8 m/s"
+    ],
+    [
+     "Range",
+     "84 m"
+    ],
+    [
+     "Damage",
+     "260"
+    ]
+   ],
+   "code": "SU-07",
+   "does": "Tracked ballistic-missile launcher, the Soviets' long arm. It stops, jacks itself down and raises one big missile on its erector; the missile climbs, turns over and falls on the target in a blast wider than any shell's. Each missile takes six seconds to load and a while to fly, so it is for bases and standing armies, not for anything that keeps moving."
+  },
+  {
+   "id": "soviet_aa",
+   "section": "soviet_armour",
+   "faction": "soviet",
+   "kind": "unit",
+   "name": "Zenit Flak Tank",
+   "role": "Zenitnaya samokhodka",
+   "lore": "Four cannon in one turret and a radar head that never stops turning, so it is looking up before anyone hears an engine. The guns fire in turn, one-two-three-four, and walk a ring of flak bursts up to the plane; they will point straight overhead if they must. It is no use against anything on the ground: tanks and soldiers drive past it unharmed, so it stays behind the armour it guards.",
+   "img": "img/units/soviet_aa.webp",
+   "stats": [
+    [
+     "Cost",
+     "$1,300"
+    ],
+    [
+     "Hull",
+     "480"
+    ],
+    [
+     "Armour",
+     "Heavy"
+    ],
+    [
+     "Speed",
+     "5.2 m/s"
+    ],
+    [
+     "Range",
+     "40 m"
+    ],
+    [
+     "Damage",
+     "40"
+    ]
+   ],
+   "code": "SU-08",
+   "does": "Anti-air gun tank. Four big flak cannons fire one after another and turn straight up at aircraft overhead; its radar sees them from far off and its shells reach farther than any other mobile anti-air gun. Cannot fire at the ground."
+  },
+  {
+   "id": "burevestnik",
+   "section": "soviet_air",
+   "faction": "soviet",
+   "kind": "unit",
+   "name": "Burevestnik",
+   "role": "Shturmovik",
+   "lore": "Two engines slung through the wing roots, four cannon in the nose and rockets on rails, built to come in low and be gone before the flak has found it. Every field keeps one on its stand, and the ground crew has it armed again before the canopy is open. It never stays to fight: three passes, then home.",
+   "img": "img/units/burevestnik.webp",
+   "stats": [
+    [
+     "Cost",
+     "$1,600"
+    ],
+    [
+     "Hull",
+     "300"
+    ],
+    [
+     "Armour",
+     "Light"
+    ],
+    [
+     "Speed",
+     "24 m/s"
+    ],
+    [
+     "Range",
+     "30 m"
+    ],
+    [
+     "Damage",
+     "9"
+    ]
+   ],
+   "code": "SU-09",
+   "does": "Soviet twin-jet attack plane, one to each Aerodrom. Sent out, it rolls down the strip and climbs, then makes three passes: its four nose cannon on every pass, two rockets a pass and a bomb on each of the first two. Then it comes home, lands and rearms on its stand. Fast and hard-hitting but thin-skinned: flak brings it down, and on the ground it is a sitting duck."
+  },
+  {
+   "id": "soviet_bomber",
+   "section": "soviet_air",
+   "faction": "soviet",
+   "kind": "unit",
+   "name": "Molot",
+   "role": "Tyazhely bombardirovshchik",
+   "lore": "Four jets in two pods, a glazed nose for the bombardier and five gun turrets, so no fighter comes near it unanswered. It climbs off the strip slowly with fourteen bombs aboard, opens its bay over the target and lays them down in one long line. A field that keeps one has no stand left for anything else, and every flak crew on the other side waits all battle for it.",
+   "img": "img/units/soviet_bomber.webp",
+   "stats": [
+    [
+     "Cost",
+     "$2,800"
+    ],
+    [
+     "Hull",
+     "1,500"
+    ],
+    [
+     "Armour",
+     "Heavy"
+    ],
+    [
+     "Speed",
+     "8 m/s"
+    ],
+    [
+     "Range",
+     "22 m"
+    ],
+    [
+     "Damage",
+     "7"
+    ]
+   ],
+   "code": "SU-10",
+   "does": "Soviet four-jet heavy bomber, one to each Aerodrom in place of the Burevestnik. Sent at a target, it rolls down the strip, climbs slowly and makes one long run: its bay opens and fourteen bombs fall in a line across the spot. Five gun turrets keep fighters off it. Slow, costly and hard to bring down, but massed flak still wins, and on the ground it is a big target."
+  },
+  {
+   "id": "s13",
+   "section": "soviet_navy",
+   "faction": "soviet",
+   "kind": "unit",
+   "name": "S-13",
+   "role": "Podvodnaya lodka",
+   "lore": "Built on the Volga, a long way from any sea, and sailed down the rivers to the fleet with her number already painted on the tower. She is longer than the Seewolf and a little quicker, carries a little less steel and reloads a little slower, and her torpedoes hit just as hard. Four tubes forward and two aft: a destroyer that finds her has no safe side to come from.",
+   "img": "img/units/s13.webp",
+   "stats": [
+    [
+     "Cost",
+     "$1,600"
+    ],
+    [
+     "Hull",
+     "820"
+    ],
+    [
+     "Armour",
+     "Heavy"
+    ],
+    [
+     "Speed",
+     "6.5 m/s"
+    ],
+    [
+     "Range",
+     "45 m"
+    ],
+    [
+     "Damage",
+     "300"
+    ]
+   ],
+   "code": "SU-11",
+   "does": "Soviet submarine of the Stalinets class, longer and faster than the Seewolf and a little cheaper, with a little less armour and a slower reload. Runs submerged: unseen, off radar and out of reach of every gun; only an enemy destroyer's sonar finds it, or the Coalition's sonar sweep, which forces it to the surface where every gun can hit it. Under water only torpedoes, depth charges, mines and an atomic blast harm it; at the surface every blast does. Four bow tubes and two stern tubes fire torpedoes 45 m that hit hard, ships and buildings at sea only, and each shot shows it for just 1.5 s. Blind against land and aircraft."
+  },
+  {
+   "id": "arkhangelsk",
+   "section": "soviet_navy",
+   "faction": "soviet",
+   "kind": "unit",
+   "name": "Arkhangelsk",
+   "role": "Lineyny korabl",
+   "lore": "Lent by the British in 1944, still wearing the bulges and casemates of the war before, now with a sickle and axe on her bows and her new name in brass on her quarters. Eight 15-inch guns in four twin turrets: she reaches less far than the Tirpitz and hits a little lighter, but she is not one of a kind, and a Soviet admiral who can pay for two will send two.",
+   "img": "img/units/arkhangelsk.webp",
+   "stats": [
+    [
+     "Cost",
+     "$3,500"
+    ],
+    [
+     "Hull",
+     "3,000"
+    ],
+    [
+     "Armour",
+     "Battleship"
+    ],
+    [
+     "Speed",
+     "5.5 m/s"
+    ],
+    [
+     "Range",
+     "72 m"
+    ],
+    [
+     "Damage",
+     "110"
+    ]
+   ],
+   "code": "SU-12",
+   "does": "The Soviet battleship, the old Royal Sovereign the British lent in 1944: eight 15-inch guns in four twin turrets, thick armour that shrugs off shells and bullets, anti-torpedo bulges. Older than the Tirpitz: shorter reach, lighter salvos and less armour, but cheaper and not one of a kind, so a Soviet fleet can bring several. First researched once at Shipyard No. 4 (Arkhangelsk Research, 5 oil), then built for money alone. Weak under the waterline and from above: torpedoes, mines, bombs and rockets hurt it badly; its main guns can't hit aircraft or anything close under them (its 4-inch mounts fire on aircraft and on ships that come near, but lightly), and it turns slowly in narrow water."
+  },
+  {
+   "id": "soviet_builder",
+   "section": "soviet_support",
+   "faction": "soviet",
+   "kind": "unit",
+   "name": "VM-64 Builder",
+   "role": "Avtobetonosmesitel",
+   "lore": "An armoured concrete mixer whose drum never stops turning. It pours every Soviet building on the spot, wall by wall, to a recipe unchanged since the first Five-Year Plan. It cannot fight, and its drum is the biggest target on the road.",
+   "img": "img/units/soviet_builder.webp",
+   "stats": [
+    [
+     "Cost",
+     "$1,000"
+    ],
+    [
+     "Hull",
+     "400"
+    ],
+    [
+     "Armour",
+     "Light"
+    ],
+    [
+     "Speed",
+     "6 m/s"
+    ],
+    [
+     "Range",
+     "—"
+    ],
+    [
+     "Damage",
+     "—"
+    ]
+   ],
+   "code": "SU-13",
+   "does": "Armoured concrete mixer. Builds every Soviet structure on site, its drum pouring as the walls go up."
+  },
+  {
+   "id": "soviet_ore_miner",
+   "section": "soviet_support",
+   "faction": "soviet",
+   "kind": "unit",
+   "name": "Rudovoz Ore Truck",
+   "role": "Bronegruzovik",
+   "lore": "Six wheels, an armoured cab and a digging arm folded along its side. It scoops isotope ore at the roadside, swings it into the hopper and drives it home to the Ore Refinery. Every credit the base spends rode in here, so the enemy shoots the trucks before the tanks.",
+   "img": "img/units/soviet_ore_miner.webp",
+   "stats": [
+    [
+     "Cost",
+     "$1,400"
+    ],
+    [
+     "Hull",
+     "850"
+    ],
+    [
+     "Armour",
+     "Heavy"
+    ],
+    [
+     "Speed",
+     "5.5 m/s"
+    ],
+    [
+     "Range",
+     "—"
+    ],
+    [
+     "Damage",
+     "—"
+    ]
+   ],
+   "code": "SU-14",
+   "does": "Armoured six-wheel ore truck. Its side arm digs isotope ore beside the road and swings it into the hopper; at the Ore Refinery the belt carries the load up and out of the rear chute."
+  },
+  {
+   "id": "sergei",
+   "section": "soviet_support",
+   "faction": "soviet",
+   "kind": "unit",
+   "name": "Mechanic Sergei",
+   "role": "Polevoy mekhanik",
+   "lore": "A field mechanic in a stained canvas apron, with a wrench as long as his forearm. Left alone he walks out to any damaged tank or ship near where he stands and kneels at its side until it runs again; sent to a building, he mends that too, for nothing. A ship off the shore he reaches with a welding rod he runs out across the water. And once he gets inside an enemy building it is ours, and he stays in there to keep it running.",
+   "img": "img/units/sergei.webp",
+   "stats": [
+    [
+     "Cost",
+     "$700"
+    ],
+    [
+     "Hull",
+     "150"
+    ],
+    [
+     "Armour",
+     "Infantry"
+    ],
+    [
+     "Speed",
+     "3.2 m/s"
+    ],
+    [
+     "Range",
+     "—"
+    ],
+    [
+     "Damage",
+     "—"
+    ]
+   ],
+   "code": "SU-15",
+   "does": "Soviet field mechanic with a big adjustable wrench, in place of a Maintenance Bay. Unarmed. Repairs vehicles fast, kneeling at the hull, and ships with a welding rod that reaches 20 m out over the water; idle, he walks up to 140 m to the worst damaged vehicle by himself and back. Mends buildings free, on your order. Right-click an enemy building and he gets in: 3 s later it is yours, a factory goes on making its own side's units for you, and he stays inside. One mechanic works a vehicle at a time."
+  },
+  {
+   "id": "soviet_stomper",
+   "section": "soviet_support",
+   "faction": "soviet",
+   "kind": "unit",
+   "name": "Ore STOMPER",
+   "role": "Rudnaya trambovka",
+   "lore": "Copied from a Reich machine captured whole, down to its gauges. Sent to a field's crater, it stands beside it on four legs and beats the ground with its stamp all day long, and the ore round it comes back faster while it beats. It has no gun and no armour worth the name for its price: the brigade guards it like the refinery itself.",
+   "img": "img/units/soviet_stomper.webp",
+   "stats": [
+    [
+     "Cost",
+     "$7,000"
+    ],
+    [
+     "Hull",
+     "1,800"
+    ],
+    [
+     "Armour",
+     "Heavy"
+    ],
+    [
+     "Speed",
+     "3.2 m/s"
+    ],
+    [
+     "Range",
+     "—"
+    ],
+    [
+     "Damage",
+     "—"
+    ]
+   ],
+   "code": "SU-16",
+   "does": "Seismic Terrain Organising Mobile Pressurized Extractor Rig. Send it to an isotope crater (right-click the crater): it parks beside it, sets its four legs down and pounds the ground with its steam stamp. While it works, the isotope within 20 m grows back a quarter faster and nothing moves it: everyone drives round. Unarmed, slow and the dearest machine in the war: guard it. The last machine its factory unlocks: it needs your side's research lab."
+  },
+  {
+   "id": "soviet_hq",
+   "section": "soviet_buildings",
+   "faction": "soviet",
+   "kind": "building",
+   "name": "Soviet Command",
+   "role": "Komandny punkt",
+   "lore": "The headquarters every Soviet base grows from: staff officers, maps, and the radio that talks to Moscow. It sends out the mixers that pour the rest of the base, and the enemy marks it first on every map. Lose it, and every VM-64 still on the road is the last one.",
+   "img": "img/units/soviet_hq.webp",
+   "stats": [
+    [
+     "Cost",
+     "—"
+    ],
+    [
+     "Structure",
+     "3,000"
+    ],
+    [
+     "Armour",
+     "Structure"
+    ],
+    [
+     "Power",
+     "+10"
+    ],
+    [
+     "Build time",
+     "—"
+    ],
+    [
+     "Size",
+     "5 × 5"
+    ]
+   ],
+   "code": "SU-17",
+   "does": "Command centre. Trains the VM-64 builders.",
+   "needs": [],
+   "builds": [
+    {
+     "id": "soviet_builder",
+     "name": "VM-64 Builder"
+    }
+   ]
+  },
+  {
+   "id": "soviet_power",
+   "section": "soviet_buildings",
+   "faction": "soviet",
+   "kind": "building",
+   "name": "Elektro Station",
+   "role": "Podstantsiya",
+   "lore": "An open yard of transformers, coils and porcelain insulators, humming in the rain. Soviet arms run on current and drink more of it than anyone else's. When the yard goes dark the arc towers go dark with it, and every raid knows that.",
+   "img": "img/units/soviet_power.webp",
+   "stats": [
+    [
+     "Cost",
+     "$800"
+    ],
+    [
+     "Structure",
+     "900"
+    ],
+    [
+     "Armour",
+     "Structure"
+    ],
+    [
+     "Power",
+     "+40"
+    ],
+    [
+     "Build time",
+     "10 s"
+    ],
+    [
+     "Size",
+     "4 × 4"
+    ]
+   ],
+   "code": "SU-18",
+   "does": "Powers the base: an open-air substation of transformers, coils and insulators. Lose it and production slows, powered defences go quiet.",
+   "needs": [],
+   "builds": []
+  },
+  {
+   "id": "soviet_barracks",
+   "section": "soviet_buildings",
+   "faction": "soviet",
+   "kind": "building",
+   "name": "Barracks No. 7",
+   "role": "Strelkovaya kazarma",
+   "lore": "Long blocks of bunks, a drill square and a canteen that never closes. The infantry march out of its gate trained and fed, which in this war counts as equipped. Its brick stops rifle fire and nothing heavier.",
+   "img": "img/units/soviet_barracks.webp",
+   "stats": [
+    [
+     "Cost",
+     "$500"
+    ],
+    [
+     "Structure",
+     "1,000"
+    ],
+    [
+     "Armour",
+     "Structure"
+    ],
+    [
+     "Power",
+     "−6"
+    ],
+    [
+     "Build time",
+     "8 s"
+    ],
+    [
+     "Size",
+     "5 × 4"
+    ]
+   ],
+   "code": "SU-19",
+   "does": "Barracks. Trains the infantry: the Avtomatchik and Sergei the mechanic. Sells Rapid Repair (Sergei repairs faster).",
+   "needs": [
+    {
+     "id": "soviet_power",
+     "name": "Elektro Station"
+    }
+   ],
+   "builds": [
+    {
+     "id": "avtomatchik",
+     "name": "Avtomatchik"
+    },
+    {
+     "id": "sergei",
+     "name": "Mechanic Sergei"
+    }
+   ]
+  },
+  {
+   "id": "soviet_refinery",
+   "section": "soviet_buildings",
+   "faction": "soviet",
+   "kind": "building",
+   "name": "Ore Refinery No. 3",
+   "role": "Obogatitelnaya fabrika",
+   "lore": "A round thickener of grey slurry that never quite stops steaming. It sends out its first Rudovoz the day it opens; the second costs less than losing the first.",
+   "img": "img/units/soviet_refinery.webp",
+   "stats": [
+    [
+     "Cost",
+     "$2,000"
+    ],
+    [
+     "Structure",
+     "1,400"
+    ],
+    [
+     "Armour",
+     "Structure"
+    ],
+    [
+     "Power",
+     "−11"
+    ],
+    [
+     "Build time",
+     "14 s"
+    ],
+    [
+     "Size",
+     "4 × 4"
+    ]
+   ],
+   "code": "SU-20",
+   "does": "Isotope refinery: the trucks tip their ore into the bin, the belt carries it up into the tower, the slurry settles in the thickener. Comes with a free Rudovoz ore truck; trucks unload here.",
+   "needs": [
+    {
+     "id": "soviet_power",
+     "name": "Elektro Station"
+    }
+   ],
+   "builds": [
+    {
+     "id": "uranium_235",
+     "name": "Uranium-235"
+    }
+   ]
+  },
+  {
+   "id": "soviet_factory",
+   "section": "soviet_buildings",
+   "faction": "soviet",
+   "kind": "building",
+   "name": "Tank Factory No. 46",
+   "role": "Tankovy zavod",
+   "lore": "Every Soviet vehicle rolls out of this hall, and the plan pinned inside its door is always over-fulfilled. Lose it and the army stops growing.",
+   "img": "img/units/soviet_factory.webp",
+   "stats": [
+    [
+     "Cost",
+     "$2,000"
+    ],
+    [
+     "Structure",
+     "1,800"
+    ],
+    [
+     "Armour",
+     "Structure"
+    ],
+    [
+     "Power",
+     "−11"
+    ],
+    [
+     "Build time",
+     "16 s"
+    ],
+    [
+     "Size",
+     "5 × 5"
+    ]
+   ],
+   "code": "SU-21",
+   "does": "War factory. Builds the Taran, the Medved and the vehicles (Reich vehicles stand in for the Soviets' own until they are made). Its gate is wide enough for the Medved.",
+   "needs": [
+    {
+     "id": "soviet_refinery",
+     "name": "Ore Refinery No. 3"
+    },
+    {
+     "id": "soviet_barracks",
+     "name": "Barracks No. 7"
+    }
+   ],
+   "builds": [
+    {
+     "id": "iskra",
+     "name": "Iskra"
+    },
+    {
+     "id": "taran",
+     "name": "Taran"
+    },
+    {
+     "id": "medved",
+     "name": "Medved"
+    },
+    {
+     "id": "krot",
+     "name": "Krot Battle Mole"
+    },
+    {
+     "id": "bobr",
+     "name": "Bobr Transport"
+    },
+    {
+     "id": "soviet_ore_miner",
+     "name": "Rudovoz Ore Truck"
+    },
+    {
+     "id": "soviet_aa",
+     "name": "Zenit Flak Tank"
+    },
+    {
+     "id": "soviet_missile",
+     "name": "Grom"
+    },
+    {
+     "id": "soviet_stomper",
+     "name": "Ore STOMPER"
+    }
+   ]
+  },
+  {
+   "id": "soviet_radar",
+   "section": "soviet_buildings",
+   "faction": "soviet",
+   "kind": "building",
+   "name": "Redut Radar",
+   "role": "Radiolokator",
+   "lore": "It turns once a minute whether anyone is watching or not. It is also the tallest thing in the base, and every enemy spotter has its range written down.",
+   "img": "img/units/soviet_radar.webp",
+   "stats": [
+    [
+     "Cost",
+     "$1,000"
+    ],
+    [
+     "Structure",
+     "1,000"
+    ],
+    [
+     "Armour",
+     "Structure"
+    ],
+    [
+     "Power",
+     "−33"
+    ],
+    [
+     "Build time",
+     "10 s"
+    ],
+    [
+     "Size",
+     "4 × 4"
+    ]
+   ],
+   "code": "SU-22",
+   "does": "Radar station \"Redut\": a big white dish on a geared turntable over a round brick drum, turning one full circle a minute. Switches the minimap on while it stands. Fed a Uranium-235 container it sweeps the map for a minute: every enemy unit and building shows on the minimap.",
+   "needs": [
+    {
+     "id": "soviet_factory",
+     "name": "Tank Factory No. 46"
+    }
+   ],
+   "builds": []
+  },
+  {
+   "id": "soviet_airfield",
+   "section": "soviet_buildings",
+   "faction": "soviet",
+   "kind": "building",
+   "name": "Aerodrom",
+   "role": "Polevoy aerodrom",
+   "lore": "A control post, a strip of asphalt and an apron where each new aircraft is fuelled and sent up. The strip is short, so the pilots learn to land the first time. The fuel drums stand ten metres from the tower, and the enemy has noticed. In the hut behind it six VDV men sit in their harnesses; when the board says ready, a Molot takes them wherever the commander points, seen ground or not, and they jump without asking what is down there.",
+   "img": "img/units/soviet_airfield.webp",
+   "stats": [
+    [
+     "Cost",
+     "$2,500"
+    ],
+    [
+     "Structure",
+     "2,200"
+    ],
+    [
+     "Armour",
+     "Structure"
+    ],
+    [
+     "Power",
+     "−22"
+    ],
+    [
+     "Build time",
+     "20 s"
+    ],
+    [
+     "Size",
+     "12 × 14"
+    ]
+   ],
+   "code": "SU-23",
+   "does": "Aerodrom: a concrete control post with a leaning glass cab and a brick stair core, a short asphalt strip lit at night beside it and a concrete apron behind it, where each new aircraft stands before it takes off. While one stands, the VDV airdrop charges: six Avtomatchiks dropped from a Molot anywhere on the map.",
+   "needs": [
+    {
+     "id": "soviet_radar",
+     "name": "Redut Radar"
+    }
+   ],
+   "builds": [
+    {
+     "id": "burevestnik",
+     "name": "Burevestnik"
+    },
+    {
+     "id": "soviet_bomber",
+     "name": "Molot"
+    }
+   ]
+  },
+  {
+   "id": "soviet_naval_yard",
+   "section": "soviet_buildings",
+   "faction": "soviet",
+   "kind": "building",
+   "name": "Shipyard No. 4",
+   "role": "Morskaya verf",
+   "lore": "A steel deck on four legs that stand on the seabed, however deep it lies there. The crane on its red column never stops turning, the welders came from the Murmansk docks, and every hull goes down the side into open water. It cannot move and it cannot dive, so keep guns on the beach behind it.",
+   "img": "img/units/soviet_naval_yard.webp",
+   "stats": [
+    [
+     "Cost",
+     "$1,500"
+    ],
+    [
+     "Structure",
+     "2,000"
+    ],
+    [
+     "Armour",
+     "Structure"
+    ],
+    [
+     "Power",
+     "−9"
+    ],
+    [
+     "Build time",
+     "16 s"
+    ],
+    [
+     "Size",
+     "5 × 5"
+    ]
+   ],
+   "code": "SU-24",
+   "does": "Shipyard No. 4: a steel platform on four legs that stand on the seabed, a slewing crane on a red column, four riveted equipment cabinets and a pressure tank on its raised floor; built from the shore on open water. Launches the S-13 submarine, the Landungsfähre (a Reich ship standing in until the Soviets' own is made) and, once researched here, the Arkhangelsk battleship.",
+   "needs": [
+    {
+     "id": "soviet_factory",
+     "name": "Tank Factory No. 46"
+    }
+   ],
+   "builds": [
+    {
+     "id": "s13",
+     "name": "S-13"
+    },
+    {
+     "id": "arkhangelsk",
+     "name": "Arkhangelsk"
+    }
+   ]
+  },
+  {
+   "id": "soviet_lab",
+   "section": "soviet_buildings",
+   "faction": "soviet",
+   "kind": "building",
+   "name": "Groza Research Lab",
+   "role": "Issledovatelsky institut",
+   "lore": "Staffed by scientists who were offered this or Siberia. The heaviest Soviet weapons wait for their signature; the brick stops nothing bigger than a rifle round.",
+   "img": "img/units/soviet_lab.webp",
+   "stats": [
+    [
+     "Cost",
+     "$2,500"
+    ],
+    [
+     "Structure",
+     "1,500"
+    ],
+    [
+     "Armour",
+     "Structure"
+    ],
+    [
+     "Power",
+     "−22"
+    ],
+    [
+     "Build time",
+     "20 s"
+    ],
+    [
+     "Size",
+     "4 × 4"
+    ]
+   ],
+   "code": "SU-25",
+   "does": "Research institute \"Groza\" in a sooty brick block: a dish and an aerial mast on the roof, a transformer feeding the radio hut, a water tower at the side. Unlocks the heaviest weapons. Fed a Uranium-235 container it charges night vision for a minute; switched on (V), for 20 s every enemy agent and Commando is exposed and moving enemies show white under the fog of war.",
+   "needs": [
+    {
+     "id": "soviet_factory",
+     "name": "Tank Factory No. 46"
+    }
+   ],
+   "builds": []
+  },
+  {
+   "id": "soviet_silo",
+   "section": "soviet_buildings",
+   "faction": "soviet",
+   "kind": "building",
+   "name": "Missile Silo No. 1",
+   "role": "Raketnaya shakhta",
+   "lore": "Every enemy sees the dome open in the last twenty seconds. After that, a base somewhere is gone.",
+   "img": "img/units/soviet_silo.webp",
+   "stats": [
+    [
+     "Cost",
+     "$5,000"
+    ],
+    [
+     "Structure",
+     "2,500"
+    ],
+    [
+     "Armour",
+     "Structure"
+    ],
+    [
+     "Power",
+     "−33"
+    ],
+    [
+     "Build time",
+     "40 s"
+    ],
+    [
+     "Size",
+     "6 × 6"
+    ]
+   ],
+   "code": "SU-26",
+   "does": "Missile Silo No. 1: a nuclear missile waits deep in its shaft under a ribbed steel dome. Its ten-minute countdown runs only on Uranium-235, one minute per canister fed; in the last twenty seconds the dome swings open, and then it can strike anywhere on the map. Its burst sends out an electric pulse far past the blast: enemy vehicles, ships and buildings within 60 m stop dead for 20 seconds, guns silent and factories still.",
+   "needs": [
+    {
+     "id": "soviet_lab",
+     "name": "Groza Research Lab"
+    }
+   ],
+   "builds": []
+  },
+  {
+   "id": "tsar_volt",
+   "section": "soviet_buildings",
+   "faction": "soviet",
+   "kind": "building",
+   "name": "Tsar-Volt Tower",
+   "role": "Razryadnaya bashnya",
+   "lore": "Without current it is a very expensive lamp post. The long charge between bolts is its weakness: that is when a rush of cheap vehicles gets in under it.",
+   "img": "img/units/tsar_volt.webp",
+   "stats": [
+    [
+     "Cost",
+     "$3,000"
+    ],
+    [
+     "Structure",
+     "1,800"
+    ],
+    [
+     "Armour",
+     "Structure"
+    ],
+    [
+     "Power",
+     "−30"
+    ],
+    [
+     "Range",
+     "60 m"
+    ],
+    [
+     "Damage",
+     "1100"
+    ]
+   ],
+   "code": "SU-27",
+   "does": "Arc tower. Its coil charges for ten seconds, then throws a lightning bolt 60 m that kills all but the heaviest armour in one hit. Dead without power. Sells Chain Discharge once a Research Lab stands.",
+   "needs": [
+    {
+     "id": "soviet_factory",
+     "name": "Tank Factory No. 46"
+    }
+   ],
+   "builds": []
+  },
+  {
+   "id": "soviet_zpu",
+   "section": "soviet_buildings",
+   "faction": "soviet",
+   "kind": "building",
+   "name": "ZPU-2 AA Gun",
+   "role": "Zenitnaya ustanovka",
+   "lore": "Two heavy machine guns on a four-legged carriage, and a seat between the handwheels for one Avtomatchik. He comes with the gun and does not leave it: nobody has to be sent for him, and nobody gets to borrow him. It fills the sky with tracer, though each round hits lighter than a flak shell.",
+   "img": "img/units/soviet_zpu.webp",
+   "stats": [
+    [
+     "Cost",
+     "$1,100"
+    ],
+    [
+     "Structure",
+     "1,000"
+    ],
+    [
+     "Armour",
+     "Structure"
+    ],
+    [
+     "Power",
+     "−5"
+    ],
+    [
+     "Range",
+     "60 m"
+    ],
+    [
+     "Damage",
+     "6"
+    ]
+   ],
+   "code": "SU-28",
+   "does": "Twin 14.5 mm anti-air guns on a turning mount, built with its gunner at the handwheels. Its bullets reach 60 m up and fill the sky with tracer, but hit lighter than flak shells. Cannot fire at the ground.",
+   "needs": [
+    {
+     "id": "soviet_radar",
+     "name": "Redut Radar"
+    }
+   ],
+   "builds": []
+  },
+  {
+   "id": "soviet_wall",
+   "section": "soviet_buildings",
+   "faction": "soviet",
+   "kind": "building",
+   "name": "Zaslon Wall",
+   "role": "Zagrazhdenie",
+   "lore": "Poured slabs, rusty steel and a coil of barbed wire, laid a segment at a time. Rifles cannot touch it and tanks cannot pass it. Shells and charges bring it down in the end, so a Zaslon buys minutes, not the war.",
+   "img": "img/units/soviet_wall.webp",
+   "stats": [
+    [
+     "Cost",
+     "$40"
+    ],
+    [
+     "Structure",
+     "600"
+    ],
+    [
+     "Armour",
+     "Concrete"
+    ],
+    [
+     "Power",
+     "—"
+    ],
+    [
+     "Build time",
+     "1.5 s"
+    ],
+    [
+     "Size",
+     "1 × 1"
+    ]
+   ],
+   "code": "SU-29",
+   "does": "Precast concrete wall with barbed wire, dragged out in a line. Price per segment. Blocks all ground units and stops bullets, cannon rounds and beams until it falls; rockets and shells fly over it, and so does a Guard Tower's fire from behind it. Shrugs off guns, falls to cannon and explosives.",
+   "needs": [],
+   "builds": []
+  },
+  {
+   "id": "hound",
+   "section": "field",
+   "faction": "shared",
+   "kind": "unit",
+   "name": "Hound",
+   "role": "War dog",
+   "lore": "Eight and a half metres a second of teeth. The Hound kills a soldier with one bite and cannot touch a vehicle or a building. Its real work is the nose: an enemy agent in a borrowed uniform is invisible to every radar you own and perfectly obvious to a dog.",
+   "img": "img/units/hound.webp",
+   "stats": [
+    [
+     "Cost",
+     "$200"
+    ],
+    [
+     "Hull",
+     "1"
+    ],
+    [
+     "Armour",
+     "Infantry"
+    ],
+    [
+     "Speed",
+     "8.5 m/s"
+    ],
+    [
+     "Range",
+     "1.2 m"
+    ],
+    [
+     "Damage",
+     "1000"
+    ]
+   ],
+   "code": "FD-01",
+   "does": "War dog from the K9 Estate. Very fast; runs at enemy infantry within 15 m and kills a soldier with one bite, but can't hurt vehicles or buildings. Sniffs out enemy agents under cover. Nothing fires at it by itself: the enemy must order a unit onto it, but one hit from anything kills it. Lies down and sleeps when left alone."
+  },
+  {
+   "id": "vairogs_car",
+   "section": "field",
+   "faction": "shared",
+   "kind": "unit",
+   "name": "Vairogs V8",
+   "role": "Requisitioned saloon",
+   "lore": "A 1938 Latvian saloon that somebody's Commando decided was now military property. No guns, excellent eyes, and faster than anything else on the field. Park it, step out, and it is a civilian car again, which is exactly the point.",
+   "img": "img/units/vairogs_car.webp",
+   "stats": [
+    [
+     "Cost",
+     "—"
+    ],
+    [
+     "Hull",
+     "300"
+    ],
+    [
+     "Armour",
+     "Light"
+    ],
+    [
+     "Speed",
+     "13 m/s"
+    ],
+    [
+     "Range",
+     "—"
+    ],
+    [
+     "Damage",
+     "—"
+    ]
+   ],
+   "code": "FD-02",
+   "does": "A 1938 Latvian saloon taken from the map by a Commando: fast, unarmed, sees far. Get out (G) parks it again."
+  },
+  {
+   "id": "guard_tower",
+   "section": "field",
+   "faction": "shared",
+   "kind": "building",
+   "name": "Guard Tower",
+   "role": "Searchlight tower",
+   "lore": "A steel lookout with a light machine gun and a searchlight that sweeps the dark from dusk to dawn. It cannot hurt a tank, but one burst ends a Goliath, a hound or a Commando. Every army builds them, and every army shoots out the light first.",
+   "img": "img/units/guard_tower.webp",
+   "stats": [
+    [
+     "Cost",
+     "$500"
+    ],
+    [
+     "Structure",
+     "600"
+    ],
+    [
+     "Armour",
+     "Structure"
+    ],
+    [
+     "Power",
+     "−2"
+    ],
+    [
+     "Range",
+     "35 m"
+    ],
+    [
+     "Damage",
+     "3"
+    ]
+   ],
+   "code": "FD-03",
+   "does": "Steel lookout tower that sees 50 m round it by day, with a light machine gun that reaches 35 m: weak against vehicles, deadly to infantry; one round kills a Goliath, a hound or a Commando. From dusk to dawn it sees only round its foot and where its searchlight sweeps, a wide arc in front of it out to 70 m. Turn it before or after placing (mouse wheel, F). A Reich Field Officer can climb up into it and use his binoculars from the top.",
+   "needs": [],
+   "builds": []
+  }
+ ],
+ "guides": [
+  {
+   "id": "oil",
+   "section": "how",
+   "title": "OIL",
+   "role": "A second resource",
+   "blocks": [
+    {
+     "flow": [
+      {
+       "img": "img/units/oil_rig.webp",
+       "caption": "OIL RIG"
+      },
+      {
+       "arrow": "1 barrel\n120 s"
+      },
+      {
+       "img": "img/units/loading_dock.webp",
+       "caption": "LOADING DOCK",
+       "badge": "oil"
+      },
+      {
+       "arrow": "one to\na dock"
+      },
+      {
+       "img": "img/units/maintenance_bay.webp",
+       "caption": "BAY · HQ · FACTORY"
+      },
+      {
+       "arrow": "buys"
+      },
+      {
+       "img": "img/upgrades/vehicle_speed.webp",
+       "caption": "UPGRADES"
+      }
+     ]
+    },
+    {
+     "cells": [
+      [
+       "Rig cost",
+       "$1,500"
+      ],
+      [
+       "One barrel",
+       "120 s"
+      ],
+      [
+       "Rigs",
+       "One a side"
+      ],
+      [
+       "Out to sea",
+       "25 m"
+      ],
+      [
+       "Build time",
+       "20 s"
+      ],
+      [
+       "Power",
+       "−10"
+      ]
+     ]
+    },
+    {
+     "label": "WHERE IT STANDS",
+     "text": "At sea on open water, no more than 25 m out from a shore your builder can drive to: he builds it from the beach. On land only over one of the map's oil spots, the patches of brown mud; while you place the rig they show as copper rings. One rig a side at a time."
+    },
+    {
+     "label": "PUMPING",
+     "text": "Each barrel goes onto your free Loading Dock nearest the rig. Low power halves the pace. With every dock full the rig stops with a barrel ready and waits for a dock to come free."
+    }
+   ],
+   "code": "HW-01"
+  },
+  {
+   "id": "oil_docks",
+   "section": "how",
+   "title": "OIL ON THE DOCKS",
+   "role": "One container to a dock",
+   "blocks": [
+    {
+     "diagram": "docks",
+     "data": {
+      "docks": 6,
+      "oil": 3,
+      "uranium": 1,
+      "text": "DOCKS 4/6"
+     },
+     "text": "Your docks as the base panel shows them: copper with an oil barrel, silver with a Uranium-235 canister."
+    },
+    {
+     "text": "Oil and Uranium-235 share the docks. Docks full of oil leave nowhere for a refined canister, so the rig's panel has PAUSE PUMPING: the pump stops where it is and the docks stay free until you start it again."
+    },
+    {
+     "label": "CHAIN BLASTS"
+    },
+    {
+     "diagram": "chain",
+     "data": {
+      "rings": [
+       {
+        "radius": 12,
+        "damage": 450,
+        "text": "1st · 12 m · 450"
+       },
+       {
+        "radius": 16,
+        "damage": 600,
+        "text": "2nd · 16 m · 600"
+       },
+       {
+        "radius": 20,
+        "damage": 750,
+        "text": "3rd · 20 m · 750"
+       }
+      ],
+      "link": "10 m · 0.3 s"
+     }
+    },
+    {
+     "text": "A dock destroyed with a barrel on it blows up, and every loaded oil dock within 10 m of the blast goes up 0.3 s later, any side's, each one bigger than the last. Canisters never explode. Keep your oil docks apart, and away from what you cannot lose."
+    },
+    {
+     "note": "Oil buys upgrades and battleship plans, never units: see [[guide:upgrade_oil|Paid in Oil]]."
+    }
+   ],
+   "code": "HW-02"
+  },
+  {
+   "id": "upgrades",
+   "section": "how",
+   "title": "UPGRADES",
+   "role": "Bought once, kept all battle",
+   "blocks": [
+    {
+     "diagram": "slot",
+     "data": {
+      "upgrade": "vehicle_speed",
+      "img": "img/upgrades/vehicle_speed.webp",
+      "name": "Speed II",
+      "price": 4,
+      "paidIn": "oil",
+      "line": "45 s · +20% speed",
+      "levels": 3,
+      "bought": 1,
+      "chip": "SPEED I"
+     },
+     "text": "The slot in the building's panel, its price in the top corner, and the chip every vehicle of yours wears once the level is in."
+    },
+    {
+     "steps": [
+      "Select the building that sells it: its panel lists them under UPGRADES. Every upgrade's picture carries the same chevron.",
+      "The price, oil barrels or Uranium-235 canisters, is taken off your Loading Docks at once, so a level needs as many docks as it costs.",
+      "The level then runs for its time at that building. A building runs one level at a time; a second building can run another meanwhile.",
+      "Bought levels last to the end of the battle, even if the building falls. Most upgrades open only while a Research Lab stands; lose the last lab and a level still running is lost with its price."
+     ]
+    },
+    {
+     "note": "Upgrades paid in oil: see [[guide:upgrade_oil|Paid in Oil]]. Paid in Uranium-235: see [[guide:upgrade_uranium|Paid in Uranium-235]]."
+    }
+   ],
+   "code": "HW-03"
+  },
+  {
+   "id": "upgrade_oil",
+   "section": "how",
+   "title": "PAID IN OIL",
+   "role": "What a barrel buys",
+   "blocks": [
+    {
+     "upgrades": "oil"
+    },
+    {
+     "note": "The coloured squares show whose building sells it: red the Atomic Reich, blue the Coalition, violet the Soviet Union."
+    }
+   ],
+   "code": "HW-04"
+  },
+  {
+   "id": "uranium",
+   "section": "how",
+   "title": "URANIUM-235",
+   "role": "Refined isotope",
+   "blocks": [
+    {
+     "flow": [
+      {
+       "img": "img/units/erz_kombinat.webp",
+       "caption": "REFINERY"
+      },
+      {
+       "arrow": "$2,000\n45 s"
+      },
+      {
+       "img": "img/units/loading_dock.webp",
+       "caption": "LOADING DOCK",
+       "badge": "uranium"
+      },
+      {
+       "arrow": "feeds"
+      },
+      {
+       "branch": [
+        {
+         "img": "img/units/v4_silo.webp",
+         "caption": "Silo countdown"
+        },
+        {
+         "img": "img/units/atom_labor.webp",
+         "caption": "Lab and radar powers"
+        },
+        {
+         "img": "img/upgrades/ore_bonus.webp",
+         "caption": "Upgrades"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cells": [
+      [
+       "Canister",
+       "$2,000"
+      ],
+      [
+       "Refining",
+       "45 s"
+      ],
+      [
+       "Each canister",
+       "60 s countdown"
+      ],
+      [
+       "Missile",
+       "10 canisters"
+      ],
+      [
+       "Blast",
+       "26 m"
+      ],
+      [
+       "Damage",
+       "3,500"
+      ]
+     ]
+    },
+    {
+     "label": "REFINING",
+     "text": "Select the Isotope Refinery and queue canisters in its PRODUCTION row. Each needs a free Loading Dock waiting for it; the finished canister is set on the free dock nearest the refinery. A canister lying out on the map is yours if one of your units drives onto it."
+    },
+    {
+     "label": "SPENT, NOT KEPT",
+     "text": "Every use takes the canister for good, and a dock that falls loses what stands on it. Canisters never explode."
+    }
+   ],
+   "code": "HW-05"
+  },
+  {
+   "id": "silo",
+   "section": "how",
+   "title": "FEEDING THE SILO",
+   "role": "One missile a side",
+   "blocks": [
+    {
+     "diagram": "silo",
+     "data": {
+      "seconds": 600,
+      "canisters": 10,
+      "fed": 3.5,
+      "text": "600 s · 10 canisters"
+     },
+     "text": "The countdown runs only on fed time. When it runs out the clock stops and waits for the next canister."
+    },
+    {
+     "text": "Each canister buys 60 s of the countdown, so the 600 s missile takes 10 of them. Feed one on the silo's panel with USE URANIUM-235, or click the silo's square over your minimap. However many silos you build, they share one charge: a second silo is a spare."
+    },
+    {
+     "label": "THE ENEMY KNOWS",
+     "text": "Every side sees every silo's clock in the corner of the field from the moment the silo stands, and is told the moment yours starts to run. Expect visitors."
+    },
+    {
+     "label": "LAUNCH",
+     "text": "Charged, LAUNCH or the launch key turns the cursor into a reticle with the blast drawn on the ground; click explored ground to fire. Everything within 26 m is hit, your own things too, and the ground stays poisoned for the rest of the battle."
+    },
+    {
+     "note": "What else a canister buys: see [[guide:powers|The Powers]]."
+    }
+   ],
+   "code": "HW-06"
+  },
+  {
+   "id": "powers",
+   "section": "how",
+   "title": "THE POWERS",
+   "role": "What a canister switches on",
+   "blocks": [
+    {
+     "text": "Fed Uranium-235 on its panel, each of these buildings charges a power of its own. Each power also has its square over your minimap, so it can be used from anywhere on the field."
+    },
+    {
+     "diagram": "powers",
+     "data": {
+      "list": "powers"
+     }
+    }
+   ],
+   "code": "HW-07"
+  },
+  {
+   "id": "upgrade_uranium",
+   "section": "how",
+   "title": "PAID IN URANIUM-235",
+   "role": "What a canister buys for good",
+   "blocks": [
+    {
+     "upgrades": "uranium"
+    },
+    {
+     "note": "How buying works: see [[guide:upgrades|Upgrades]]."
+    }
+   ],
+   "code": "HW-08"
+  }
+ ],
+ "commanders": [
+  {
+   "id": "brenneisen",
+   "faction": "reich",
+   "rank": "Oberst",
+   "name": "Jakob Brenneisen",
+   "title": "The Blacksmith",
+   "rival": "thorne",
+   "rivalName": "Douglas Thorne",
+   "losing": "Leads the last charge himself",
+   "story": "A blacksmith's son from the Ruhr who worked the steel mills before the war. He went to war in 1939 as a tank driver; every officer above him has died since, so now he is a colonel and leads the heavy Panzer brigade from the turret of his own tank, Amboss, the Anvil. He fought in Russia all the way back to the Oder and was on the German bank in December 1944 when the bomb went off on the other. He wants nothing to do with it: he fights with iron. His crews would follow him into a furnace. When the line breaks he does not pull back: he climbs into Amboss and leads the last charge himself.",
+   "voiced": true,
+   "radio": {
+    "src": "audio/commanders/brenneisen.ogg",
+    "line": "My tank is called Amboss. The Anvil. Many have broken on it.",
+    "seconds": 5.7
+   }
+  },
+  {
+   "id": "kronberg",
+   "faction": "reich",
+   "rank": "General",
+   "name": "Walther Kronberg",
+   "title": "The Iron Aristocrat",
+   "rival": "reid",
+   "rivalName": "Alastair Reid",
+   "losing": "Rages, never begs",
+   "story": "An old staff officer of the aristocratic school, about sixty, cold, polite and utterly ruthless. While he is winning he never raises his voice, and he speaks of destroying you as if correcting a pupil. He first faced Reid across the wire in 1917, and neither has forgotten. When the battle turns the ice cracks: first strain, then open fury. He never begs, and he would rather burn everything than yield.",
+   "voiced": false,
+   "radio": null
+  },
+  {
+   "id": "strahl",
+   "faction": "reich",
+   "rank": "Generalmajor Dr.",
+   "name": "Valeska Strahl",
+   "title": "The Physicist",
+   "rival": "volkova",
+   "rivalName": "Nadia Volkova",
+   "losing": "Dictates the record",
+   "story": "Before the war, a physicist at a Berlin institute. She led the team that built the Reich's atom bomb, and in December 1944 she watched it go off in the Red Army's camp on the Oder from a bunker on the German bank. She still calls it the test. When the old generals could not understand the new weapons, High Command gave her a uniform and the Atomic Division. She fights the way she writes a laboratory report: exact, unhurried, faintly curious. To her you are not an enemy but an experiment. When it fails she starts dictating the record, calm notes for whoever comes after her.",
+   "voiced": false,
+   "radio": null
+  },
+  {
+   "id": "kassner",
+   "faction": "reich",
+   "rank": "Generalmajor",
+   "name": "Henning Kassner",
+   "title": "The Quartermaster",
+   "rival": "morvan",
+   "rivalName": "Lucien Morvan",
+   "losing": "Opens negotiations",
+   "story": "A shipping merchant's son from Hamburg, made a quartermaster in 1939 because he could move anything anywhere. He ran the supply trains to every front, then the uranium trains to the bomb laboratories, and from 1943 French partisans blew them up; he still knows exactly how many. Now he commands at the front, which to him is only the last station of the railway. A battle is a balance sheet, and waste offends him. When it turns he opens negotiations: terms, a price, a deal, while quietly loading up whatever he can save.",
+   "voiced": false,
+   "radio": null
+  },
+  {
+   "id": "lindner",
+   "faction": "reich",
+   "rank": "Konteradmiral",
+   "name": "Anton Lindner",
+   "title": "The Listener",
+   "rival": "marlowe",
+   "rivalName": "Felix Marlowe",
+   "losing": "Dives and runs silent",
+   "story": "A boatbuilder's son from Lindau on Lake Constance, the only sea he knew as a boy. He commanded a U-boat from the first day of the war to the last and learned to fight by ear: his crews swore he could tell a destroyer from a freighter by its propellers and hear a convoy change course. In 1942 he put his last four torpedoes into a battleship off Scotland. It was one of Marlowe's, timber and canvas, and the real destroyer that found him afterwards killed seven of his men. On land he fights as he did at sea: he waits unseen, lets you make the noise and strikes once. When the battle turns he dives: silent running, and a calm half-whisper from somewhere deep.",
+   "voiced": false,
+   "radio": null
+  },
+  {
+   "id": "kladow",
+   "faction": "reich",
+   "rank": "Generalleutnant",
+   "name": "Viktor von Kladow",
+   "title": "The Champion",
+   "rival": "hollis",
+   "rivalName": "Wade Hollis",
+   "losing": "Makes excuses, never concedes",
+   "story": "The youngest son of an old Berlin family, raised on English governesses, riding lessons and the certainty that he would win. He was the army's fencing champion for ten years and won every battle he fought in France and in the East, and he will tell you so. Only one man ever beat him, twice: in 1944 Hollis strafed his staff car on a French road and his driver burned in it; a week later Hollis was shot down nearby, and von Kladow hunted him for three weeks without finding him. He insists neither time counts. Sarcastic, bored and very good. When the battle turns he cannot accept it: he blames his staff, the maps, the weather and Berlin, calls it cheating and demands a rematch.",
+   "voiced": true,
+   "radio": {
+    "src": "audio/commanders/kladow.ogg",
+    "line": "General von Kladow, Commander. I have never lost. Please don't take it personally.",
+    "seconds": 6.5
+   }
+  },
+  {
+   "id": "granitz",
+   "faction": "reich",
+   "rank": "Generaloberst",
+   "name": "Bruno Granitz",
+   "title": "The Quarryman",
+   "rival": "reid",
+   "rivalName": "Alastair Reid",
+   "losing": "Calls the roll, orders into the silence",
+   "story": "A quarryman's son from Lusatia who broke granite from the age of twelve and joined the army at seventeen, because it was the first place that fed him every day. He has never left it. In March 1918 his storm troop took the front trench of Reid's Highland battalion, and young Reid called his own guns down on it: gas shells. Granitz crawled back with eleven of his forty men, and his voice has sounded like a shovel in gravel ever since. Forty years in uniform, two uniforms and no other suit, and never once an order to retreat. He loves the bomb as the biggest barrage ever fired, but ground, he says, is taken by soldiers. He speaks in orders, despises an enemy who hides and fears only the day the war ends. When the battle turns he calls the roll: he orders units forward that no longer answer and forbids a retreat no one is left to make.",
+   "voiced": false,
+   "radio": null
+  },
+  {
+   "id": "volkova",
+   "faction": "coalition",
+   "rank": "Colonel",
+   "name": "Nadia Volkova",
+   "title": "The Huntress",
+   "rival": "strahl",
+   "rivalName": "Valeska Strahl",
+   "losing": "Pulls back, swears revenge",
+   "story": "She began the war as a sniper on the Volga and was commanding a tank brigade on the Oder in December 1944, the morning a truck in Soviet markings drove into the camp on the river carrying the Reich's bomb. She saw the light. The Red Army fell back east and her country chose to wait, but she would not: she went west, and the Coalition, who knew she was the best commander the Red Army had left, gave her a uniform and a brigade. She speaks like someone watching through a scope, and she never explains herself. Beaten, she pulls back to fight another day and quietly swears revenge.",
+   "voiced": true,
+   "radio": {
+    "src": "audio/commanders/volkova.ogg",
+    "line": "Volkova here. Do not expect mercy. I left mine on the Volga.",
+    "seconds": 5.9
+   }
+  },
+  {
+   "id": "thorne",
+   "faction": "coalition",
+   "rank": "Major General",
+   "name": "Douglas Thorne",
+   "title": "The Hard Charger",
+   "rival": "brenneisen",
+   "rivalName": "Jakob Brenneisen",
+   "losing": "Asks terms to save his men",
+   "story": "An American armoured commander who has fought since North Africa, his voice worn by cigars and by shouting over engines. Short sentences, no patience, no jokes: he barks orders and despises weakness. He met Brenneisen in the desert. When the battle turns he grows heavy and tired, and in the end he asks for terms to save his men, the plea of a man who has written too many letters home.",
+   "voiced": true,
+   "radio": {
+    "src": "audio/commanders/thorne.ogg",
+    "line": "Commander, I've been killing tanks since North Africa. Yours won't be any different.",
+    "seconds": 4.7
+   }
+  },
+  {
+   "id": "reid",
+   "faction": "coalition",
+   "rank": "General",
+   "name": "Alastair Reid",
+   "title": "The Old Soldier",
+   "rival": "kronberg",
+   "rivalName": "Walther Kronberg",
+   "losing": "Makes a last stand",
+   "story": "A Scottish Highland officer who has fought in both world wars, the first time across the wire from Kronberg. He uses few words, never boasts and is as patient as stone; he states facts, and the facts are grim. He respects a good enemy. When the battle turns he grows calm and makes a last stand, holding to the last man and calling the guns down on his own position.",
+   "voiced": true,
+   "radio": {
+    "src": "audio/commanders/reid.ogg",
+    "line": "I've buried better soldiers than you, son. Two wars' worth of them.",
+    "seconds": 4.1
+   }
+  },
+  {
+   "id": "morvan",
+   "faction": "coalition",
+   "rank": "Colonel",
+   "name": "Lucien Morvan",
+   "title": "The Partisan",
+   "rival": "strahl",
+   "rivalName": "Valeska Strahl",
+   "losing": "Wires the ground he gives up",
+   "story": "A railway engineer from Lyon who knows every line, bridge and tunnel in France. For six years he fought the occupation from the forests with dynamite and bicycles, under the code name Minuit, and for three of them he hunted the Reich's uranium trains. He missed the one that mattered. Now he leads a Free French armoured brigade, ironic, elegant and unhurried. Losing, he gives the ground up and wires everything he leaves behind.",
+   "voiced": true,
+   "radio": {
+    "src": "audio/commanders/morvan.ogg",
+    "line": "In the forests they called me Minuit. Midnight. You will soon learn why.",
+    "seconds": 5.3
+   }
+  },
+  {
+   "id": "marlowe",
+   "faction": "coalition",
+   "rank": "Brigadier",
+   "name": "Felix Marlowe",
+   "title": "The Conjuror",
+   "rival": "brenneisen",
+   "rivalName": "Jakob Brenneisen",
+   "losing": "Bluffs",
+   "story": "Before the war he designed scenery for London's theatres; in 1940 the Army made him its master of deception: rubber tanks, painted harbours, dummy airfields, false towns lit at night to draw the bombers. In the desert a whole division of his rubber tanks took the Reich's attack while the real one went round behind it, though Brenneisen still shot up forty of them. He is charming and perfectly polite, and you never know what in front of you is real. Losing, he bluffs: armies, minefields and traps that may or may not exist.",
+   "voiced": true,
+   "radio": {
+    "src": "audio/commanders/marlowe.ogg",
+    "line": "Half of what you see over here is canvas, Commander. Do guess which half.",
+    "seconds": 5.6
+   }
+  },
+  {
+   "id": "hollis",
+   "faction": "coalition",
+   "rank": "Brigadier General",
+   "name": "Wade Hollis",
+   "title": "The Airman",
+   "rival": "kassner",
+   "rivalName": "Henning Kassner",
+   "losing": "Nurses the plane home",
+   "story": "A deacon's son from West Texas who learned to fly dusting his neighbours' fields and became the Coalition's youngest general. Over Europe he flew a fighter-bomber on the deck, hunting supply trains: thirty-one locomotives are painted under his cockpit, every one pulling Kassner's freight. His squadron called him Deacon, because he never swore and never missed. Shot down over France in 1944, he was hidden by partisans for three weeks. Now he fights a land battle like an air war: fast, low and from where you are not looking. When the battle turns he talks like a pilot nursing a shot-up plane home, and he will not bail out while his men are still fighting.",
+   "voiced": true,
+   "radio": {
+    "src": "audio/commanders/hollis.ogg",
+    "line": "Thirty-one locomotives painted on my plane, Commander. There's room for your tanks.",
+    "seconds": 4.7
+   }
+  },
+  {
+   "id": "donnelly",
+   "faction": "coalition",
+   "rank": "Major General",
+   "name": "Rex Donnelly",
+   "title": "The Quarterback",
+   "rival": "kladow",
+   "rivalName": "Viktor von Kladow",
+   "losing": "Sells the comeback",
+   "story": "A car dealer's son from Detroit: a college quarterback, then the best car salesman in Michigan, who joined the tanks in 1941 because a tank is just a car that argues back. In 1944 his armored division ran across France faster than anybody's, twice outrunning its own fuel trucks, and the newsreels loved his grin. When the bomb came and the Coalition rebuilt around speed, he was home: build fast, build cheap, build a lot. He announces his victory before the first shot and has never once planned for losing. Von Kladow says he has never lost; neither has Donnelly, and he means to settle it. When the battle turns he sells the comeback, and the grin stays on long after it should.",
+   "voiced": true,
+   "radio": {
+    "src": "audio/commanders/donnelly.ogg",
+    "line": "My staff asked me for a Plan B. I said: what for?",
+    "seconds": 4.1
+   }
+  },
+  {
+   "id": "ashcombe",
+   "faction": "coalition",
+   "rank": "Lt. General",
+   "name": "Sir Edmund Ashcombe",
+   "title": "The Poet",
+   "rival": "kassner",
+   "rivalName": "Henning Kassner",
+   "losing": "Seals the gates",
+   "story": "On the Somme at twenty he wrote The Lantern Hours, the trench poems every British schoolchild learns; then he taught, translated Russian poets and raised a family. Back in uniform in 1939, he was sent east late in 1944 to bring home the prisoners the Red Army had freed, and found his son Tom in the camp on the Oder. He had one spare seat on his plane and gave it to a wounded stranger. At seven minutes past five the next morning he saw the light come up in the west. The bomb came in a truck with perfect papers, and he traced them to Kassner's office. Since then he trusts no paper and no face, signs every order himself and arrests his own staff. Every night he writes a poem to Tom and burns it before five. When the battle turns he seals the gates, checks every man's papers and hunts whoever let you in, until the father comes through.",
+   "voiced": true,
+   "radio": {
+    "src": "audio/commanders/ashcombe.ogg",
+    "line": "I wrote poems once, about men like yours. Now I write the orders.",
+    "seconds": 6.0
+   }
+  },
+  {
+   "id": "harrowmere",
+   "faction": "coalition",
+   "rank": "Field Marshal",
+   "name": "the Duke of Harrowmere",
+   "title": "The Duke",
+   "rival": "kladow",
+   "rivalName": "Viktor von Kladow",
+   "losing": "Issues decrees",
+   "story": "Augustus, ninth Duke of Harrowmere: a house in Wiltshire with three hundred rooms, a deer park and a family that has told other people what to do since 1415. In 1917 he ran his corps from a chateau twelve miles behind the line, in the desert from a Rolls-Royce with a cold box in the back, and he won every time, because he is a genius with a map and never counts the cost. After the light on the Oder the Coalition stopped short of the Rhine; he wrote to the Prime Minister that it was the most expensive sulk in history, and was never forgiven for being right. High Command keeps him in his country house until a front is past saving, then sends for the Duke. He is merry, warm, almost tender, and every word is a knife: he watches each of your mistakes and points it out like a nanny. In 1937 he seated young von Kladow at the children's table, and he has never let him forget it. When the battle turns he issues decrees to a world that no longer obeys him.",
+   "voiced": true,
+   "radio": {
+    "src": "audio/commanders/harrowmere.ogg",
+    "line": "I never lose, my dear. It isn't talent. It's breeding.",
+    "seconds": 6.2
+   }
+  },
+  {
+   "id": "voronin",
+   "faction": "soviet",
+   "rank": "General-Mayor",
+   "name": "Arkady Voronin",
+   "title": "The Mathematician",
+   "rival": "volkova",
+   "rivalName": "Nadia Volkova",
+   "losing": "Recalculates the odds aloud",
+   "story": "He taught probability at the university in Leningrad and read his students' worst answers aloud to the class. In the siege the city gave him numbers to work out: firing tables by day, the bread ration by night. The answer that first winter was one hundred and twenty-five grams. His mother and his sister died on it, and he did not change it, because it was correct. After the bomb on the Oder the Kremlin asked him whether the Reich had a second one. Six chances in ten, he said, and the Soviet Union waited a year. Volkova called his numbers cowardice to his face and went west. Now the odds have changed and he has come out with them. He gives you marks, percentages and very little time. When the battle turns he reads his own odds aloud as they fall, checking his working for the error that must be there.",
+   "voiced": true,
+   "radio": {
+    "src": "audio/commanders/voronin.ogg",
+    "line": "Your chance of winning, Komandir? Four percent. I am, of course, being generous.",
+    "seconds": 5.7
+   }
+  }
+ ],
+ "upgrades": [
+  {
+   "id": "ore_bonus",
+   "name": "Ore Bonus",
+   "description": "Every load your Ore Miners bring in pays more, until the end of the battle (even if the refinery is lost).",
+   "paidIn": "uranium",
+   "img": "img/upgrades/ore_bonus.webp",
+   "sellers": [
+    "reich",
+    "coalition",
+    "soviet"
+   ],
+   "levels": [
+    {
+     "price": 1,
+     "time": "10 s",
+     "effect": "+10% per load"
+    },
+    {
+     "price": 2,
+     "time": "15 s",
+     "effect": "+20% per load"
+    },
+    {
+     "price": 3,
+     "time": "20 s",
+     "effect": "+30% per load"
+    }
+   ],
+   "soldAt": [
+    {
+     "name": "Isotope Refinery",
+     "sides": [
+      "reich",
+      "coalition"
+     ]
+    },
+    {
+     "name": "Ore Refinery No. 3",
+     "sides": [
+      "soviet"
+     ]
+    }
+   ],
+   "needs": "Research Lab or Groza Research Lab",
+   "summary": "1 / 2 / 3 canisters · 10 / 15 / 20 s · +10 / +20 / +30 % on every load"
+  },
+  {
+   "id": "reactor_overload",
+   "name": "Reactor Overload",
+   "description": "Your power plants run past their rating: everything of yours that makes power makes more, until the end of the battle (even if a plant is lost).",
+   "paidIn": "uranium",
+   "img": "img/upgrades/reactor_overload.webp",
+   "sellers": [
+    "reich",
+    "coalition",
+    "soviet"
+   ],
+   "levels": [
+    {
+     "price": 1,
+     "time": "60 s",
+     "effect": "+10% power"
+    },
+    {
+     "price": 1,
+     "time": "60 s",
+     "effect": "+20% power"
+    },
+    {
+     "price": 1,
+     "time": "60 s",
+     "effect": "+30% power"
+    }
+   ],
+   "soldAt": [
+    {
+     "name": "Atomic Reactor",
+     "sides": [
+      "reich"
+     ]
+    },
+    {
+     "name": "Power Station",
+     "sides": [
+      "coalition"
+     ]
+    },
+    {
+     "name": "Elektro Station",
+     "sides": [
+      "soviet"
+     ]
+    }
+   ],
+   "needs": "Research Lab or Groza Research Lab",
+   "summary": "1 canister a level · 60 s · +10 / +20 / +30 % power"
+  },
+  {
+   "id": "field_workshop",
+   "name": "Field Workshop",
+   "description": "Your repair vehicles work farther out: every Maintenance Bay's repair radius grows, until the end of the battle (even if a bay is lost).",
+   "paidIn": "uranium",
+   "img": "img/upgrades/field_workshop.webp",
+   "sellers": [
+    "reich",
+    "coalition"
+   ],
+   "levels": [
+    {
+     "price": 1,
+     "time": "10 s",
+     "effect": "55 m radius"
+    },
+    {
+     "price": 1,
+     "time": "15 s",
+     "effect": "70 m radius"
+    },
+    {
+     "price": 1,
+     "time": "20 s",
+     "effect": "100 m radius"
+    }
+   ],
+   "soldAt": [
+    {
+     "name": "Maintenance Bay",
+     "sides": [
+      "reich",
+      "coalition"
+     ]
+    }
+   ],
+   "needs": "Research Lab",
+   "summary": "1 canister a level · 10 / 15 / 20 s · repair reach 55 / 70 / 100 m"
+  },
+  {
+   "id": "soviet_rapid_repair",
+   "name": "Rapid Repair",
+   "description": "Your Sergeis repair faster: 6, 7, then 8 % of a vehicle's or ship's hit points a second instead of 5, until the end of the battle (even if the Barracks is lost).",
+   "paidIn": "uranium",
+   "img": "img/upgrades/soviet_rapid_repair.webp",
+   "sellers": [
+    "soviet"
+   ],
+   "levels": [
+    {
+     "price": 1,
+     "time": "10 s",
+     "effect": "mends 6% a second"
+    },
+    {
+     "price": 1,
+     "time": "15 s",
+     "effect": "mends 7% a second"
+    },
+    {
+     "price": 1,
+     "time": "20 s",
+     "effect": "mends 8% a second"
+    }
+   ],
+   "soldAt": [
+    {
+     "name": "Barracks No. 7",
+     "sides": [
+      "soviet"
+     ]
+    }
+   ],
+   "needs": "Groza Research Lab",
+   "summary": "1 canister a level · 10 / 15 / 20 s · mends 6 / 7 / 8 % a second"
+  },
+  {
+   "id": "rapid_construction",
+   "name": "Rapid Construction",
+   "description": "Your builders work faster: every structure goes up quicker, until the end of the battle (even if your HQ is lost).",
+   "paidIn": "oil",
+   "img": "img/upgrades/rapid_construction.webp",
+   "sellers": [
+    "reich",
+    "coalition",
+    "soviet"
+   ],
+   "levels": [
+    {
+     "price": 2,
+     "time": "45 s",
+     "effect": "+25% build speed"
+    },
+    {
+     "price": 4,
+     "time": "45 s",
+     "effect": "+50% build speed"
+    },
+    {
+     "price": 6,
+     "time": "45 s",
+     "effect": "+100% build speed"
+    }
+   ],
+   "soldAt": [
+    {
+     "name": "Reich Command",
+     "sides": [
+      "reich"
+     ]
+    },
+    {
+     "name": "Allied Command Center",
+     "sides": [
+      "coalition"
+     ]
+    },
+    {
+     "name": "Soviet Command",
+     "sides": [
+      "soviet"
+     ]
+    }
+   ],
+   "needs": "Research Lab or Groza Research Lab",
+   "summary": "2 / 4 / 6 oil · 45 s · +25 / +50 / +100 % build speed"
+  },
+  {
+   "id": "assembly_line",
+   "name": "Assembly Line",
+   "description": "Your tank factories turn out vehicles faster, until the end of the battle (even if a factory is lost).",
+   "paidIn": "oil",
+   "img": "img/upgrades/assembly_line.webp",
+   "sellers": [
+    "reich",
+    "coalition",
+    "soviet"
+   ],
+   "levels": [
+    {
+     "price": 2,
+     "time": "45 s",
+     "effect": "+25% production"
+    },
+    {
+     "price": 4,
+     "time": "45 s",
+     "effect": "+50% production"
+    },
+    {
+     "price": 6,
+     "time": "45 s",
+     "effect": "+100% production"
+    }
+   ],
+   "soldAt": [
+    {
+     "name": "Panzer Dokk",
+     "sides": [
+      "reich"
+     ]
+    },
+    {
+     "name": "War Factory",
+     "sides": [
+      "coalition"
+     ]
+    },
+    {
+     "name": "Tank Factory No. 46",
+     "sides": [
+      "soviet"
+     ]
+    }
+   ],
+   "needs": "Research Lab or Groza Research Lab",
+   "summary": "2 / 4 / 6 oil · 45 s · +25 / +50 / +100 % production speed"
+  },
+  {
+   "id": "vehicle_speed",
+   "name": "Speed",
+   "description": "Every vehicle of yours drives faster, the ones you have and every one to come, until the end of the battle (even if the building that sold it is lost). Soldiers, dogs and aircraft keep their pace.",
+   "paidIn": "oil",
+   "img": "img/upgrades/vehicle_speed.webp",
+   "sellers": [
+    "reich",
+    "coalition",
+    "soviet"
+   ],
+   "levels": [
+    {
+     "price": 2,
+     "time": "45 s",
+     "effect": "+10% speed"
+    },
+    {
+     "price": 4,
+     "time": "45 s",
+     "effect": "+20% speed"
+    },
+    {
+     "price": 6,
+     "time": "45 s",
+     "effect": "+30% speed"
+    }
+   ],
+   "soldAt": [
+    {
+     "name": "Maintenance Bay",
+     "sides": [
+      "reich",
+      "coalition"
+     ]
+    },
+    {
+     "name": "Tank Factory No. 46",
+     "sides": [
+      "soviet"
+     ]
+    }
+   ],
+   "needs": null,
+   "summary": "2 / 4 / 6 oil · 45 s · +10 / +20 / +30 % speed"
+  },
+  {
+   "id": "vehicle_armour",
+   "name": "Armour",
+   "description": "Every vehicle of yours takes hits better: +30 % armour lasts 30 % longer under the same fire. The ones you have and every one to come, until the end of the battle (even if the building that sold it is lost).",
+   "paidIn": "oil",
+   "img": "img/upgrades/vehicle_armour.webp",
+   "sellers": [
+    "reich",
+    "coalition",
+    "soviet"
+   ],
+   "levels": [
+    {
+     "price": 2,
+     "time": "45 s",
+     "effect": "+10% armour"
+    },
+    {
+     "price": 4,
+     "time": "45 s",
+     "effect": "+20% armour"
+    },
+    {
+     "price": 6,
+     "time": "45 s",
+     "effect": "+30% armour"
+    }
+   ],
+   "soldAt": [
+    {
+     "name": "Maintenance Bay",
+     "sides": [
+      "reich",
+      "coalition"
+     ]
+    },
+    {
+     "name": "Tank Factory No. 46",
+     "sides": [
+      "soviet"
+     ]
+    }
+   ],
+   "needs": null,
+   "summary": "2 / 4 / 6 oil · 45 s · +10 / +20 / +30 % armour"
+  },
+  {
+   "id": "vehicle_firepower",
+   "name": "Firepower",
+   "description": "Every armed vehicle of yours hits harder, the ones you have and every one to come, until the end of the battle (even if the building that sold it is lost).",
+   "paidIn": "oil",
+   "img": "img/upgrades/vehicle_firepower.webp",
+   "sellers": [
+    "reich",
+    "coalition",
+    "soviet"
+   ],
+   "levels": [
+    {
+     "price": 2,
+     "time": "45 s",
+     "effect": "+10% damage"
+    },
+    {
+     "price": 4,
+     "time": "45 s",
+     "effect": "+20% damage"
+    },
+    {
+     "price": 6,
+     "time": "45 s",
+     "effect": "+30% damage"
+    }
+   ],
+   "soldAt": [
+    {
+     "name": "Maintenance Bay",
+     "sides": [
+      "reich",
+      "coalition"
+     ]
+    },
+    {
+     "name": "Tank Factory No. 46",
+     "sides": [
+      "soviet"
+     ]
+    }
+   ],
+   "needs": null,
+   "summary": "2 / 4 / 6 oil · 45 s · +10 / +20 / +30 % damage"
+  },
+  {
+   "id": "arc_chain",
+   "name": "Chain Discharge",
+   "description": "Taught at the Research Lab and fitted to every Tsar-Volt: the bolt no longer stops at the first tank. It jumps on to the next enemies near it, each jump at half the bolt's damage, until the end of the battle (even if a tower is lost).",
+   "paidIn": "uranium",
+   "img": "img/upgrades/arc_chain.webp",
+   "sellers": [
+    "soviet"
+   ],
+   "levels": [
+    {
+     "price": 1,
+     "time": "30 s",
+     "effect": "1 jump, 10 m"
+    },
+    {
+     "price": 2,
+     "time": "45 s",
+     "effect": "2 jumps, 13 m"
+    },
+    {
+     "price": 3,
+     "time": "60 s",
+     "effect": "4 jumps, 16 m"
+    }
+   ],
+   "soldAt": [
+    {
+     "name": "Tsar-Volt Tower",
+     "sides": [
+      "soviet"
+     ]
+    }
+   ],
+   "needs": "Groza Research Lab",
+   "summary": "1 / 2 / 3 canisters · 30 / 45 / 60 s · jumps on to 1 / 2 / 4 more, 10 / 13 / 16 m"
+  },
+  {
+   "id": "iskra_chain",
+   "name": "Iskra Discharge",
+   "description": "Fitted at the Tank Factory to every Iskra, the ones you have and every one to come: its bolt no longer stops at the first enemy. It jumps on to the next ones near it, each jump at half the bolt's damage, until the end of the battle (even if the Tank Factory is lost).",
+   "paidIn": "oil",
+   "img": "img/upgrades/iskra_chain.webp",
+   "sellers": [
+    "soviet"
+   ],
+   "levels": [
+    {
+     "price": 2,
+     "time": "45 s",
+     "effect": "1 jump, 8 m"
+    },
+    {
+     "price": 4,
+     "time": "45 s",
+     "effect": "2 jumps, 10 m"
+    },
+    {
+     "price": 6,
+     "time": "45 s",
+     "effect": "3 jumps, 12 m"
+    }
+   ],
+   "soldAt": [
+    {
+     "name": "Tank Factory No. 46",
+     "sides": [
+      "soviet"
+     ]
+    }
+   ],
+   "needs": null,
+   "summary": "2 / 4 / 6 oil · 45 s · jumps on to 1 / 2 / 3 more, 8 / 10 / 12 m"
+  },
+  {
+   "id": "tirpitz_research",
+   "name": "Tirpitz Research",
+   "description": "The Reich's battleship plans. Research them once and every Tirpitz is built for money alone, until the end of the battle (even if the yard or the Research Lab is lost).",
+   "paidIn": "oil",
+   "img": "img/upgrades/tirpitz_research.webp",
+   "sellers": [
+    "reich"
+   ],
+   "levels": [
+    {
+     "price": 5,
+     "time": "60 s",
+     "effect": "unlocks the Tirpitz"
+    }
+   ],
+   "soldAt": [
+    {
+     "name": "U-Boot-Werft",
+     "sides": [
+      "reich"
+     ]
+    }
+   ],
+   "needs": "Research Lab or Groza Research Lab",
+   "summary": "5 oil · 60 s · unlocks the Tirpitz"
+  },
+  {
+   "id": "hailstorm_research",
+   "name": "Hailstorm Research",
+   "description": "The Coalition's rocket battlecruiser plans. Research them once and every Hailstorm is built for money alone, until the end of the battle (even if the yard or the Research Lab is lost).",
+   "paidIn": "oil",
+   "img": "img/upgrades/hailstorm_research.webp",
+   "sellers": [
+    "coalition"
+   ],
+   "levels": [
+    {
+     "price": 5,
+     "time": "60 s",
+     "effect": "unlocks the Hailstorm"
+    }
+   ],
+   "soldAt": [
+    {
+     "name": "Naval Yard",
+     "sides": [
+      "coalition"
+     ]
+    }
+   ],
+   "needs": "Research Lab",
+   "summary": "5 oil · 60 s · unlocks the Hailstorm"
+  },
+  {
+   "id": "arkhangelsk_research",
+   "name": "Arkhangelsk Research",
+   "description": "The Soviet battleship's plans. Research them once and every Arkhangelsk is built for money alone, until the end of the battle (even if the yard or the Research Lab is lost).",
+   "paidIn": "oil",
+   "img": "img/upgrades/arkhangelsk_research.webp",
+   "sellers": [
+    "soviet"
+   ],
+   "levels": [
+    {
+     "price": 5,
+     "time": "60 s",
+     "effect": "unlocks the Arkhangelsk"
+    }
+   ],
+   "soldAt": [
+    {
+     "name": "Shipyard No. 4",
+     "sides": [
+      "soviet"
+     ]
+    }
+   ],
+   "needs": "Groza Research Lab",
+   "summary": "5 oil · 60 s · unlocks the Arkhangelsk"
+  }
+ ],
+ "powers": [
+  {
+   "id": "horizont_scanner_radar_sweep",
+   "name": "Radar sweep",
+   "faction": "reich",
+   "building": "Horizon Scanner",
+   "text": "Every enemy unit and building shows on the minimap where the beam last passed. The fog of war stays.",
+   "img": "img/powers/radar_sweep.webp",
+   "canisters": 1,
+   "detail": "on at once, for 60 s",
+   "buildingId": "horizont_scanner",
+   "buildingImg": "img/units/horizont_scanner.webp"
+  },
+  {
+   "id": "atom_labor_night_vision",
+   "name": "Night vision",
+   "faction": "reich",
+   "building": "Research Lab",
+   "text": "Exposes every enemy agent and Commando and shows moving enemies under the fog of war.",
+   "img": "img/powers/night_vision.webp",
+   "canisters": 1,
+   "detail": "charges 60 s, on 20 s",
+   "buildingId": "atom_labor",
+   "buildingImg": "img/units/atom_labor.webp"
+  },
+  {
+   "id": "atom_labor_goliath",
+   "name": "Goliath",
+   "faction": "reich",
+   "building": "Research Lab",
+   "text": "A tracked demolition charge. Fed two Uranium-235 containers, it charges here and then rolls out of the Panzer Dokk.",
+   "img": "img/powers/goliath.webp",
+   "canisters": 2,
+   "detail": "charges 90 s",
+   "buildingId": "atom_labor",
+   "buildingImg": "img/units/atom_labor.webp"
+  },
+  {
+   "id": "v1_launch_pad_v1",
+   "name": "V1",
+   "faction": "reich",
+   "building": "V1 Launch Pad",
+   "text": "A flying bomb, a vengeance weapon: free and not accurate. Each pad builds one by itself every three minutes. Aim a circle at least 28 m away; it flies there by itself and comes down anywhere inside it, and its blast wrecks what stands within 9 m. Anti-air can bring it down first.",
+   "img": "img/powers/v1.webp",
+   "canisters": 0,
+   "detail": "free, charges 180 s",
+   "buildingId": "v1_launch_pad",
+   "buildingImg": "img/units/v1_launch_pad.webp"
+  },
+  {
+   "id": "allied_naval_yard_sonar_sweep",
+   "name": "Sonar sweep",
+   "faction": "coalition",
+   "building": "Naval Yard",
+   "text": "Shows every enemy ship on the map to your side and your allies and forces every enemy submarine to the surface: your guns, aircraft and torpedoes can hit them like any ship, even in the fog.",
+   "img": "img/powers/sonar_sweep.webp",
+   "canisters": 1,
+   "detail": "charges 30 s, on 30 s",
+   "buildingId": "allied_naval_yard",
+   "buildingImg": "img/units/allied_naval_yard.webp"
+  },
+  {
+   "id": "allied_radar_map_scan",
+   "name": "Map scan",
+   "faction": "coalition",
+   "building": "Radar Post",
+   "text": "Reveals the whole map; the fog of war stays. It goes dark again if you lose your radar.",
+   "img": "img/powers/map_scan.webp",
+   "canisters": 1,
+   "detail": "charges 120 s",
+   "buildingId": "allied_radar",
+   "buildingImg": "img/units/allied_radar.webp"
+  },
+  {
+   "id": "allied_lab_rat_attack",
+   "name": "Rat Attack",
+   "faction": "coalition",
+   "building": "Research Lab",
+   "text": "A swarm of ten explosive rats comes out of the ground at the spot and runs under every enemy vehicle within 25 m. They scurry back and forth under it, gnawing, then blow one after another: each rat takes a third of its vehicle's hit points, whatever its armour, so three finish any tank. With no vehicle near they wait round the spot, then blow harmlessly.",
+   "img": "img/powers/rat_attack.webp",
+   "canisters": 1,
+   "detail": "charges 120 s",
+   "buildingId": "allied_lab",
+   "buildingImg": "img/units/allied_lab.webp"
+  },
+  {
+   "id": "soviet_radar_radar_sweep",
+   "name": "Radar sweep",
+   "faction": "soviet",
+   "building": "Redut Radar",
+   "text": "Every enemy unit and building shows on the minimap where the beam last passed. The fog of war stays.",
+   "img": "img/powers/radar_sweep.webp",
+   "canisters": 1,
+   "detail": "on at once, for 60 s",
+   "buildingId": "soviet_radar",
+   "buildingImg": "img/units/soviet_radar.webp"
+  },
+  {
+   "id": "soviet_lab_night_vision",
+   "name": "Night vision",
+   "faction": "soviet",
+   "building": "Groza Research Lab",
+   "text": "Exposes every enemy agent and Commando and shows moving enemies under the fog of war.",
+   "img": "img/powers/night_vision.webp",
+   "canisters": 1,
+   "detail": "charges 60 s, on 20 s",
+   "buildingId": "soviet_lab",
+   "buildingImg": "img/units/soviet_lab.webp"
+  }
+ ],
+ "medals": [
+  {
+   "id": "first_victory",
+   "name": "First Victory",
+   "feat": "Win a battle",
+   "img": "img/medals/first_victory.webp",
+   "kind": "medal",
+   "level": null,
+   "xp": null
+  },
+  {
+   "id": "veteran",
+   "name": "Veteran",
+   "feat": "Win 10 battles",
+   "img": "img/medals/veteran.webp",
+   "kind": "medal",
+   "level": null,
+   "xp": null
+  },
+  {
+   "id": "atomic_dawn",
+   "name": "Atomic Dawn",
+   "feat": "Launch a nuke",
+   "img": "img/medals/atomic_dawn.webp",
+   "kind": "medal",
+   "level": null,
+   "xp": null
+  },
+  {
+   "id": "blitz",
+   "name": "Blitz",
+   "feat": "Win in under 15 minutes",
+   "img": "img/medals/blitz.webp",
+   "kind": "medal",
+   "level": null,
+   "xp": null
+  },
+  {
+   "id": "centurion",
+   "name": "Centurion",
+   "feat": "Destroy 100 units",
+   "img": "img/medals/centurion.webp",
+   "kind": "medal",
+   "level": null,
+   "xp": null
+  },
+  {
+   "id": "iron_fist",
+   "name": "Iron Fist",
+   "feat": "Win on Hard",
+   "img": "img/medals/iron_fist.webp",
+   "kind": "medal",
+   "level": null,
+   "xp": null
+  },
+  {
+   "id": "untouchable",
+   "name": "Untouchable",
+   "feat": "Win without losing a building",
+   "img": "img/medals/untouchable.webp",
+   "kind": "medal",
+   "level": null,
+   "xp": null
+  },
+  {
+   "id": "uranium_baron",
+   "name": "Uranium Baron",
+   "feat": "Refine 10 Uranium-235",
+   "img": "img/medals/uranium_baron.webp",
+   "kind": "medal",
+   "level": null,
+   "xp": null
+  },
+  {
+   "id": "warlord",
+   "name": "Warlord",
+   "feat": "Destroy 1 000 units",
+   "img": "img/medals/warlord.webp",
+   "kind": "medal",
+   "level": null,
+   "xp": null
+  },
+  {
+   "id": "comeback",
+   "name": "Comeback",
+   "feat": "Win after losing your HQ",
+   "img": "img/medals/comeback.webp",
+   "kind": "medal",
+   "level": null,
+   "xp": null
+  },
+  {
+   "id": "old_guard",
+   "name": "Old Guard",
+   "feat": "Fight 50 battles",
+   "img": "img/medals/old_guard.webp",
+   "kind": "medal",
+   "level": null,
+   "xp": null
+  },
+  {
+   "id": "chain_reaction",
+   "name": "Chain Reaction",
+   "feat": "Launch 10 nukes",
+   "img": "img/medals/chain_reaction.webp",
+   "kind": "medal",
+   "level": null,
+   "xp": null
+  },
+  {
+   "id": "gladiator",
+   "name": "Gladiator",
+   "feat": "Win 10 multiplayer battles",
+   "img": "img/medals/gladiator.webp",
+   "kind": "medal",
+   "level": null,
+   "xp": null
+  },
+  {
+   "id": "general",
+   "name": "General",
+   "feat": "Reach Level 10",
+   "img": "img/medals/general.webp",
+   "kind": "medal",
+   "level": null,
+   "xp": null
+  },
+  {
+   "id": "flak_ace",
+   "name": "Flak Ace",
+   "feat": "Shoot down 100 aircraft",
+   "img": "img/medals/flak_ace.webp",
+   "kind": "medal",
+   "level": null,
+   "xp": null
+  },
+  {
+   "id": "bloodhound",
+   "name": "Bloodhound",
+   "feat": "Hounds sniff out 10 agents",
+   "img": "img/medals/bloodhound.webp",
+   "kind": "medal",
+   "level": null,
+   "xp": null
+  },
+  {
+   "id": "master_thief",
+   "name": "Master Thief",
+   "feat": "Steal 10 Uranium-235",
+   "img": "img/medals/master_thief.webp",
+   "kind": "medal",
+   "level": null,
+   "xp": null
+  },
+  {
+   "id": "lights_out",
+   "name": "Lights Out",
+   "feat": "Shoot out 25 lights",
+   "img": "img/medals/lights_out.webp",
+   "kind": "medal",
+   "level": null,
+   "xp": null
+  },
+  {
+   "id": "rat_king",
+   "name": "Rat King",
+   "feat": "Rats blast 25 vehicles",
+   "img": "img/medals/rat_king.webp",
+   "kind": "medal",
+   "level": null,
+   "xp": null
+  },
+  {
+   "id": "rolling_thunder",
+   "name": "Rolling Thunder",
+   "feat": "Detonate 10 Goliaths",
+   "img": "img/medals/rolling_thunder.webp",
+   "kind": "medal",
+   "level": null,
+   "xp": null
+  },
+  {
+   "id": "two_flags",
+   "name": "Two Flags",
+   "feat": "Win with two factions",
+   "img": "img/medals/two_flags.webp",
+   "kind": "medal",
+   "level": null,
+   "xp": null
+  },
+  {
+   "id": "three_flags",
+   "name": "Three Flags",
+   "feat": "Win with all three factions",
+   "img": "img/medals/three_flags.webp",
+   "kind": "medal",
+   "level": null,
+   "xp": null
+  },
+  {
+   "id": "storm_bringer",
+   "name": "Storm Bringer",
+   "feat": "Lightning strikes 100 enemies",
+   "img": "img/medals/storm_bringer.webp",
+   "kind": "medal",
+   "level": null,
+   "xp": null
+  },
+  {
+   "id": "sky_riders",
+   "name": "Sky Riders",
+   "feat": "50 paratroopers land",
+   "img": "img/medals/sky_riders.webp",
+   "kind": "medal",
+   "level": null,
+   "xp": null
+  },
+  {
+   "id": "buzz_bomb",
+   "name": "Buzz Bomb",
+   "feat": "25 V1 bombs hit",
+   "img": "img/medals/buzz_bomb.webp",
+   "kind": "medal",
+   "level": null,
+   "xp": null
+  },
+  {
+   "id": "admiral",
+   "name": "Admiral",
+   "feat": "Sink 50 enemy ships",
+   "img": "img/medals/admiral.webp",
+   "kind": "medal",
+   "level": null,
+   "xp": null
+  },
+  {
+   "id": "spoils_of_war",
+   "name": "Spoils of War",
+   "feat": "Capture 10 buildings",
+   "img": "img/medals/spoils_of_war.webp",
+   "kind": "medal",
+   "level": null,
+   "xp": null
+  },
+  {
+   "id": "star_collector",
+   "name": "Star Collector",
+   "feat": "Light 36 map stars",
+   "img": "img/medals/star_collector.webp",
+   "kind": "medal",
+   "level": null,
+   "xp": null
+  },
+  {
+   "id": "scavenger",
+   "name": "Scavenger",
+   "feat": "Pick up 50 money crates",
+   "img": "img/medals/scavenger.webp",
+   "kind": "medal",
+   "level": null,
+   "xp": null
+  },
+  {
+   "id": "steamroller",
+   "name": "Steamroller",
+   "feat": "Crush 100 enemy soldiers",
+   "img": "img/medals/steamroller.webp",
+   "kind": "medal",
+   "level": null,
+   "xp": null
+  },
+  {
+   "id": "quartermaster",
+   "name": "Quartermaster",
+   "feat": "Raise the warehouse to level 10",
+   "img": "img/medals/quartermaster.webp",
+   "kind": "medal",
+   "level": null,
+   "xp": null
+  },
+  {
+   "id": "dressed_to_kill",
+   "name": "Dressed to Kill",
+   "feat": "Buy 10 camos",
+   "img": "img/medals/dressed_to_kill.webp",
+   "kind": "medal",
+   "level": null,
+   "xp": null
+  },
+  {
+   "id": "beyond_repair",
+   "name": "Beyond Repair",
+   "feat": "Win on FUBAR",
+   "img": "img/medals/beyond_repair.webp",
+   "kind": "challenge",
+   "level": 1,
+   "xp": 1000
+  },
+  {
+   "id": "duelist",
+   "name": "Duelist",
+   "feat": "Win a multiplayer battle",
+   "img": "img/medals/duelist.webp",
+   "kind": "challenge",
+   "level": 1,
+   "xp": 1000
+  },
+  {
+   "id": "ground_zero",
+   "name": "Ground Zero",
+   "feat": "Destroy 21 enemy units and buildings with one nuke",
+   "img": "img/medals/ground_zero.webp",
+   "kind": "challenge",
+   "level": 1,
+   "xp": 1000
+  },
+  {
+   "id": "hot_zone",
+   "name": "Hot Zone",
+   "feat": "Your fallout kills 10 enemy units in one battle",
+   "img": "img/medals/hot_zone.webp",
+   "kind": "challenge",
+   "level": 1,
+   "xp": 1000
+  },
+  {
+   "id": "fortress",
+   "name": "Fortress",
+   "feat": "Win on Hard or FUBAR without losing a building",
+   "img": "img/medals/fortress.webp",
+   "kind": "challenge",
+   "level": 1,
+   "xp": 1000
+  },
+  {
+   "id": "lightning_war",
+   "name": "Lightning War",
+   "feat": "Win on Hard or FUBAR in under 20 minutes",
+   "img": "img/medals/lightning_war.webp",
+   "kind": "challenge",
+   "level": 10,
+   "xp": 2500
+  },
+  {
+   "id": "iron_wall",
+   "name": "Iron Wall",
+   "feat": "Win on Hard or FUBAR losing 20 units or fewer",
+   "img": "img/medals/iron_wall.webp",
+   "kind": "challenge",
+   "level": 10,
+   "xp": 2500
+  },
+  {
+   "id": "scorched_earth",
+   "name": "Scorched Earth",
+   "feat": "Destroy 100 enemy buildings in one battle",
+   "img": "img/medals/scorched_earth.webp",
+   "kind": "challenge",
+   "level": 10,
+   "xp": 2500
+  },
+  {
+   "id": "thin_ice",
+   "name": "Thin Ice",
+   "feat": "10 enemy units sink through the ice in one battle",
+   "img": "img/medals/thin_ice.webp",
+   "kind": "challenge",
+   "level": 10,
+   "xp": 2500
+  },
+  {
+   "id": "powder_keg",
+   "name": "Powder Keg",
+   "feat": "Oil blasts destroy 10 enemy units and buildings in one battle",
+   "img": "img/medals/powder_keg.webp",
+   "kind": "challenge",
+   "level": 10,
+   "xp": 2500
+  },
+  {
+   "id": "atomic_barrage",
+   "name": "Atomic Barrage",
+   "feat": "Launch 3 nukes in one battle",
+   "img": "img/medals/atomic_barrage.webp",
+   "kind": "challenge",
+   "level": 30,
+   "xp": 5000
+  },
+  {
+   "id": "uranium_rush",
+   "name": "Uranium Rush",
+   "feat": "Refine 3 Uranium-235 in one battle",
+   "img": "img/medals/uranium_rush.webp",
+   "kind": "challenge",
+   "level": 30,
+   "xp": 5000
+  },
+  {
+   "id": "meat_grinder",
+   "name": "Meat Grinder",
+   "feat": "Destroy 500 enemy units in one battle",
+   "img": "img/medals/meat_grinder.webp",
+   "kind": "challenge",
+   "level": 30,
+   "xp": 5000
+  },
+  {
+   "id": "floodgate",
+   "name": "Floodgate",
+   "feat": "The flood drowns 20 enemy units in one battle",
+   "img": "img/medals/floodgate.webp",
+   "kind": "challenge",
+   "level": 30,
+   "xp": 5000
+  },
+  {
+   "id": "full_salvo",
+   "name": "Full Salvo",
+   "feat": "5 of your V1 bombs hit in one battle",
+   "img": "img/medals/full_salvo.webp",
+   "kind": "challenge",
+   "level": 30,
+   "xp": 5000
+  },
+  {
+   "id": "doomsday",
+   "name": "Doomsday",
+   "feat": "Destroy 50 enemy units and buildings with one nuke",
+   "img": "img/medals/doomsday.webp",
+   "kind": "challenge",
+   "level": 50,
+   "xp": 10000
+  },
+  {
+   "id": "last_stand",
+   "name": "Last Stand",
+   "feat": "Win on FUBAR after losing your HQ",
+   "img": "img/medals/last_stand.webp",
+   "kind": "challenge",
+   "level": 50,
+   "xp": 10000
+  },
+  {
+   "id": "dead_zone",
+   "name": "Dead Zone",
+   "feat": "Your fallout kills 50 enemy units in one battle",
+   "img": "img/medals/dead_zone.webp",
+   "kind": "challenge",
+   "level": 50,
+   "xp": 10000
+  },
+  {
+   "id": "electric_storm",
+   "name": "Electric Storm",
+   "feat": "One of your EMPs stuns 15 enemy vehicles",
+   "img": "img/medals/electric_storm.webp",
+   "kind": "challenge",
+   "level": 50,
+   "xp": 10000
+  },
+  {
+   "id": "annihilation",
+   "name": "Annihilation",
+   "feat": "Destroy 1 500 enemy units in one battle",
+   "img": "img/medals/annihilation.webp",
+   "kind": "challenge",
+   "level": 75,
+   "xp": 20000
+  },
+  {
+   "id": "citadel",
+   "name": "Citadel",
+   "feat": "Win on FUBAR without losing a building",
+   "img": "img/medals/citadel.webp",
+   "kind": "challenge",
+   "level": 75,
+   "xp": 20000
+  },
+  {
+   "id": "atomic_blitz",
+   "name": "Atomic Blitz",
+   "feat": "Win on FUBAR in under 25 minutes",
+   "img": "img/medals/atomic_blitz.webp",
+   "kind": "challenge",
+   "level": 75,
+   "xp": 20000
+  },
+  {
+   "id": "against_all_odds",
+   "name": "Against All Odds",
+   "feat": "Win alone against 3 FUBAR computers",
+   "img": "img/medals/against_all_odds.webp",
+   "kind": "challenge",
+   "level": 90,
+   "xp": 35000
+  },
+  {
+   "id": "conventional_war",
+   "name": "Conventional War",
+   "feat": "Win on FUBAR without launching a nuke",
+   "img": "img/medals/conventional_war.webp",
+   "kind": "challenge",
+   "level": 90,
+   "xp": 35000
+  },
+  {
+   "id": "marathon",
+   "name": "Marathon",
+   "feat": "Win on FUBAR after 90 minutes or more",
+   "img": "img/medals/marathon.webp",
+   "kind": "challenge",
+   "level": 90,
+   "xp": 35000
+  },
+  {
+   "id": "perfect_war",
+   "name": "Perfect War",
+   "feat": "Win on FUBAR without losing a unit or a building",
+   "img": "img/medals/perfect_war.webp",
+   "kind": "challenge",
+   "level": 99,
+   "xp": 50000
+  },
+  {
+   "id": "star_general",
+   "name": "Star General",
+   "feat": "Light the FUBAR star on every map",
+   "img": "img/medals/star_general.webp",
+   "kind": "challenge",
+   "level": 99,
+   "xp": 50000
+  },
+  {
+   "id": "legends_gauntlet",
+   "name": "Legend's Gauntlet",
+   "feat": "Alone vs 3 FUBAR: win in under 25 min, no building lost",
+   "img": "img/medals/legends_gauntlet.webp",
+   "kind": "challenge",
+   "level": 99,
+   "xp": 50000
+  }
+ ],
+ "gallery": [
+  {
+   "id": "iskra_raid_painted_canyon",
+   "src": "img/gallery/iskra_raid_painted_canyon.webp",
+   "thumb": "img/gallery/thumb/iskra_raid_painted_canyon.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Soviet Iskra tanks lash a canyon base with arcs of lightning",
+   "tags": [
+    "land"
+   ]
+  },
+  {
+   "id": "arkhangelsk_krakatau_strait",
+   "src": "img/gallery/arkhangelsk_krakatau_strait.webp",
+   "thumb": "img/gallery/thumb/arkhangelsk_krakatau_strait.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Aircraft dive on burning warships in the strait off Krakatau",
+   "tags": [
+    "sea",
+    "air"
+   ]
+  },
+  {
+   "id": "shakhta_strike_canyon",
+   "src": "img/gallery/shakhta_strike_canyon.webp",
+   "thumb": "img/gallery/thumb/shakhta_strike_canyon.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Soviet missiles fall into a canyon as an atomic fireball throws out its shock ring",
+   "tags": [
+    "nuke"
+   ]
+  },
+  {
+   "id": "coalition_landing_sicily",
+   "src": "img/gallery/coalition_landing_sicily.webp",
+   "thumb": "img/gallery/thumb/coalition_landing_sicily.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Coalition landing craft and tanks come ashore on the Sicilian coast",
+   "tags": [
+    "sea",
+    "land"
+   ]
+  },
+  {
+   "id": "railguns_blizzard_ortler",
+   "src": "img/gallery/railguns_blizzard_ortler.webp",
+   "thumb": "img/gallery/thumb/railguns_blizzard_ortler.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Reich railgun tanks fire across the snow of the Ortler glacier",
+   "tags": [
+    "winter",
+    "land"
+   ]
+  },
+  {
+   "id": "three_armies_canyon_bridge",
+   "src": "img/gallery/three_armies_canyon_bridge.webp",
+   "thumb": "img/gallery/thumb/three_armies_canyon_bridge.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Three armies fight over a bridge across a red canyon",
+   "tags": [
+    "land"
+   ]
+  },
+  {
+   "id": "tsar_volt_holds_the_pass",
+   "src": "img/gallery/tsar_volt_holds_the_pass.webp",
+   "thumb": "img/gallery/thumb/tsar_volt_holds_the_pass.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "A Soviet Tsar-Volt tower holds a snowy mountain pass behind its walls",
+   "tags": [
+    "land"
+   ]
+  },
+  {
+   "id": "helicopter_assault_savanna",
+   "src": "img/gallery/helicopter_assault_savanna.webp",
+   "thumb": "img/gallery/thumb/helicopter_assault_savanna.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Helicopters and tanks storm across the savanna",
+   "tags": [
+    "air"
+   ]
+  },
+  {
+   "id": "reich_fortress_golden_hour",
+   "src": "img/gallery/reich_fortress_golden_hour.webp",
+   "thumb": "img/gallery/thumb/reich_fortress_golden_hour.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "A Reich fortress of radar dishes and glowing isotope reactors at golden hour",
+   "tags": [
+    "land"
+   ]
+  },
+  {
+   "id": "nuke_jungle_temple_sunset",
+   "src": "img/gallery/nuke_jungle_temple_sunset.webp",
+   "thumb": "img/gallery/thumb/nuke_jungle_temple_sunset.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "An atomic fireball rises over the jungle at sunset",
+   "tags": [
+    "nuke"
+   ]
+  },
+  {
+   "id": "nuke_fleet_lagoon",
+   "src": "img/gallery/nuke_fleet_lagoon.webp",
+   "thumb": "img/gallery/thumb/nuke_fleet_lagoon.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "An atomic fireball rises over a fleet in a lagoon",
+   "tags": [
+    "nuke",
+    "sea"
+   ]
+  },
+  {
+   "id": "gustav_battery_sunrise",
+   "src": "img/gallery/gustav_battery_sunrise.webp",
+   "thumb": "img/gallery/thumb/gustav_battery_sunrise.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "A battery of Schwerer Gustav II guns raises its barrels at sunrise",
+   "tags": [
+    "land"
+   ]
+  },
+  {
+   "id": "tirpitz_broadside_strait",
+   "src": "img/gallery/tirpitz_broadside_strait.webp",
+   "thumb": "img/gallery/thumb/tirpitz_broadside_strait.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "The battleship Tirpitz fires a broadside in a narrow strait",
+   "tags": [
+    "sea"
+   ]
+  },
+  {
+   "id": "barracudas_searchlights_night",
+   "src": "img/gallery/barracudas_searchlights_night.webp",
+   "thumb": "img/gallery/thumb/barracudas_searchlights_night.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Barracuda torpedo boats race through the night under searchlights",
+   "tags": [
+    "sea",
+    "night"
+   ]
+  },
+  {
+   "id": "hailstorm_salvo_beach_dusk",
+   "src": "img/gallery/hailstorm_salvo_beach_dusk.webp",
+   "thumb": "img/gallery/thumb/hailstorm_salvo_beach_dusk.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "The battleship Hailstorm fires a rocket salvo over a beach at dusk",
+   "tags": [
+    "sea"
+   ]
+  },
+  {
+   "id": "annihilators_thunderstorm",
+   "src": "img/gallery/annihilators_thunderstorm.webp",
+   "thumb": "img/gallery/thumb/annihilators_thunderstorm.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Reich Annihilator tanks fire past a farmhouse in a night thunderstorm",
+   "tags": [
+    "night",
+    "land"
+   ]
+  },
+  {
+   "id": "v4_launch_fortress_dawn",
+   "src": "img/gallery/v4_launch_fortress_dawn.webp",
+   "thumb": "img/gallery/thumb/v4_launch_fortress_dawn.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "A V-4 missile climbs out of a Reich fortress at dawn",
+   "tags": [
+    "nuke"
+   ]
+  },
+  {
+   "id": "zeppelins_over_dunes_dusk",
+   "src": "img/gallery/zeppelins_over_dunes_dusk.webp",
+   "thumb": "img/gallery/thumb/zeppelins_over_dunes_dusk.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Zeppelins drift over desert dunes and palms at dusk",
+   "tags": [
+    "air"
+   ]
+  },
+  {
+   "id": "blizzard_pass_column",
+   "src": "img/gallery/blizzard_pass_column.webp",
+   "thumb": "img/gallery/thumb/blizzard_pass_column.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Railgun tanks lead a column through a blizzard in a mountain pass",
+   "tags": [
+    "winter"
+   ]
+  },
+  {
+   "id": "jungle_lagoon_rain",
+   "src": "img/gallery/jungle_lagoon_rain.webp",
+   "thumb": "img/gallery/thumb/jungle_lagoon_rain.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Rockets and explosions tear through a jungle lagoon in the rain",
+   "tags": [
+    "land",
+    "air"
+   ]
+  },
+  {
+   "id": "isotope_field_raid",
+   "src": "img/gallery/isotope_field_raid.webp",
+   "thumb": "img/gallery/thumb/isotope_field_raid.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Helicopters raid a glowing isotope field under a cliff",
+   "tags": [
+    "land"
+   ]
+  },
+  {
+   "id": "ox_helicopters_jungle",
+   "src": "img/gallery/ox_helicopters_jungle.webp",
+   "thumb": "img/gallery/thumb/ox_helicopters_jungle.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Ox transport helicopters fly low over the jungle",
+   "tags": [
+    "air"
+   ]
+  },
+  {
+   "id": "burning_forest_night",
+   "src": "img/gallery/burning_forest_night.webp",
+   "thumb": "img/gallery/thumb/burning_forest_night.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "A forest burns around tanks in a night battle",
+   "tags": [
+    "night"
+   ]
+  },
+  {
+   "id": "tirpitz_strait_battle",
+   "src": "img/gallery/tirpitz_strait_battle.webp",
+   "thumb": "img/gallery/thumb/tirpitz_strait_battle.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "The battleship Tirpitz fights destroyers in a strait",
+   "tags": [
+    "sea"
+   ]
+  },
+  {
+   "id": "goliath_blast_on_bridge",
+   "src": "img/gallery/goliath_blast_on_bridge.webp",
+   "thumb": "img/gallery/thumb/goliath_blast_on_bridge.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "A Goliath charge explodes among tanks on a stone bridge",
+   "tags": [
+    "land"
+   ]
+  },
+  {
+   "id": "nuke_town_night",
+   "src": "img/gallery/nuke_town_night.webp",
+   "thumb": "img/gallery/thumb/nuke_town_night.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "An atomic fireball swallows a town at night",
+   "tags": [
+    "nuke",
+    "night"
+   ]
+  }
+ ],
+ "icons": {
+  "oil": "img/icons/oil.webp",
+  "uranium": "img/icons/uranium.webp"
+ },
+ "facts": {
+  "maps": 34,
+  "factions": 3,
+  "units": 60,
+  "buildings": 49,
+  "commanders": 17,
+  "medals": 32,
+  "challenges": 28,
+  "voiceLines": 2585,
+  "voiceActors": 37
+ }
+}
